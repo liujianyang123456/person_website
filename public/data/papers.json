@@ -1,5 +1,153 @@
 [
   {
+    "id": "2611.37936v1",
+    "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+    "authors": [
+      "Robin Faro",
+      "Antonio Lopardo",
+      "Andrea Miele",
+      "Aurelien Lucchi",
+      "Ilija Bogunovic"
+    ],
+    "published": "2026-11-27",
+    "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are hard to spot, resist simple workarounds and can be reversed exactly. A solver agent receives the modified network with 25 minutes and 50 forward passes on a CPU, no gradients and no indication that anything has been changed, and we score the share of the lost performance it recovers on a hidden test split. Across 19 frontier models running in their providers' harnesses, the best agent, GPT-6.2 Astra in Codex, recovers 80% on average and solves 30 to 31 of the 42 problems, with at least 75% recovery, while most models recover between 10% and 38%. Trajectory analysis shows that agents usually locate the bugs but often undo correct edits that do not yet improve the score. Performance increases with more time, from 25% to 83% for Gemini 4 Neon at two hours, and has improved quickly across model releases.",
+    "url": "https://arxiv.org/abs/2611.37936v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.37761v1",
+    "title": "Semantic Network Management: What Standardized APIs Leave Unsaid, and What It Costs AI Agents",
+    "authors": [
+      "Jean Martins",
+      "Amardeep Kumar A",
+      "Marin Orlic",
+      "Dinand Roeland"
+    ],
+    "published": "2026-11-27",
+    "summary": "Telecommunications management relies on standardized interfaces spanning business, operations, and network domains. Standards bodies publish information models whose concepts, relationships, and identifiers are not fully aligned: an alarm and an inventory record may name the same cell differently, and no standard states that they are the same. Traditionally, integration logic hidden behind the interfaces resolves such mismatches. We argue that this creates a semantic gap that obscures domain knowledge from AI agents and should instead be addressed by a shared semantic layer over the interfaces. To evaluate this premise, we generate the payloads of those interfaces for a synthetic 5G network, with root-cause analysis, customer-impact, and customer-triage tasks. We then semantically lift schemas and payloads into an RDF knowledge graph that encodes equivalences across identifiers, entities, and interfaces. An AI agent with data-access MCP tools, run with a stronger and a weaker model (GPT-5.6-sol and GPT-4.1), solves the same tasks over standard REST APIs, which leave cross-system semantics unsaid, and over SPARQL on the lifted graph, which states them, across two corpora differing in size by a factor of 15. With the same task guidance for both interfaces, the graph halves the stronger model's data calls (18.7 to 8.5 per task) and, on the larger corpus, lets it solve every task, where REST solves 78%; the gap lies in cross-domain customer impact. The weaker model gains mainly on root-cause analysis (29% to 77%) but fails customer impact over both interfaces. As the corpus grows, the stronger model's cost per solved task rises over REST and stays flat over the graph. Results indicate that a semantic layer that states cross-domain semantics can improve the robustness and efficiency of AI agents, suggesting that standardized semantics may pave the way for the agentic AI era.",
+    "url": "https://arxiv.org/abs/2611.37761v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.37659v1",
+    "title": "Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents",
+    "authors": [
+      "Jing Jin",
+      "An-Zi Yen",
+      "Hen-Hsen Huang",
+      "Hsin-Hsi Chen"
+    ],
+    "published": "2026-11-27",
+    "summary": "As intelligent assistants become more deeply embedded in everyday life, future AI agents must participate naturally in dynamic multi-party conversations. Doing so requires understanding social roles, recognizing whom an utterance targets, deciding when to speak, and responding appropriately. In this work, we investigate how social relationship information shapes these capabilities through a three-stage diagnostic framework consisting of addressee recognition, turn-taking judgement, and response generation. We evaluate four LLMs on MPDD and a reconstructed English subset of Bazinga! across three levels of social information: none, positional, and relational. We additionally examine results by addressee mention type to determine when social cues provide the greatest benefit. Results show that relationship-aware prompting consistently improves addressee recognition in Chinese multi-party dialogue, with particularly clear benefits for role-based references, and can also improve turn-taking judgement and response generation. These findings suggest that socially grounded reasoning is an important component of AI agents that can better understand their roles, take appropriate turns, and participate naturally in multi-party conversation.",
+    "url": "https://arxiv.org/abs/2611.37659v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.37544v1",
+    "title": "A family of integrals for $π$ with the symmetry $z\\mapsto 2/z$, and the bound $μ(π)\\le 6.0446$",
+    "authors": [
+      "Michael Moor",
+      "Bastian Rieck"
+    ],
+    "published": "2026-11-27",
+    "summary": "We prove that the irrationality measure of $π$ satisfies $μ(π)\\le 6.0446$, improving the bound $7.1032\\ldots$ of Zeilberger and Zudilin (2020). Our proof uses the integrals $J_n=-i\\int_{1-i}^{1+i} f(z)^n dz/z=u_n+v_nπ$, where the rational function $f(z)=((z-1)(z-2))^5(z^2-2z+2)^3/(z^4(z^2-2)^4)$ is invariant under $z\\mapsto 2/z$. We bound the denominators of the rational numbers $u_n,v_n$ using primes that can be removed from $\\mathrm{lcm}(1,\\dots,4n)$, determine the exponential growth of $v_n$, and bound the decay of $J_n$. For $n=1$, this integral recovers Zu Chongzhi's approximation $355/113$. We also give an effective version: $|π-a/b| > b^{-6.0455}$ for all integers $a$ and $b\\ge 2$, improving Mignotte's exponent $20.6$ (1974), and an explicit $b_0(μ)$ for every $μ> 6.04459707$. The bound $6.0446$ is formalised in Lean 4 with Mathlib, whereas the formula for $b_0(μ)$ is formalised assuming four published estimates for Chebyshev's functions. The discovery of the integrand was largely carried out by an AI agent under human supervision.",
+    "url": "https://arxiv.org/abs/2611.37544v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.37276v1",
+    "title": "Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools",
+    "authors": [
+      "Dominik Mair",
+      "Daniel Baumgarten"
+    ],
+    "published": "2026-11-27",
+    "summary": "For decades, antenna design has asked how to arrive at a suitable structure: start from a known topology and tune or modify it, guided by experience and analysis, or let an algorithm, from evolutionary search to topology optimization, generate the structure. In November 2026, a further question arises: who chooses this route? We can already ask a general-purpose AI agent to carry out the complete design: build a model, run a full-wave solver and revise the design. Such an agent is a large language model, in our case Claude in Claude Code, that does not only answer in text but calls software tools in a loop: it starts a simulation, reads the result and decides the next step. Anyone whose solver offers its functions to such an agent through an MCP (Model Context Protocol) interface can try this today. More precisely, we must decide which parts of that process the agent should perform itself, and which it should delegate to tools that already contain our engineering knowledge. A standard patch, a microwave filter and an unfamiliar wearable antenna do not require the same design strategy. Our aim is a verified design with an appropriate amount of work. Below we describe where we stand, what is available and where we think the approach should go. A change is already visible: useful design autonomy depends on giving an agent access to suitable methods and allowing it to choose among them. That changes how we think about automation, specialized AI models and topology optimization.",
+    "url": "https://arxiv.org/abs/2611.37276v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.36767v1",
+    "title": "Flow-Field Design for Iron-Chromium Redox Flow Batteries Using the FlowBD-A1 Agent",
+    "authors": [
+      "Zekun Jiang",
+      "Shengwei Yuan",
+      "Junliang Xiao",
+      "Peihua Wu",
+      "Siao Zhang",
+      "Chunming Xu",
+      "Yingchun Niu",
+      "Tianhang Zhou"
+    ],
+    "published": "2026-11-27",
+    "summary": "In an iron-chromium redox flow battery, a better flow field must gain more in electrochemical performance than it costs in pumping power. FlowBD-A1 is an artificial intelligence (AI) agent for interdigitated flow-field design: it fits a Gaussian process (GP) to completed simulations and chooses the next designs by active learning or Bayesian optimization. We tested it by replaying 400 archived simulations, each described by channel depth and carbon-cloth utilization. Grouped five-fold validation gave a GP root-mean-square error of 0.737 percentage points and an $R^2$ of 0.891. Expected improvement and upper confidence bound recovered the highest archived efficiency (78.7748%) in all 40 runs within 120 evaluations, compared with 12 of 40 for random search. Most cases above 78% fell in a narrow utilization band (0.617-0.619), but the highest value lay at the sparsely sampled boundary (1.00). Uncertainty sampling found it within 25 evaluations in all 40 runs. Simulated fields show that this design's deep, wide channels and narrow rib drive the same flow through the electrode as neighboring geometries at the lowest inlet pressure. When simulations are expensive, these results favor exploring sparsely sampled regions early.",
+    "url": "https://arxiv.org/abs/2611.36767v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.36672v1",
+    "title": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
+    "authors": [
+      "Changyu Yao",
+      "Yizhou Wang",
+      "Emily G. Wright",
+      "Xuanying Lai",
+      "Jiahao Yan",
+      "Chunhao Bao",
+      "Jeffrey G. Catalano",
+      "Chuanwei Zhang",
+      "Chong Zu"
+    ],
+    "published": "2026-11-26",
+    "summary": "Integrating AI agents with scientific instruments creates opportunities for autonomous experimental discovery. Here we develop an end-to-end AI scientist that operates a quantum diamond microscope to investigate magnetic minerals and connects its measurements with mineralogical interpretation. With researchers setting goals and reviewing plans, the agent learns to operate the microscope from instrument documentation, calibrates the system, plans and executes measurements, and analyzes the results to decide subsequent experiments. We apply this workflow to mine tailings from a rare-earth-bearing deposit. By correlating the quantum magnetic imaging with electron microscopy, the AI scientist identifies nearly ten-fold variation in remanent magnetic moment among individual grains with similar electron image contrast. These results reveal magnetic heterogeneity that conventional electron microscopy alone does not distinguish, providing complementary information for critical mineral characterization. By coupling autonomous experimentation with physical reasoning, AI scientists offer researchers a route to scientific discovery beyond their existing expertise while substantially reducing hands-on effort.",
+    "url": "https://arxiv.org/abs/2611.36672v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.36650v1",
+    "title": "CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization",
+    "authors": [
+      "Victor Barres",
+      "Bharat Mekala",
+      "Aden Barton",
+      "Harin Lim",
+      "Leonardo Montes Quiliche",
+      "Ryan Silva"
+    ],
+    "published": "2026-11-26",
+    "summary": "Much of the difficulty of a job is organizational: it comes from the people around the work, and few agent benchmarks measure it. We introduce CoworkerBench, a new form of evaluation: an AI agent spends a workday as one of the coworkers in a simulated organization, on 100 tasks of everyday work built so that their difficulty is organizational, not technical. Its colleagues are LLM agents with roles, authority and goals of their own, and the environment controls when they act. To pass, the agent must know the limits of its work: what is not its own to decide, promise or share. Reviewers, and 54 professionals who did the same workdays themselves, validated the tasks' realism and fairness. The standard is the people's: asked to grade runs without the tasks' checks, four of five models we evaluate missed more than half of the failed runs. Deployed, an agent has one workday to get right, not the best of three. By that standard, we find that agents are not yet reliable: in three runs, the best solves 84.0% of tasks at least once but only 50.0% every time. They get the work done, but often decide, promise or share what is not theirs to: on average they pass 92.8% of the checks whose difficulty is technical, 69.7% of those whose difficulty is organizational and, among these, 61.3% of those that ask for discretion and fairness. More reasoning cuts failures to act by 30% but failures to hold back by only 10%. And a broad index of general capability, which tracks how a model does on the rest of its checks (r = 0.87), says little about whether it keeps a confidence (r = 0.30); that part of the work may not come with general capability, and must be measured on its own.",
+    "url": "https://arxiv.org/abs/2611.36650v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.36646v1",
+    "title": "AskWearables: Computed, Minimum-Necessary Context for AI Agents over Personal Wearable Data",
+    "authors": [
+      "Sai Varun Kodathala",
+      "Prashanth Pollishetty",
+      "Jaylen Cargill"
+    ],
+    "published": "2026-11-26",
+    "summary": "AI agents asked about a person's wearable data either read the whole record or fetch it through unrestricted tools, leaving computation and disclosure to the model. We present AskWearables, a broker in which a large language model (LLM) planner that never sees the stored record turns each question into a typed query over tested code, a policy gate releases the coarsest level that a per-agent, per-purpose grant allows, and the agent receives a short packet with a hash-chained receipt. Holding the agent and planner models fixed, we compare AskWearables with raw context and open tools across 9 models on 100 questions over a synthetic cohort with known ground truth. Pooled accuracy was 14 points higher with AskWearables than with raw context (95% interval 10 to 18), about 7 excluding raw-context runs that hit the output limit and a trend question whose reference matches the broker's rule. Accuracy rose significantly for 5 of 9 models (3 excluding those runs) and fell for none. Raw context put 12.5 times as much of the record in front of the model (for a 45-day export). AskWearables leaked in 1 of 300 privacy runs (raw context 55.0%, open tools 23.7%), with an invented figure: in every scenario the grant or release level withheld each scored quantity. On the Personal Health Insights Agent (PHIA) benchmark, AskWearables refused 84% of out-of-scope questions (raw context 48%) but was less accurate on answerable ones (50% against 56%). After two pre-registered steps, the deployed broker matched raw context on fresh answerable questions as worded (55% against 55%, six open-weight models) but not on PHIA's labels (40% against 47%).",
+    "url": "https://arxiv.org/abs/2611.36646v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.36220v1",
+    "title": "ARCH3D: Agentic Reconstruction of hierarCHical 3D building models",
+    "authors": [
+      "Ruiqi Cui",
+      "Thor Vestergaard Christiansen",
+      "Morten R. Hannemose",
+      "Jan Karlshøj",
+      "J. Andreas Bærentzen"
+    ],
+    "published": "2026-11-26",
+    "summary": "We introduce ARCH3D, a new method for generating hierarchical geometric 3D models of buildings from photographs using an AI agent. Our work is motivated by the increasing focus on recycling materials and repurposing rather than demolishing buildings. Both recycling and repurposing require semantically rich and geometrically accurate building models to assess the types and quantities of structural elements. Purely visual representations, such as those produced by Neural Radiance Fields (NeRFs) or 3D Gaussian Splatting, and 3D surface reconstructions, such as polygonal meshes produced by methods like NeuS, do not inherently provide this information. Our method uses the agent's ability to interpret photographs and recognize individual objects. The agent also measures building elements using semantic cues from segmentation masks and geometric information from dense COLMAP reconstructions. These measurements and visual observations guide the construction and iterative refinement of the 3D building model. The hierarchical structure of the 3D building produced by our method makes it straightforward to remove or modify attached objects, temporary installations, and interior furnishings. Furthermore, they contain functional elements such as doors and windows. We evaluate our method on diverse building datasets and compare it with existing work. Our ablation study examines how harness control, GPT model variants, and reasoning effort affect reconstruction quality, alongside their time and token costs.",
+    "url": "https://arxiv.org/abs/2611.36220v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2611.34934v1",
     "title": "Attack Policy Selection can Mislead Monitor Evaluators",
     "authors": [
@@ -615,149 +763,6 @@
     "published": "2026-11-20",
     "summary": "As AI agents ship more code with minimal human oversight, code review becomes the critical quality-control checkpoint -- but one without a reliable, objective verifier: review quality is nuanced and ultimately a judgment call by the PR author. Existing benchmarks are structurally misaligned with this: annotators are third-party reviewers, like the bots they evaluate, not the PR authors who actually decide what to fix. They also rely on small, static issue sets that require full re-evaluation as tools update, limiting how frequently progress can be tracked. We introduce CodeReviewBench, built on a fundamentally different signal: revealed developer preferences -- if a developer acts on a bot's suggestion, we treat it as useful; if they ignore it, we do not. This signal is mined daily from the public GitHub event stream, yielding 500K+ judged PRs across 18 tools, and refreshes continuously as tools evolve. We validate the developer preference against an independent offline benchmark: the two agree on precision rankings and independently detect the same product updates within days of vendor releases. Together, these form the benchmark.",
     "url": "https://arxiv.org/abs/2611.26942v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.26624v1",
-    "title": "PlayCraft: Designing Engaging Games from Agent Play Experience",
-    "authors": [
-      "Weihao Cheng"
-    ],
-    "published": "2026-11-19",
-    "summary": "Recent AI agents can generate playable games, but these games are not necessarily engaging. Mastery is a key source of engagement, yet designing for it requires extensive human play and tuning. We propose PlayCraft, an automated framework that uses a vision-based agent to play games and draws on its detailed play experience to revise them for mastery. Starting from an initial game, PlayCraft alternates between playing and crafting. In the playing stage, a player agent watches the game screen, uses the controls, and pursues the game objective over repeated episodes while retaining memory. After each episode, it reports its progress, outcomes, decisions, and reflections. In the crafting stage, a crafter agent uses these reports to revise the game. It estimates player abilities, predicts performance at different proficiency levels, and compares those predictions with a target learning progression. It diagnoses the game and addresses the gaps by giving players meaningful opportunities to improve through better decisions and execution. We evaluate games in fresh runs with player agents across three intelligence settings, measuring learning gain and learning slope. Compared with the initial games, PlayCraft yields larger learning gains and steeper learning slopes in most games. It also outperforms the baselines on the macro-average of each metric at every intelligence setting.",
-    "url": "https://arxiv.org/abs/2611.26624v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.26503v1",
-    "title": "JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own",
-    "authors": [
-      "Shibo Zhou",
-      "Tianqi Hong",
-      "Zheng Yan",
-      "He Yang"
-    ],
-    "published": "2026-11-19",
-    "summary": "Power electronics is central to the energy transition, but developing new hardware still relies on human-led design, fabrication, testing, and iteration. We present JARVIS, an embodied AI agent that autonomously closes this loop for circuit boards. JARVIS maintains machine-specific capabilities and constraints, scans its workspace using a robot-mounted 3D scanner, and constructs an executable digital twin in which it rehearses robot motions, fabrication steps, and circuit behavior before consuming materials. A single text instruction initiates the physical experiment. Using unmodified desktop equipment, the agent coordinates a robot arm, a PCB printer that deposits conductive silver ink and solder paste, and a pick-and-place machine. It verifies progress using cameras and sensors, then tests the fabricated circuit with an OPAL-RT real-time simulator and an oscilloscope. Based on the measurements, JARVIS diagnoses deviations from the design and generates a revised design in KiCad for subsequent rehearsal. In a demonstration involving a 60 Hz notch filter for grid-connected converter sensing, JARVIS completed a first-run experiment in 2 h 39 min without human intervention, achieving 50.6 dB attenuation at 60 Hz. Its digital-twin rehearsal identified five issues before fabrication, including a test criterion that would have incorrectly rejected a functioning board. During execution, the agent also resolved encountered faults autonomously. These results demonstrate an integrated agent-driven workflow for physical design, fabrication, measurement, and iterative improvement of power-electronic circuitry. To our knowledge, JARVIS is the first system in power electronics in which an agent closes the physical design-build-test-learn loop for circuit boards.",
-    "url": "https://arxiv.org/abs/2611.26503v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.26335v1",
-    "title": "ClosureBench: A Benchmark for Reasoning under Closure Assumptions",
-    "authors": [
-      "Francesco Belardinelli",
-      "Flavio Corradini",
-      "Matteo Leonesi"
-    ],
-    "published": "2026-11-19",
-    "summary": "AI agents built on large language models (LLMs) often answer questions from incomplete records. Missing information might be interpreted as unknown or false, depending on the completeness of the source. Current evaluations fail to distinguish these two aspects, as they are usually interwoven with other reasoning demands. We present ClosureBench, a benchmark that tests whether LLMs follow the stated rules for dealing with missing information. Every base scenario is tested under OWA, CWA, and LCWA, and only the treatment of missing information changes between variants. ClosureBench provides a verified base benchmark as well as agent extensions for action choice, source scope, and updates. A model is considered correct on a base scenario only if it provides correct answers in all of its closure variants. Across 960 instances, overall accuracy can mask substantial closure mistakes. Models achieve overall accuracy from 71.18% to 99.86% across replicated runs, but their core switch accuracy, measured on the scenarios whose gold label actually changes with the contract, varies between 18.23% and 99.31%. Large discrepancies emerge under LCWA. For example, some agents choose unknown despite the prompt indicating that missing information should be treated as false. Our findings demonstrate that evaluations of AI agents should not only measure whether agents can reason over existing facts but also whether they use the appropriate assumption when information is absent.",
-    "url": "https://arxiv.org/abs/2611.26335v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.26296v1",
-    "title": "SKILL.PNG: Learning Agent Skills in Pixel Space",
-    "authors": [
-      "Maximilian Seeth",
-      "Chengzhi Martin Hu",
-      "Marie Kempkes",
-      "Paul Röttger",
-      "Leo Schwinn"
-    ],
-    "published": "2026-11-19",
-    "summary": "AI agents are commonly specialized for new tasks and domains using skills, i.e. natural language instructions placed in their context. However, the discrete nature of textual skills prevents continuous optimization. Gradient-based approaches such as finetuning, on the other hand, are typically model-specific, preventing skill transfer across different agents. Since many agents today are built on vision-language models (VLMs), we can address these limitations by introducing Skill.png: a method for obtaining skill-like image inputs whose pixels are optimized with gradient descent through the vision encoder of a frozen VLM. Image skills are compatible with any VLM, and a single image can be optimized jointly for an ensemble of models. We show that Skill.png significantly outperforms state-of-the-art textual skills optimized using frontier LLMs in 9 of 16 settings (across 4 VLMs and 4 benchmarks) while requiring only 64 to 256 image tokens instead of roughly 900 to 2000 text tokens at inference time. Hybrid skills, i.e. text and image skills jointly optimized, further improve agent performance. Moreover, an image optimized with an ensemble of VLMs can successfully transfer across the models in the ensemble. Skill.png thus presents the first agent skill that can be optimized with gradient descent while retaining transfer benefits of text skills. Our code is available at: https://github.com/omseeth/skill.png",
-    "url": "https://arxiv.org/abs/2611.26296v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.26248v1",
-    "title": "TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs",
-    "authors": [
-      "Yang Wan",
-      "Linchao Zhu"
-    ],
-    "published": "2026-11-19",
-    "summary": "AI agents are increasingly expected to act as AI scientists, which requires three increasingly open abilities: carrying out a given computational workflow correctly, choosing the next measurements from a given design space, and designing their own experiments. Existing benchmarks mainly evaluate the first two abilities, in a terminal or in a closed loop that selects from predefined candidates. Evaluating the third ability requires reliably executing an experiment that an agent designs, with readings grounded in a real laboratory. We introduce TwinLab-Bench, which evaluates AI scientists on self-designed experiments in 52 tasks from laboratories in the physical sciences, the life sciences, and engineering. The benchmark supports more than 100 experimental action types, and the agent's report is scored by comparison with a hidden answer taken from real laboratory records. Each task has its own TwinLab agent, an agent that serves as the environment and executes the experiments that the tested agent designs, reading the raw materials of the laboratory and calling calculators that are built from its records. Compared with a language model that sees only the task description, the TwinLab agent almost eliminates readings that deviate from the real records and inconsistent answers to a repeated request, and closed-book probes control for answers recalled from memory. We find that these tasks remain hard for frontier models: the strongest, Claude Fable 5.2, averages a score of only 45.0, and we conduct an empirical study of where it fails.",
-    "url": "https://arxiv.org/abs/2611.26248v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.26036v1",
-    "title": "Presenting Your Figures: Data-informed Animated Transitions Across Scientific Figure Panels",
-    "authors": [
-      "Lu Ying",
-      "Can Liu",
-      "Yuxiao Yang",
-      "Jianing Yin",
-      "Xiaolin Wen",
-      "Yong Wang"
-    ],
-    "published": "2026-11-19",
-    "summary": "Multi-panel figures are commonly used in research papers to show scientific data, and researchers often reuse them when presenting their work. Presenting these figures often involves explaining how data across chart panels are related. Animated transitions can progressively reveal these relationships, but two static panels specify only the endpoints, leaving what intermediate keyframes should show and how the transition should progress unclear. To support transition design across diverse scientific figures, we developed Figure Space and Transition Space through iterative analysis of 48 published multi-panel figures across eight scientific subject areas. Figure Space represents panel composition, data transformations, and visual encodings while retaining the links needed to trace panel results back to records. Transition Space uses this representation and source data to construct and sequence keyframes that make corresponding data visible and align them while preserving the meaning of each panel's position encodings. Building on these spaces, we developed FigFlux, a human-in-the-loop authoring system that guides AI agents in generating animated transitions from a multi-panel figure and its associated materials. Researchers can revise keyframes in natural language before animation generation. We evaluate FigFlux through cross-domain case studies, a study with 16 scientific authors, and expert assessment. Authors reported lower overall workload than with their familiar tools, while experts gave FigFlux transitions higher ratings than transitions created with participants' familiar tools or generated by AI alone. The example gallery have been published online: https://figflux.github.io.",
-    "url": "https://arxiv.org/abs/2611.26036v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.26003v1",
-    "title": "AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations",
-    "authors": [
-      "Alexandra Starostina",
-      "Alexander Hermann",
-      "Mahish Guru",
-      "Kartik Bali",
-      "Roland Aydin",
-      "Christian C. Cyron"
-    ],
-    "published": "2026-11-19",
-    "summary": "Simulation-driven design of real engineering components has to meet three conditions at once. It runs on few solves, since a nonlinear finite-element simulation of a 3D part takes hours; its design space has many values, the hundreds to thousands of values of the part's CAD model; and a better design often needs a redesign, coordinated changes of the part's proportions rather than local polishing of its surface. Automated optimisers meet at most two of these conditions. Classical optimisers, Bayesian or derivative-free, need a person to cut the design down to a few parameters, and on all the values they need far more solves; industrial shape optimisers move every surface node of the mesh in one solve per cycle, but only in small steps that polish rather than redesign. We ask whether a general-purpose large language model (LLM) can meet all three by joining what it knows with what the simulation shows. GPT-6 Astra edits a magnesium stent through a CAD geometry parametrisation of about 1,650 values, with a budget of 15 simulations; every proposal is built in CAD, meshed and simulated with large-deformation plasticity and contact, and the LLM reads the full results of every solve. Within that budget it lowered the objective, a high percentile of the strains in the stent's bends, by 32%; on the same budget, the industrial shape optimiser Tosca improved the original design by a tenth and then stopped improving. An earlier GPT-6 Astra design, 25% lower in the same objective, was checked in an independent, higher-fidelity model of the full deployment with crimping and damage: it was 14% less strained than the original after the full chain, and its most damaged spot began to fail later and carried 63% less damage at full expansion. LLMs can thus join their learned knowledge with simulation data to adjust more than a thousand design values and reach valid designs with real improvements.",
-    "url": "https://arxiv.org/abs/2611.26003v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.25985v1",
-    "title": "Law at the Speed of AI: Critical Legal Infrastructure for the Machine Age: Autonomy Under Law Architecture (AULA)",
-    "authors": [
-      "Natasha E Blycha",
-      "James Myint",
-      "Chen Feng",
-      "Dr Amani Soysa",
-      "Koshin Jama",
-      "Schellie-Jayne Price",
-      "Matthew Blycha"
-    ],
-    "published": "2026-11-19",
-    "summary": "The global deployment of autonomous AI agents within and across organisations exceeds the governance infrastructure available to constrain it. Agent communication and authentication protocols, principally the Model Context Protocol and the Agent2Agent Protocol, are maturing quickly, but maturity at the protocol layer does not produce legal legibility at the governance layer. Runtime enforcement written by the deploying organisation fixes the resources an AI agent can reach, not the authority under which it acts. Legal legibility is the capacity of a legal system to recognise, interpret and regulate activity by mapping it onto legal personhood, property, rights and liabilities. Existing (analogue) legal infrastructure cannot supply it for autonomous deployment. The resulting deficit is bidirectional. It concerns the attribution of liability when an AI agent causes harm, and the allocation of rights, including data and economic rights, generated by agentic activity and by the AI agent itself as a source of value and form of property. This paper characterises that deficit as the legal attribution gap, a material and unaddressed risk to economies, organisations and citizens that is magnified in cross-organisational multi-agent deployment. The paper describes the Autonomy Under Law Architecture (AULA), in which AI systems and data assets are registered as legal objects anchored to one or more identified legal persons, governed by cryptographically tethered smart legal instruments and evaluated at runtime. Each smart legal instrument can carry a legal context clause, through which the legislation, regulation and judicial decisions in force at the time of the act are given practical and legal effect in that evaluation. Infrastructure of this kind is a precondition for the continued function of any legal, property and economic system with both human and autonomous machine stakeholders.",
-    "url": "https://arxiv.org/abs/2611.25985v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.25779v1",
-    "title": "Intelligent Imaging of Thermal Transport in Nanostructures",
-    "authors": [
-      "Xin Qian",
-      "Te-Huan Liu",
-      "Xiaobo Li",
-      "Ronggui Yang"
-    ],
-    "published": "2026-11-19",
-    "summary": "The ability to measure thermal properties and visualize heat transport processes with high spatial resolution is becoming increasingly important for materials discovery, next-generation electronics, and advanced manufacturing. As critical dimensions and architectures of novel materials and high performance electronics shrink and become more heterogeneous, thermal transport is no longer governed by bulk material properties alone, but by local variations in microstructure, such as interfaces and defects, while the operating conditions can also play a role. With the development of non-contact pump-probe thermoreflectance techniques, specific heat, thermal conductivity, and interface conductance can be mapped either through wide-field thermos-reflectance images or by scanning technique. However, key challenges remain such as the balance between imaging throughput and measurement accuracy, the extraction of multiple parameters with high confidence, and non-intrusive subsurface characterization, etc. This Review highlights recent advancements in artificial intelligence (AI)-assistance in high-throughput data processing, visualizing interfacial thermal transport, and nonintrusive subsurface analysis, and offers outlooks for future research directions such as spectral mapping of heat carriers, three-dimensional property mapping, and AI-agentic experimental designs. We anticipate this Review will motivate future efforts in combining AI with experimental techniques to achieve unprecedented capabilities for thermal characterization of nanoscale materials and device characterization, facilitating materials discovery and electronics revolution.",
-    "url": "https://arxiv.org/abs/2611.25779v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.25599v1",
-    "title": "Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents",
-    "authors": [
-      "Meghana Aparna Sistla",
-      "Alaia Solko-Breslin",
-      "Somesh Jha",
-      "Aditya Kanade",
-      "Krishnamurthy Dj Dvijotham"
-    ],
-    "published": "2026-11-19",
-    "summary": "Autonomous AI agents are increasingly deployed for long-running tasks that execute arbitrary shell commands or programs. However, these actions can result in unauthorized network requests or persistent, malicious changes to the user's file system, processes, or privileges. Existing defense mechanisms rely on either LLM-based monitors, which lack provable safety guarantees, or stateless policy enforcement layers, which miss multi-step data flows and execution side-effects unmodeled by the policy language (e.g., network calls initiated inside a Python script). We introduce Tether, a framework for runtime enforcement of stateful security policies over the observed side-effects of an agent's actions. Tether executes each proposed action in an ephemeral, isolated sandbox, inferring abstract action semantics from observed system calls. Tether then enforces stateful policies over these inferred semantics, permitting actions to proceed only if they comply with the policy. Policies and action semantics are defined in an embedded DSL in Lean 4 capable of expressing diverse constraints, including information flow control (IFC), access control, and network security policies. Because actions can propagate labels from sources to destinations, a single rule can enforce fine-grained IFC policies across multi-step execution flows of arbitrary length. Expressing policies in Lean enables formal verification that they satisfy global security invariants (e.g., preventing network access after reading a sensitive file). We evaluate Tether on realistic coding-agent benchmarks across both benign and adversarial trajectories. With a single policy shared across all tasks, Tether blocks 100% of in-scope attacks while maintaining a benign false-positive rate under 5%.",
-    "url": "https://arxiv.org/abs/2611.25599v1",
     "source": "arXiv"
   }
 ]
