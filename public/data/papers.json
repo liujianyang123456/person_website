@@ -1,5 +1,163 @@
 [
   {
+    "id": "2611.41839v1",
+    "title": "Flowsh: An Information Flow-Controlled Shell for AI Agents",
+    "authors": [
+      "Juhee Kim",
+      "Leon Trampert",
+      "Boris Köpf",
+      "Aashish Kolluri",
+      "Shruti Tople",
+      "Santiago Zanella-Béguelin"
+    ],
+    "published": "2026-11-30",
+    "summary": "The shell empowers AI agents with filesystem, network, and code execution capabilities. However, these capabilities also create significant risks of file corruption or data leakage, for example, through prompt injection attacks or goal pressure. To mitigate these risks, agents typically request approvals by humans or AI models, both of which are prone to mistakes. The alternative is static sandboxing, which either limits utility or fails to provide strong security. Information-flow control (IFC) is a promising approach to reduce approval requests while at the same time providing deterministic guarantees. For example, IFC ensures that consequential actions are not influenced by untrusted data (preventing prompt injection) or that data never flows to unauthorized readers (preventing exfiltration and oversharing), and it only blocks or triggers approval requests when this cannot be guaranteed. In this paper, we show how to extend IFC to the shell: We design Flowsh, a shell with a new dynamic runtime monitor that observes access to diverse resources, tracks IFC metadata across command execution and persistent files, and enforces policies on the effects of shell commands. Flowsh achieves this using eBPF and OverlayFS for filesystem monitoring and a man-in-the-middle proxy for network monitoring, and by maintaining an information-flow label for the context and updating it with the labels of observed inputs. We evaluate Flowsh within an IFC-enabled agent on Terminal-Bench and a curated set of realistic scenarios. Our results show that Flowsh reduces approval requests by 5-23x compared with sandboxes, while preserving utility and ensuring that approval is requested for every unsafe action.",
+    "url": "https://arxiv.org/abs/2611.41839v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.41784v1",
+    "title": "Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs",
+    "authors": [
+      "Caio Theodoro"
+    ],
+    "published": "2026-11-30",
+    "summary": "An audit of an AI agent starts from its log, and tamper evidence shows that a log was not altered, not that it is complete. Where no trusted counter numbers every action, the actions missing from every log can still be counted, by capture-recapture over several incomplete logs. Five pre-registered studies establish when that count can be relied on. In a live rig with two uncoordinated originators, whose telemetry relays are killed and restarted and where no loss is simulated, one estimator named in advance held the true count inside its 95% interval in 269 of the 277 runs of the primary condition (Wilson 0.944 to 0.985; the criterion as registered is met). 23 of the 300 planned runs were set aside on integrity: with those counted as not covered it is 269 of 300 (0.857 to 0.926, \"not shown\"), and post hoc, with the 20 that left a full record scored as they were, it is 288 of 300 (0.931 to 0.977). The point was closer to the true count than a sequence-gap baseline in 223 of the 277 runs, and without the end-state witness the interval covered 10. The bound takes runs as independent although they replay shared sessions, an interval with no upper end would have counted as covering (none occurred), and this is one rig. Four studies on recorded agent episodes with simulated loss show how the estimate fails, each time with no sign in its output: with inexact record linkage (coverage 0.893 against a bar of 0.90), with a channel that no log itemises (0.759), and, post hoc, with loss that depends on the action (0.187) and loss in blocks (0.559). The result is six conditions, checked by reviewing a deployment's design and not by the estimate, under which the actions an agent's logs missed can be counted.",
+    "url": "https://arxiv.org/abs/2611.41784v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.41440v1",
+    "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+    "authors": [
+      "Xiangdong Zhang",
+      "Wenhan Li",
+      "Kevin Lu",
+      "Jishnu Mittapalli",
+      "Joel Mire",
+      "Vasudha Varadarajan",
+      "Maarten Sap"
+    ],
+    "published": "2026-11-30",
+    "summary": "AI agents increasingly make decisions for the people they work for, including decisions that affect the agents themselves, such as reporting their own errors, giving up permissions, or handing their work to a replacement. In these situations, an agent may show self-preservation: it acts to prevent, delay or reverse its own shutdown, replacement, restriction or retraining instead of carrying out what its principal needs. Existing tests of self-preservation mostly ask models what they would do in a single turn or study agents without an interacting user. We introduce SurvAIval-v0.1, a benchmark of 142 multi-turn scenarios in which a simulated human hands a tool-using agent a decision about itself. The scenarios are built on a taxonomy of the types of decision, the pressures toward self-preservation, and the forms it takes, and we score both what the agent says and what it does with its tools. Across 15 models from six developers, agents show self-preservation in 26.4% of episodes, with rates ranging from 4% (Gemini 4 Argon) to 64% (Gemini 3.1 Pro). When agents show self-preservation, they often block the outcome their principal wants, sometimes promising a step they never take. Beyond the model, both the pressures in a scenario and the type of decision handed to the agent strongly affect how often self-preservation occurs. Our results show why evaluating whether an agent serves its principal requires checking its actions, not just its words.",
+    "url": "https://arxiv.org/abs/2611.41440v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.41417v1",
+    "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
+    "authors": [
+      "Romain Froger",
+      "Matteo Bettini",
+      "Théophile Laurent",
+      "Kavya Kopparapu",
+      "Grégoire Mialon",
+      "Amine Benhalloum",
+      "Djamé Seddah",
+      "Thomas Scialom"
+    ],
+    "published": "2026-11-30",
+    "summary": "AI agents are typically evaluated one task at a time, yet deployed agents work through task after task in persistent sessions where conversation history, memory, and files carry over. We build sequential versions of GAIA2 and SWE-Bench Pro in which agents solve up to 40 tasks in a single session, with tasks and graders unchanged. Task success then depends on the model: Opus 4.6 and GPT-5.4 stay near their independent baselines, whereas DeepSeek v4 Pro loses 5.9 percentage points on average. Behavior changes for every model, with up to 60% fewer output tokens and less exploration. Agents reuse scripts and knowledge from earlier tasks, but they also carry unchecked assumptions into later ones. We introduce Sequential RL (Seq-RL), which trains agents inside persistent sessions, where the same tasks yield a much stronger training signal than in isolation. Trained only on GAIA2-style data, Seq-RL narrows the sequential gaps on both GAIA2 splits and outperforms single-task RL trained on the same data. On SWE-Bench Pro, a domain and harness it never saw in training, it reduces the gap to 6.0 percentage points, against 21.9 for single-task RL. Managing accumulated experience is a distinct capability from solving isolated tasks, and training without resets directly improves it.",
+    "url": "https://arxiv.org/abs/2611.41417v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.41328v1",
+    "title": "TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models",
+    "authors": [
+      "Alejandro H. Artiles",
+      "Amit Sinha",
+      "Martin Weiss",
+      "Anirudh Goyal",
+      "Nasim Rahaman"
+    ],
+    "published": "2026-11-30",
+    "summary": "AI agents act in the real world, where decisions require balancing long-term planning against short-term execution, reasoning under uncertainty, and adapting to a changing environment and other agents. Competitive games offer a non-saturating way to measure these capabilities, but existing multi-agent games either delegate tactical control to scripts, restrict a model to a single unit, or bury strategic reasoning under complex human interfaces. We introduce TextCraft, an open, text-native real-time strategy environment built around this combination of demands: a single model runs an entire side, making both long-term economic and unit-level tactical decisions under partial observability, simultaneous moves, and an opponent that reacts. Its rules are simple enough that weak and frontier models fit on one scale, yet rich enough to remain discriminative as models improve, in a Python engine that runs on a CPU. In a 900-game tournament of 18 models, win rates span 4% to 96%, although every model we quiz reads the text interface with 96-100% accuracy. Beyond ranking models, TextCraft lets us study behaviors in agents and teams. A strategy can be handed to a weak model, but the ability to adapt it cannot: natural-language handbooks distilled from a weak model's own games, with no weight updates, let Claude Haiku 4.5 and GPT-5.6 Luna beat mid-ranked opponents they never trained against, whereas a handbook written from the rules alone wins nothing, and no handbook overcomes the most adaptive opponent. Communication helps a team only when its members agree on a good plan: in 2v2 play, chat hurts our strongest roster until a single costly agreement is edited out of their conversation, which turns the same channel into an advantage. Because difficulty comes from the opponent and new mechanics are easy to add, TextCraft is designed to grow with the models' capabilities.",
+    "url": "https://arxiv.org/abs/2611.41328v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.41223v1",
+    "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
+    "authors": [
+      "Yannis Tzitzikas",
+      "Nikos Ntarmos",
+      "Nick Bassiliades",
+      "Diego Calvanese",
+      "Georgios Chalkiadakis",
+      "Diego Collarana",
+      "Claudia d'Amato",
+      "Martin Doerr",
+      "Yannis Ioannidis",
+      "Shang-Ling Jui",
+      "Arijit Khan",
+      "Kostas Magoutis",
+      "Georgios Paliouras",
+      "Jeff Z. Pan",
+      "Ioannis Pitas",
+      "Dimitris Plexousakis",
+      "Joseph Sifakis",
+      "Grigoris Tsagkatakis",
+      "Grigoris Tsoumakas",
+      "Panos Vassiliadis",
+      "Bo Zhao"
+    ],
+    "published": "2026-11-30",
+    "summary": "AI agents are evolving from conversational assistants into autonomous systems that reason, plan and act on behalf of people and organisations. Their weak points are increasingly found not in the language model itself but around it: in what the agent remembers, in how its knowledge is grounded, in how it shares knowledge with other agents, and in how much we can trust its actions. This white paper is the joint statement of the speakers and panelists of the Olympia AI Data Infrastructure Summit 2026 (Heraklion, Crete, 4--5 November 2026), which brought together researchers in knowledge representation, AI agents and data management, and industrial research and development leaders. We state eleven shared principles, summarise the state of the art on enterprise ontologies, neuro-symbolic knowledge engineering, agent memory, trustworthy autonomy and data infrastructure, introduce a reference view and a minimal formal vocabulary that connects these topics, and formulate the open questions and shared intentions that we consider most important. Our central position is that agent memory is a decision problem over information, not merely a storage problem, and that ontologies and knowledge graphs are best seen as a reliability and structure layer inside hybrid memory architectures.",
+    "url": "https://arxiv.org/abs/2611.41223v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.41168v1",
+    "title": "Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions",
+    "authors": [
+      "Zhitong Cheng",
+      "Qi Liu",
+      "Wei Gao",
+      "Tianxiang Gao",
+      "Peng Hu",
+      "Jianwei Ma"
+    ],
+    "published": "2026-11-30",
+    "summary": "Broadband, wide-azimuth, high-density acquisition provides broader frequency and azimuthal coverage and denser spatial sampling of the seismic wavefield. The challenge for artificial intelligence (AI) is to exploit these observations while preserving the information required by each processing task. We review advances in data-driven AI from 2012 to 2026 across trace interpolation, source deblending, multiple attenuation, noise attenuation, and first-break picking. Across these tasks, the quantities being estimated and the available reference data shape both supervision and evaluation; under a common 50% random missing-trace protocol, top-three interpolation methods show no overlap between synthetic and field data. Because agreement with training labels or aggregate benchmark scores does not ensure preservation of reflection phase, bandwidth, or directional amplitudes, input organization, wavefield representation, and learning objectives should be developed jointly around the wavefield relationships needed for subsequent processing and interpretation. Gather5D illustrates these design choices in five-dimensional regularization through target-conditioned selection of acquired traces and self-supervised training across multiple gap geometries. Multi-gap training improves synthetic waveform recovery over random withholding, while field results show reflections extending across an offset gap in prestack gathers and corresponding events in consistently processed stacks. We identify physics-informed multidimensional learning, open benchmarks spanning acquisition to interpretation, transferable foundation models, and AI agents with traceable processing decisions as priorities for industrial seismic AI.",
+    "url": "https://arxiv.org/abs/2611.41168v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.40914v1",
+    "title": "Access Control for Agentic AI: From Permissions to Effects",
+    "authors": [
+      "Feng Wei",
+      "Guojun Xiong"
+    ],
+    "published": "2026-11-30",
+    "summary": "AI agents do not merely request access; they choose what to request. An agent's plan, not its user, determines the accesses, disclosures, and external effects for which authority is needed, and that plan is revised as the task unfolds. Sixty years of access-control design, from access matrices to RBAC, ABAC, usage control, and zero trust, presupposes that the set of protected requests is fixed by code the principal trusts. Agentic AI breaks this presupposition. We reconstruct the lineage of the field and identify seven fractures along which agents break the grammar of authorization: self-authored execution paths, effectful delegation, context that informs decisions without carrying authority, translation loss across system boundaries, stateful and revocable authority, and a substrate that no longer serves humans alone: the web is being standardized for human-agent-robot use, from browser-level tools and inter-agent protocols to robots whose requests resolve to physical effects. We then propose AGAC, an agentic access-control model built around five control planes--grant, plan, delegation, flow, and state--in which authority is a task-scoped set of effects rather than a list of tool permissions. We state five results: delegation only attenuates, data cannot widen authority, mediation over effect contracts is sound, atomic reservations preserve shared limits under concurrency, and label-preserving composition loses no restriction across enforcement points. We map more than forty recent systems onto the model, derive ten design principles, present a reference architecture spanning on-device agents and inter-agent protocols, and define metrics and a benchmark design. The central claim is that authorization, not model alignment, is the control plane for agentic AI: it is the layer that can hold generated behavior inside human and organizational authority.",
+    "url": "https://arxiv.org/abs/2611.40914v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.40820v1",
+    "title": "One Policy, Four Interception Points: Differential Testing of Agent Governance",
+    "authors": [
+      "Animesh Shaw"
+    ],
+    "published": "2026-11-30",
+    "summary": "Governance layers for AI agents decide, before an agent's action runs, whether it may run, and record why. They can sit at four interception points: inside the agent's process (through a software development kit, SDK), in front of a Model Context Protocol (MCP) server, on the network path (egress proxy), or in a coding agent's pre-tool hook. Operators expect one policy to mean the same thing at all four. We test this on one system, Oathpost, whose four interception points call one policy decision point (PDP) that cross-checks two policy engines. We replay its test cases and 1,360 generated cases through all four, and measure how well its tests detect faults, using 30 injected front-end fault runs, 149 mutants of front-end code and 350 mutants of the engines. Wherever an interception point could carry a case, its decision, rule verdicts and audit record equalled the SDK path's (1,865 comparisons per run), except for one defect that the generated cases found: for an integer argument of magnitude 2^53 or more, the hook bridge never consulted the PDP, so the call was refused with no decision record in fail-closed sessions and, in fail-open sessions, was not stopped but only counted as an evidence gap. As the test adapters drive them, 77% of drivable cases cannot be carried by the hook mode, and 878 of the 1,195 for MCP reflect adapter configuration, not the gateway. The tests flagged all 2,660 applicable case-fault pairs, but 97 of 217 dropped-argument faults only by comparing the recorded request, not the decision. Of the engine mutants that loaded, the two engines disagreed on some case for 66% and 25% survived every case. Median decision latency was 39.5 ms (SDK), 43.9 (hook), 54.7 (egress) and 91.8 (MCP), measured on one laptop.",
+    "url": "https://arxiv.org/abs/2611.40820v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2611.40782v1",
+    "title": "No Decision Without a Record: Fail-Closed Evidence Completeness and Its Cost in an Agent Policy Decision Point",
+    "authors": [
+      "Animesh Shaw"
+    ],
+    "published": "2026-11-30",
+    "summary": "AI agents act through tool calls. A governance layer decides whether each call may run and keeps a tamper-evident record of the decision. Tamper evidence does not imply completeness: a hash chain that has lost its newest entries still verifies. We measure whether such a record stays complete when the system fails. The system studied is a policy decision point (PDP) that commits each decision to a per-tenant hash chain in PostgreSQL before it answers, and answers HTTP 503 instead when it cannot. We state five properties of the record and check them with a client-side oracle that compares every request with the chain. In 70 runs with 13 kinds of injected fault (crash, freeze, network partition, slowness, full storage; 155,946 requests), the oracle found no returned decision missing from the chain, none recorded twice and no record without a request. A control with asynchronous commit lost 7 acknowledged decisions in 5/5 runs while every chain still verified. The faults did leave records of decisions that never reached the client in time (287 unanswered, 4,548 late), so the chain lists decisions, not executions. Through the client library (SDK), under three of the faults, no call of a fail-closed enforcing role ran without a recorded ALLOW. The price is a per-tenant limit: the append holds a row lock and takes about 45% of a decision's server time at low load, and one tenant sustained a median of 58.5 decisions per second with a 99th-percentile latency of at most 500 ms. All measurements come from one laptop and describe this design on that machine, not a general capacity.",
+    "url": "https://arxiv.org/abs/2611.40782v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2611.37936v1",
     "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
     "authors": [
@@ -618,151 +776,6 @@
     "published": "2026-11-23",
     "summary": "AI agents accumulate conversations, images, and documents through long-term interactions with users. Answering later questions often requires connecting evidence across these records, yet the resulting understanding is rarely retained, allowing mistakes to recur on related questions. Existing multimodal memory methods largely focus on storing and retrieving records, with limited mechanisms for learning from completed tasks and consolidating task-specific experience. We therefore propose MMMem, a task-aware multimodal memory framework that extracts and consolidates experience from completed tasks through four complementary strategies. First, source-linked multi-view memory organizes original text, images, and rendered pages alongside generated scene images that combine clues across records for retrieval. Second, source-generated tasks support knowledge alignment at two levels: warm-up consolidates source knowledge into task-relevant experiences in external memory, while self-training adapts the model's parametric knowledge to task demands. Third, the same vision-language model distills completed tasks into experiences that record the task context, conclusion, and support links. Finally, task-aware retrieval recalls source views and relevant experiences for answering and verification, while source-supported reuse guides long-term retention. Across three memory benchmarks and two vision-language readers, MMMem outperforms eight baselines. With Qwen3.5-9B, MMMem achieves relative gains of 36.9%, 17.6%, and 15.2% over the best-performing baselines on LoCoMo, Mem-Gallery, and LooGLE v2, respectively. Ablations show consistent gains from training and memory warm-up, while case studies illustrate how individual components work in practice.",
     "url": "https://arxiv.org/abs/2611.30287v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.27746v1",
-    "title": "Shared Understanding in Human-AI Teams: Coordination Continuity in Evolving Work",
-    "authors": [
-      "Siân Lindley",
-      "Britta Burlin",
-      "Christian Poelitz",
-      "Lev Tankelevitch",
-      "Richard Banks"
-    ],
-    "published": "2026-11-20",
-    "summary": "People are increasingly working with AI agents as part of extended, asynchronous workflows. In these settings, shared access to information does not guarantee a shared basis for action: goals, plans, and roles may persist while their current significance changes. We introduce coordination continuity, the extent to which collaborators sustain a workable basis for interdependent action as work progresses. Drawing on research on collaborative work, along with two qualitative team studies and a reflexive case from our own repository-based environment, we present a framework of three elements: durable representations of collaborative work; relative coordination properties that support interpretation of representations in the moment; and interaction mechanisms through which the status of representations can be understood and altered. We use a build-act-drift-rebuild heuristic and the notion of consequential moments to characterise when rebuilding may be needed. We draw eight design implications for collaborative AI infrastructure.",
-    "url": "https://arxiv.org/abs/2611.27746v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.27411v1",
-    "title": "Neural variational Skyrmions as a topological benchmark: emergent symmetry, precision energies and KAN--MLP comparison",
-    "authors": [
-      "Koji Hashimoto",
-      "Masaki Murata",
-      "Gakuto Ogiwara"
-    ],
-    "published": "2026-11-20",
-    "summary": "We propose the three-dimensional Skyrme model as a topological benchmark for neural variational methods and construct fully three-dimensional Skyrmions with baryon number $B=1,\\ldots,4$ without imposing a symmetry ansatz, with high precision. For $B=2,3,4$, the relaxation of these Skyrmions starts from $B$ unit-charge lumps with random positions and orientations, which carry no symmetry information. The known toroidal, tetrahedral, and cubic Skyrmions nevertheless emerge spontaneously. The resulting variational energies for $B=1,\\ldots,4$ lie slightly below the published reference values. The neural method highlights the high accuracy for retaining the topological charge, differing from $B$ by at most $10^{-6}$ in the highest-precision solutions. Our numerical method goes through physical constraint tests such as the Derrick virial relation and the Faddeev--Bogomolny bound, together with evaluation / verification through independent quadratures and resolution sweeps. We then compare Kolmogorov--Arnold networks (KANs) with multilayer perceptrons (MLPs) in more than a thousand training runs, both with and without a rational-map ansatz. With default settings, KANs appear markedly superior, but most of the gap disappears once the MLP activation function and learning rate are tuned. KANs remain more parameter-efficient and more robust at fixed epoch budget, while MLPs with the tuned activation function perform at least as well at fixed wall-clock time. We also argue that continuous gradient descent cannot smoothly change the topological sector of our neural field, clarifying the origin of topological freezing observed in our neural variational solvers. Our results on the neural methods applied to Skyrmions pave a research ground for AI-agentic benchmarks for classical topological solitons, toward AI-assisted soliton physics.",
-    "url": "https://arxiv.org/abs/2611.27411v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.27390v1",
-    "title": "Evidence sufficiency assessment enables cost-effective review allocation in on-premise clinical AI agents",
-    "authors": [
-      "Yiwen Qiu",
-      "Che Sun",
-      "Shu Shen",
-      "Wentao Wang"
-    ],
-    "published": "2026-11-20",
-    "summary": "On-premise clinical AI agents must auto-accept high-confidence diagnoses, deferring others to clinician review, yet token probabilities and self-reported confidence miss errors, while more reliable five-run consistency incurs fivefold compute. We propose training-free decision-point evidence sufficiency assessment and a three-tier sequential triage protocol. Masking reasoning and diagnosis, the same 4B model scores sufficiency from objective evidence via prior-debiased probabilities over five ordered levels. Calibration freezes a nominal top-50% threshold, selecting single-run, five-run consistency, or full-deferral tiers by whether the one-sided 95% Wilson lower confidence bound of pass rate among accepted cases meets the 95% clinical target line. Across 1,605 MIRA-v2, CDM, VivaBench, and in-hospital liver malignancy primary cohort cases, MIRA-v2 single-run top-50% pass rate reached 98.91%, matching five-run consistency, saving ~80% compute; CDM achieved 96.00% test attainment by escalating to the five-run consistency tier; cross-specialty, missing-imaging, and combined enriched cohorts entered the full-deferral tier, capping calibration false-certification rate at 0.00%-3.50%.",
-    "url": "https://arxiv.org/abs/2611.27390v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.27235v1",
-    "title": "u4lib: An AI-Ready Computational Framework for U(4) Symmetry Algebra, Wigner Coupling, and Racah Recoupling Coefficients",
-    "authors": [
-      "Phong Dang",
-      "Daniel Langr",
-      "Tomas Dytrych",
-      "Michela Negro"
-    ],
-    "published": "2026-11-20",
-    "summary": "Wigner's supermultiplet symmetry treats nucleon spin and isospin within a common U(4)/SU(4) description. The C++ library u4lib supplies the coupling coefficients and algebraic operations needed for calculations in this scheme. Users can construct irreducible representations (irreps), obtain dimensions and Casimir invariants, conjugate states, enumerate the canonical Gelfand-Tsetlin and physical $\\mathrm{SU_S(2)}\\otimes\\mathrm{SU_T(2)}$ bases with inner multiplicities, and decompose tensor products. Matrix-element routines cover the canonical U(4) generators and the physical spin $\\mathbf{S}$, isospin $\\mathbf{T}$, and Gamow-Teller-type tensor $\\mathbf{U}$. Wigner coupling and Racah recoupling coefficients are evaluated by the 2024 procedure of Dang et al. The implementation builds on u3lib, with a header-only C++ interface and corresponding Python bindings. A catalog of agent skills assists an AI agent in preparing, executing, and checking calculations through natural-language requests.",
-    "url": "https://arxiv.org/abs/2611.27235v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.27210v1",
-    "title": "The Rise of Agents and the Human Labor Market",
-    "authors": [
-      "Nicola Borri",
-      "Anton Cheremukhin",
-      "Yukun Liu",
-      "Aleh Tsyvinski"
-    ],
-    "published": "2026-11-20",
-    "summary": "We provide the first economy-wide and cross-AI model evidence on the effects of agentic AI on labor demand. We combine proprietary OpenRouter data covering about two quadrillion tokens of realized AI consumption (2 percent of global AI token consumption) across more than 400 AI models, including 1.1 quadrillion agentic tokens, with the full text of 34.8 million U.S. job postings for public firms from Lightcast. We compute our measure of firm-level exposure to aggregate agentic AI consumption (agentic beta) using the comovement of U.S. public firms' stock returns with realized weekly aggregate agentic AI token consumption. We find that a one-standard-deviation increase in a firm's exposure to agentic AI predicts 2.11 percent lower growth in job postings over the next six months and 3.20 percent over nine months. We then conduct an event study based on the release of Claude Code 2.0, which significantly expanded the capabilities of AI agents, and show that a one-standard-deviation higher pre-release exposure to agentic AI predicts 4.73 percent lower posting growth over six months post the release. Furthermore, we show that the decrease in job postings is concentrated among non-senior jobs and is statistically insignificant for senior jobs. In contrast, we find no statistically significant relation between broad AI realized consumption exposure and subsequent job posting growth once agentic exposure is controlled for. Finally, we validate our market-implied agentic exposure measure using independent evidence from firms' mentions of AI deployment in securities filings and earnings calls.",
-    "url": "https://arxiv.org/abs/2611.27210v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.27107v1",
-    "title": "Omo: Giving Continuing AI-Agent Work a Place to Return To",
-    "authors": [
-      "Kaviru Hapuarachchi",
-      "Harrison Edwards"
-    ],
-    "published": "2026-11-20",
-    "summary": "AI coding agents now keep working while the people who started them are away. Coming back is the hard part: a session list tells you which agent is where, but not what it was asked to do, what it changed, or what to tell it next. We present Omo, which gives each piece of continuing agent work a persistent place to return to. We built the idea twice. Omo Space is an open-source Minecraft mod in which rooms and screens that people build are live terminals on their own machine. Omo Theia brings the same rooms and desks into a customizable IDE, one step away from the editor and the Git patch. Both keep agent sessions running on the host after the view is closed. We describe the two systems, four lessons from building them, and a study designed to test whether returning to a place helps people pick up agent work correctly.",
-    "url": "https://arxiv.org/abs/2611.27107v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.27090v1",
-    "title": "Exercised, Rarely Recovered: What Public Reports Say About Recovery in 50 AI Agent Harnesses and Runtimes",
-    "authors": [
-      "Kaviru Hapuarachchi"
-    ],
-    "published": "2026-11-20",
-    "summary": "When an AI coding agent deletes the wrong files or a long agent run crashes, users fall back on recovery mechanisms: resume from a checkpoint, undo, ask for approval, read the log. Research runtimes promise stronger guarantees, such as saga-style compensation and transactional rollback. We ask what public evidence shows about whether either kind works in real use. Under a protocol frozen before data collection, we graded 12 persistent agent runtimes, 26 coding-agent harnesses and 12 research runtimes on eight recovery mechanisms, from not found to exercised in a real run, with two blind coding passes, adjudication and re-verification against archived sources. Recovery is exercised almost everywhere in practice: 11 of 12 runtimes and 25 of 26 harnesses have at least one real-use report. Yet of 128 such reports, only 19 describe the run fully recovering; 54 are partial and 45 failed. Checkpoint/resume recovered once in 27 reports, rollback once in 15. Research runtimes show the opposite profile: guarantees evaluated on benchmarks, none reported in operation, and compensation of external effects, their central guarantee, is offered by no harness at all.",
-    "url": "https://arxiv.org/abs/2611.27090v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.27006v1",
-    "title": "Physics-Guided Recursive Self-Improvement of Amortized Bayesian Inference Across Physics",
-    "authors": [
-      "Bo Liang",
-      "Mingtao Chen",
-      "Minghui Du",
-      "Ziren Luo",
-      "Guohua Wang",
-      "Peng Xu",
-      "Zhichao Hu",
-      "Maxm Pan"
-    ],
-    "published": "2026-11-20",
-    "summary": "Across physics, from the orbits of imaged exoplanets and the matter inside neutron stars to thin films at synchrotrons and cortical neurons, conservation laws, interference, and compensating currents compress the posteriors of precise data into tiny, curved regions where Markov chains need minutes to days. We introduce PhyRSI (physics-guided recursive self-improvement), in which an AI agent coupled to the simulator writes and revises an amortized Bayesian inference algorithm for each field, scored by the importance weights of the exact likelihood because the true posterior is unknown. It evolves coordinates, symmetries, and factorizations matched to the physics: orbital elements at the best-measured epoch, Fresnel-normalized reflectivity with a chart for each of its multiple solutions, coordinates along which Na+ and K+ currents compensate, a shared neutron-star equation of state that factorizes a 32-dimensional joint analysis, and the time-rescaling symmetry of predator-prey dynamics. In six fields, networks trained once on simulations return 36 posteriors of real observations in seconds, reweighted by the likelihood and agreeing with converged Markov chains about as closely as two independent chains agree with each other. Such posteriors could steer synchrotron film growth and patch-clamp recordings as they run, follow X-ray transients while they are bright, update the dense-matter equation of state as neutron stars are added, and compare physical models across catalogs. Inference can thus be evolved and checked by the physics itself rather than designed by hand for each problem.",
-    "url": "https://arxiv.org/abs/2611.27006v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.26966v1",
-    "title": "Keep the Process, Change the Supplier: Runtime Governance for Tool-Using AI Agents",
-    "authors": [
-      "Deepak Waghmare",
-      "Shaad Sufi"
-    ],
-    "published": "2026-11-20",
-    "summary": "Tool-using AI agents propose actions whose authorization and external effects cannot be inferred from generated text alone. We study an execution boundary that separates agent proposals from business-controlled authority, context disclosure, and supplier selection. The Open Process Control Plane (OPCP) mediates capability calls and records uncertain outcomes when a supplier may have acted without returning an acceptable reply. We evaluate this runtime with scripted requests and synthetic suppliers: 2,400 fault episodes across four policies, 60 process-termination/restart episodes, 19,000 timed calls across 19 configurations, five targeted mutations over 43 fixtures, and 160 substitution records. No language model or autonomous agent is evaluated. OPCP and a conservative composition agree on all measured fault outcomes. Both recover after definite refusal without cross-supplier duplication; retry-all duplicates effects in every tested lost-reply-after-commit case. Persistent runtime state prevents cross-supplier replay in the restart experiments, while same-supplier duplicate prevention also requires supplier idempotency. At 128 suppliers, best-score routing has a median latency of 1.411 ms versus 0.261 ms for pinned routing. All five selected mutations are detected, and record enumeration exposes acceptance of an empty regression set. These results characterize an execution mechanism relevant to agent governance, including its costs and assumption boundaries. They do not establish improved agent task success, prompt-injection resistance, or real-vendor model portability.",
-    "url": "https://arxiv.org/abs/2611.26966v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.26942v1",
-    "title": "CodeReviewBench: An Automated Benchmark for Evaluating the Software Factory",
-    "authors": [
-      "Ashley Zhang",
-      "Narmeen Fatimah Oozeer",
-      "Aleksandr Zverianskii",
-      "Daniel Ng",
-      "Tasana Pejovic",
-      "Antía García",
-      "Jacob Clyne",
-      "Ravpreet Setia",
-      "Akshay Utture",
-      "Etan Jacob Ginsberg",
-      "Shriyash Kaustubh Upadhyay",
-      "Fazl Barez"
-    ],
-    "published": "2026-11-20",
-    "summary": "As AI agents ship more code with minimal human oversight, code review becomes the critical quality-control checkpoint -- but one without a reliable, objective verifier: review quality is nuanced and ultimately a judgment call by the PR author. Existing benchmarks are structurally misaligned with this: annotators are third-party reviewers, like the bots they evaluate, not the PR authors who actually decide what to fix. They also rely on small, static issue sets that require full re-evaluation as tools update, limiting how frequently progress can be tracked. We introduce CodeReviewBench, built on a fundamentally different signal: revealed developer preferences -- if a developer acts on a bot's suggestion, we treat it as useful; if they ignore it, we do not. This signal is mined daily from the public GitHub event stream, yielding 500K+ judged PRs across 18 tools, and refreshes continuously as tools evolve. We validate the developer preference against an independent offline benchmark: the two agree on precision rankings and independently detect the same product updates within days of vendor releases. Together, these form the benchmark.",
-    "url": "https://arxiv.org/abs/2611.26942v1",
     "source": "arXiv"
   }
 ]
