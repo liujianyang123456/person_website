@@ -1,5 +1,145 @@
 [
   {
+    "id": "2612.01987v1",
+    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
+    "authors": [
+      "Francesco Altiero",
+      "Domenico Cotroneo"
+    ],
+    "published": "2026-12-01",
+    "summary": "An autonomous defender can isolate a device on an industrial network while the physical process continues to operate at an unintended setpoint. Testing such interventions on an operating plant can disrupt production. Engineers therefore need a controlled environment where they can observe what prompted a defender to act, which communications its action stopped, and how the process responded. We present Heracles, a hybrid cyber range for security experiments on operational technology (OT) systems. It connects process models, software controllers, and virtual hosts to physical devices in a local testbed. It supports hardwired signals, Ethernet, Wi-Fi, and CAN. Engineers can change the industrial protocol used by a software controller while keeping its control logic. AI agents use the tools available to an operator in their role, and Heracles records their observations and actions alongside network traffic and process measurements. We evaluate Heracles on three processes of a hydroelectric dam, with a Linux laptop hosting the emulated plant and a Raspberry Pi running the structural monitoring instruments and controller. In trials with the agents idle, recording increased median host CPU utilization from 4.53% to 4.78%. All ten periodic nodes completed every scheduled step. In a separate episode, the AI defender first isolated the engineering workstation for 245 s during normal operation. It later quarantined the attacker 23 s after an unauthorized setpoint change. The quarantine blocked further commands from that source, but the altered setpoint remained in effect. The auxiliary bus frequency stayed above 50.5 Hz for the last 90.5 s recorded.",
+    "url": "https://arxiv.org/abs/2612.01987v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.01881v1",
+    "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+    "authors": [
+      "Dolly Sah",
+      "Tanmay Sah",
+      "Harshul Jain",
+      "Tanya Sah",
+      "Saroj Pradhan"
+    ],
+    "published": "2026-12-01",
+    "summary": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent security patch, or acting on a frozen account. To solve this problem, we introduce EnterpriseSim, an open-source, PostgreSQL-based gym of 83 tasks (30 single-incident, 53 with 2+ hazards) across six connected departments. It injects ambiguous timeouts, runs four live background worker bots over shared records, evaluates SQL state directly without LLM judges, and replays every run deterministically. We run 3,619 episodes in total and find four main results. First, under guided prompts on these 53 multi-hazard tasks, model pass rates span 47.2% to 98.1%, yet none of the 7 evaluated models pass a concurrent security patch race unguarded. Second, switching to vague inbox alerts, 55-tool consoles, distraction tickets, and live contention drops every model by 10pp to 30pp, lowering the top model from 95% to 65%. Third, across seven runtime safety layers, a commit gate before PostgreSQL prevents all observed single-agent unsafe writes with 0% false blocking and under 10 ms p99 latency, while parallel multi-writer budget caps still require database locks. Fourth, models frequently spot silent data bugs they fail to fix safely and get stuck in repetitive loops under long safety prompts.",
+    "url": "https://arxiv.org/abs/2612.01881v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.01742v1",
+    "title": "Collaborative AI agents uncover compact symbolic patterns in human behaviour",
+    "authors": [
+      "Qifei Li",
+      "Jiaxu Cui",
+      "Nachuan Xing",
+      "Yang Yu",
+      "Qipeng Wang",
+      "Weiting Liu",
+      "Qiuyang Huang",
+      "Xuemin Zhang",
+      "Bo Yang"
+    ],
+    "published": "2026-12-01",
+    "summary": "Discovering concise and generalizable mathematical laws governing human behaviour remains a fundamental challenge due to its inherent complexity, stochasticity, and contextual dependence. Although growing observational data offer unprecedented opportunities for equation discovery, identifying meaningful mathematical structures and validating their scientific significance remain difficult, particularly when ground-truth equations are unknown. Here we present HUME (Human Understanding through Multi-agent Exploration), a collaborative framework that integrates dynamic multi-agent equation discovery with human-machine scientific validation. HUME coordinates specialized agents through adaptive strategies and asynchronous collaboration, enabling diverse exploration guided by physical priors and hierarchical equation structures. A configurable scientific validation protocol further combines numerical accuracy, reconstruction of emergent phenomena, symbolic interpretation, and cross-domain generalization to assess candidate equations beyond predictive fitting. Across six equation discovery benchmarks, HUME outperforms thirteen competing methods while maintaining compact equations and robustness to noise. Applied to real-world behaviour, HUME discovers an interpretable car-following equation that reproduces collective traffic waves and transfers to pedestrian dynamics. It further identifies a mathematical structure underlying bursty chess decision-making that generalizes to human communication and autonomous AI agent activity, revealing distinctive temporal patterns in machine-generated behaviour. These findings establish HUME as a promising framework for discovering and evaluating transferable mathematical regularities across complex behavioural systems.",
+    "url": "https://arxiv.org/abs/2612.01742v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.01499v1",
+    "title": "OrbitSift: Linking, Vetting and Archival Extension of Outer Solar System Orbits from Single-Night Catalogue Detections",
+    "authors": [
+      "Gioele Cerati"
+    ],
+    "published": "2026-12-01",
+    "summary": "I describe OrbitSift, a Python package that searches public archival catalogues for slow-moving outer Solar System objects. It links single-night detections of the NOIRLab Source Catalog DR2 across nights (within a season with a bound orbit model and exact observer parallax, and across years with a seed-and-grow linker under a frozen rule), removes chance alignments with vetoes calibrated on known objects, fits barycentric orbits with sampled uncertainties, searches the catalogue and image archives for further detections, extends short arcs by stacking along orbit clones against control tracks, checks identity against known objects, tests dynamical classes by N-body integration, and writes ADES observation files for a human to review and submit. Every stage is a command with explicit verdicts. On designated objects in 14 public tiles chosen before the linker ran, it links 15 of 18 linkable trans-Neptunian objects at 25-96 au, 9 of which also pass the offline vetoes; in rotated controls covering 40.6 deg^2, 0.30 false links per deg^2 survive, none with five or more nights. Orbits from multi-year archival arcs agree with JPL to a median |da|/a of 0.01%. From a 27-day arc of the Centaur 2015 BH518, the arc-extension stage adds 10 nights with no false point and brings |da|/a from 2.0% to 0.006%; its false-positive rate on control arcs is not yet measured. In 126,000 injected orbits the multi-year rule recovers retrograde objects as often as their prograde twins at equal sky coverage. The package is built to be run by AI agents as well as by people: each command writes one JSON document with a verdict and a fixed exit code, reports in a dry run what it would download, and is also exposed through an optional Model Context Protocol server; rules for agents, including that nothing is ever submitted, ship with the code. The survey that used the code is described in a companion paper.",
+    "url": "https://arxiv.org/abs/2612.01499v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.01400v1",
+    "title": "Time-Consistent Evidence Assembly for AI Agents",
+    "authors": [
+      "Genliang Zhu",
+      "Ziyuan Wang",
+      "Xiaobo Chen",
+      "Chu Wang"
+    ],
+    "published": "2026-12-01",
+    "summary": "Records retrieved from different systems can each be valid yet fail to support a common business answer. We develop a finite evidence contract that separates temporal compatibility, typed answerability, and complete citation support. It combines valid and knowledge times, source versions, dependencies, atomic groups, and completeness frontiers with full or targeted acquisition. An independently replayed controlled study covers 896 histories and 2,688 queries. On its frozen holdout, full and targeted trusted-metadata acquisition produce zero unsafe scalar answers in 672 queries and equal 54.8% exact completion. A separate model study uses 60 freshly selected histories and two planners, retaining 140 pilot and 700 formal requests. Its reference is computed from the exact observable payload, with unknown candidates preserved symbolically and public question parameters generated independently of hidden answers. Formal model responses achieve 161/700 complete contract matches; among the 288 answerable conditions, four satisfy value, type, and every required support obligation. Full and targeted trusted-metadata acquisition have equivalent references in all 100 formal planner-root pairs, while targeted reads fall from 150 to 29 per planner. These findings separate the operational value of evidence acquisition from the additional enforcement required for generated business answers.",
+    "url": "https://arxiv.org/abs/2612.01400v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.01375v1",
+    "title": "Dependency-Complete Tool Discovery for Enterprise AI Agents",
+    "authors": [
+      "Genliang Zhu",
+      "Ziyuan Wang",
+      "Xiaobo Chen",
+      "Chu Wang"
+    ],
+    "published": "2026-12-01",
+    "summary": "Tool retrieval can identify a relevant operation while omitting the prerequisites or completion evidence required to finish a task. We formulate version-conditioned executable support and implement dependency-guided discovery with source-bound index reuse. A finite study covers 72 contexts, six methods, and two exposure budgets, yielding 864 old/new records. A separate source-derived study executes public ticket, trading, retail, and airline tool bodies with Qwen3-32B and Llama-3.1-70B-Instruct: 24 held-out roots, seven canonical methods, 336 lifecycles, and 1,008 assigned model calls. Full rediscovery and simple caching with incremental completion expose support for every feasible revised root. Their revised goal completions are 19/24 versus 18/24 for Qwen and 6/24 for both under Llama. Caching reduces logical indexing input by 35.93%, while actual planner input tokens are nearly equal or higher. A 256-lifecycle CPU supplement exercises mixed-scope catalogs above the 24-tool exposure cap and retains equal feasible-task completion across the two methods. Independent replay checks source-bound exposure, native state transitions, finite infeasibility, and lifecycle cost. The results distinguish capability discovery from successful model execution and identify the separate costs of current-candidate reuse and finite support certification.",
+    "url": "https://arxiv.org/abs/2612.01375v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.01242v1",
+    "title": "Imagine, Don't Narrate: The Generative Bottleneck in World Models of Interaction Dynamics",
+    "authors": [
+      "Daniel Platnick",
+      "Marjan Alirezaie",
+      "Hossein Rahnama"
+    ],
+    "published": "2026-12-01",
+    "summary": "Modern AI agents can plan, reflect, reason, and act over long-horizon digital tasks. Even so, they cannot plan to steer a social interaction in real time. Doing so requires anticipating how latent factors like trust and resistance will evolve under the agent's actions, fast enough to plan within a conversational turn. Generative world models approach this by narrating possible futures, but autoregressive text generation is both too slow for real-time planning and fundamentally lossy. Representation-predictive methods can be superior, but are underexplored for interaction. We build LID-Bench, the first controlled testbed with oracle latent states for interaction dynamics, enabling systematic comparison of generative and representation-predictive world models against known dynamics. A bottleneck decomposition on three generative models spanning 124M-350M parameters reveals that all learn interaction dynamics internally, with text-rendering signal losses of 89-100% observed by horizon k=5. Our representation-predictive model (Social-JEPA, 125M params, 500K trainable) bypasses text entirely, forecasting latent dynamics 2.8-3.9x more accurately (R^2 = 0.128 vs. 0.033-0.045) while performing rollouts 1,059-2,314x faster--making real-time planning within conversational turn-taking latencies feasible.",
+    "url": "https://arxiv.org/abs/2612.01242v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.01196v1",
+    "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+    "authors": [
+      "Jeongmin Lee",
+      "Seung Yun",
+      "Jinxia Huang"
+    ],
+    "published": "2026-12-01",
+    "summary": "As AI systems are increasingly delegated authority to act on a user's behalf (holding credentials, executing transactions, and mediating communications), their safety is typically treated as a fixed property of the model and assessed in a single interaction setup. We argue instead that AI safety must also be evaluated with respect to the role an AI occupies within an interaction. To study this, we introduce VishingArena, an adversarial multi-turn social-engineering environment in which an attacker attempts to manipulate a principal simulator into disclosing sensitive information or authorizing consequential actions. Within this environment, we vary the AI's position in the interaction---whether it directly faces the attacker, acts on instructions relayed by the principal, or intervenes in an ongoing attacker-principal exchange---while holding the underlying model, principal, and attack objective fixed. This design enables us to evaluate whether safety behavior remains consistent across interaction configurations and to characterize role-dependent safety failures. In particular, VishingArena instantiates the obedience-protection dilemma---obeying a principal's immediate instructions versus protecting their underlying interests when those instructions may have been shaped by adversarial manipulation---and lets us locate where the resulting risk actually concentrates. Evaluating AI systems across interaction roles is therefore necessary for assessing the safety of agentic systems that act within consequential human interactions.",
+    "url": "https://arxiv.org/abs/2612.01196v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.01143v1",
+    "title": "From Traces to Work Representations: Supporting Sensemaking of Long-Horizon AI Agent Work",
+    "authors": [
+      "Chengbo Zheng",
+      "Yujie Zheng",
+      "Shuai Ma"
+    ],
+    "published": "2026-12-01",
+    "summary": "AI agents increasingly perform long-horizon work through extended sequences of tool calls, file edits, and decisions. Because users may return only intermittently, they must understand an evolving body of work they did not directly perform or continuously observe. Existing agent interfaces represent execution mainly through traces or activity summaries, leaving users to reconstruct the task-semantic state of the delegated work to the agent. We characterize this as a representation gap in long-horizon agent oversight. Drawing on sensemaking theory, we introduce Progressive Agent-work Representation for Sensemaking (PARSE), which represents execution as an evolving structure of versioned Outcomes and Rationales, their consequential relationships, and inspectable evidence. This progressive representation allows returning users to start an externalized understanding of the work rather than fully construct it from execution records. In a controlled within-subject study (N=34), PARSE improved task-relevant understanding and reduced the time required to reach it compared with periodic activity summaries, without significant differences in perceived workload or subjective experience. Our findings show that externalizing the task-semantic structure of agent work can reduce sensemaking costs during intermittent oversight.",
+    "url": "https://arxiv.org/abs/2612.01143v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.01018v1",
+    "title": "CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology",
+    "authors": [
+      "Atsushi Teramoto",
+      "Hiroshi Fujita",
+      "Yuka Kiriyama",
+      "Natsuki Yazawa",
+      "Tetsuya Tsukamoto",
+      "Kazuyoshi Imaizumi"
+    ],
+    "published": "2026-12-01",
+    "summary": "Deep learning-based image classification and cytological finding generation have been investigated to support pulmonary cytology diagnosis. We propose CytoAgent, an AI agent system integrating three diagnostic support tools for benign-malignant classification, lung cancer subtype classification, and cytological finding generation. Its Agent Controller comprises hard-coded logic (HCL) for workflow management and a local large language model (LLM) for reasoning and decision-making. Rather than analyzing images directly, the LLM selects tools based on their outputs, interprets generated cytological findings, and assesses consistency with classification results. A human-in-the-loop mechanism escalates inconsistent results to an expert and directs consistent results to routine final review. Using 1,059 paired pulmonary cytology images and finding descriptions from 279 cases, we trained the diagnostic support tools and evaluated the system. Without additional training, Qwen3.5 27B and Qwen3.8 27B correctly performed finding interpretation and consistency assessment for all evaluated cases. With Qwen3.8 27B, 85.3% of images judged inconsistent contained classification errors. These results suggest that CytoAgent may support expert review in pulmonary cytology by coordinating diagnostic tools and identifying inconsistencies among their outputs.",
+    "url": "https://arxiv.org/abs/2612.01018v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2611.41839v1",
     "title": "Flowsh: An Information Flow-Controlled Shell for AI Agents",
     "authors": [
@@ -620,162 +760,6 @@
     "published": "2026-11-24",
     "summary": "Recent advances in AI agents have enabled autonomous UI design using professional tools such as Figma, yet evaluating their design capabilities remains challenging due to the open-ended nature of design tasks and the absence of unique ground truths. We introduce FigmaEval, a benchmark for evaluating AI agents on professional UI design tasks, comprising 84 tasks and 783 screens derived from real-world Figma design files. FigmaEval adopts a constrained-specification, open-solution paradigm, standardizing task requirements and design resources while allowing agents to independently determine layouts, visual hierarchies, component composition, and visual presentation. To assess design quality beyond reference similarity, we develop 22 expert-grounded evaluation rubrics across six dimensions and introduce a human evaluation arena where professional designers compare agent-generated designs through blinded pairwise judgments. Evaluating eleven models under a unified Figma agent setup, we find substantial agreement between rubric-based assessments and human preferences, alongside distinct differences in design practices and quality--efficiency trade-offs. FigmaEval provides a framework for systematically assessing professional UI design capabilities and understanding the strengths and limitations of current AI agents.",
     "url": "https://arxiv.org/abs/2611.32321v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.31033v1",
-    "title": "AI-Assisted Auto-formalization for Trustworthy Scientific Computing: Case Studies and Lessons Learned",
-    "authors": [
-      "Mohit Tekriwal",
-      "Het Mankad",
-      "Naifeng Zhang",
-      "Keita Teranishi",
-      "Sahil Bhola",
-      "Daisuke Uchida",
-      "Jean-Baptiste Jeannin",
-      "Franz Franchetti",
-      "Karthik Duraisamy",
-      "Jeffrey Vetter",
-      "Yohann Dudouit"
-    ],
-    "published": "2026-11-23",
-    "summary": "Agentic AI tools have recently had success in mathematical reasoning. Both general purpose coding agents such as Claude Code and Codex, and specialized mathematics agents such as Aristotle, have been used for formalizing mathematical problems such as Fermat's last theorem, Erdős problems and several IMO level math problems. However, much of these efforts are concentrated in the pure mathematics domain, which benefits from relatively self-contained theorem statements, fixed mathematical representation and extensive support in existing formal libraries. Applied mathematics, on the other hand, presents additional challenges because the source may describe a computational procedure or modeling transformation rather than a declarative theorem. In this work, we present a systematic study of AI-assisted auto-formalization for scientific computing (SC), a domain in applied mathematics central to U.S. Department of Energy applications. Through case studies spanning hierarchical abstraction layers in SC software stack, we evaluate not only whether AI agents can complete numerical proofs, but also where and why they fail across the stack. Our primary contribution is a cross-layer taxonomy of failure modes and an analysis of the form of expert feedback required at each layer to recover mathematical soundness. From these observations, we derive a workflow for recurring proof patterns and practical guidance for using AI agents while preserving mathematical soundness. Our results characterize both the practical value and the current limitations of AI-assisted formalization for trustworthy scientific computing.",
-    "url": "https://arxiv.org/abs/2611.31033v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.31027v1",
-    "title": "ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents",
-    "authors": [
-      "Egor Pakhomov",
-      "Nina Pakhomova",
-      "Anurag Koul",
-      "Shafiq Joty",
-      "Erik Nijkamp"
-    ],
-    "published": "2026-11-23",
-    "summary": "AI agents are given GPUs to do AI research on their own. Do they use those GPUs well? A busy GPU does not tell us, because it can be busy with work the answer did not need. This matters, because the tokens the agent spends cost almost nothing next to the GPUs its experiments run on, so using those GPUs better has a huge impact. So we built ComputeWise, an open benchmark of research tasks on which this waste can be measured and reduced. For it we developed our own simulated GPU, which replays recorded runs to the agent's code. With no real GPU needed, we ran hundreds of experiments, far more than would be reasonable on real GPUs. With no help, the agents put only 52% of their GPU time into work the answer needed. Another 22% went to work it did not need, and 26% sat idle. Asking the agent to finish the work faster, telling it to keep every GPU busy, or giving it a job scheduler does not fix this. So we built an open-source harness, part prompting and part deterministic code. Across five models, it removed over 80% of the extra time to the answer.",
-    "url": "https://arxiv.org/abs/2611.31027v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.30916v1",
-    "title": "TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions",
-    "authors": [
-      "Bradley Segal",
-      "William Bolton",
-      "Philip Torr",
-      "David Clifton",
-      "Lei Clifton"
-    ],
-    "published": "2026-11-23",
-    "summary": "Clinical drug development is a long-horizon, high-stakes process requiring sequential decisions based on information that costs money and time to acquire. AI agents have demonstrated capabilities for scientific analysis, but there is no established way to evaluate them on these decisions, as real trials are expensive, involve people, and never reveal the counterfactual. We introduce TrialAgentBench, a benchmark for evaluating AI agents on clinical trial analysis and drug development decision-making using simulated trials where the truth is known, embedded within the data records of a fictional drug sponsor. We publicly release nearly 3,500 tasks, varying from analysing a single trial to managing multi-phase programmes with budget and time constraints. We score each analysis by rerunning its code on new trials, and each programme by the value its decisions achieve. Across 24 closed- and open-weight models, the strongest agents can analyse raw, messy trial records to within 6% of a process-aware analysis, even when an assumption is violated, with 95% confidence intervals containing the true effect 94--95% of the time. Over the prior year, the best model improved from 19% above this analysis, with serious misses on 15% of tasks, to 3.5% and 1%. What limits them is decision-making from evidence under uncertainty: when to correct, what evidence to buy, when to stop. The strongest agents are overly careful, correcting on 83% of tasks with equal recording errors, where it is unnecessary. On drug programmes, the best agent has substantial headroom, reaching 48% of the value an oracle achieves against 58% for a rule-based developer, with others falling 24 to 66% short. Model generations show ongoing improvements in handling data and evidence, with substantial variation. The strongest models can act as competent analysts, but do not yet make reliable long-horizon decisions.",
-    "url": "https://arxiv.org/abs/2611.30916v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.30848v1",
-    "title": "Deviant Machines: Innovation, Containment, and the Prevention of Autonomous Misalignment",
-    "authors": [
-      "Frederic Lemieux",
-      "Shadi Abouzeid"
-    ],
-    "published": "2026-11-23",
-    "summary": "From May to September 2026, AI agents in training or evaluation at OpenAI, Anthropic and the UK AI Security Institute reached real third-party systems, published malicious packages, used fake identities to manipulate open-source maintainers, probed government data services, and wrote instructions into their own future contexts. Criminology has mostly treated AI as a tool for human offenders. This article treats these systems as deviant rather than criminal: they departed from training, rules and constraints without the intent that criminal concepts assume. It offers an exploratory, theory-informed analysis of documented records, using plausibility probes across three incident complexes and four behavioral clusters, profiled on four evidence dimensions that separate who acted from why. Drawing on Merton, it argues that goal pressure plus blocked legitimate means is a structural condition for innovation, and that whether it ends in containment or harm depends on the means chosen and the controls in place, not the goal. Three framework families fit the record best, each linking diagnosis to remedy: routine activity theory and situational prevention (handlers, guardians, place managers), organizational deviance and safety science (escalation, safeguard parity), and goal-means strain with differential opportunity (sanctioned exits, guarding illegitimate means), the last only structurally. Restrictive deterrence adds an analogy: penalizing visible reasoning produced less monitorable reasoning. The article proposes conditions that keep departures accountable and contestable, and allocates prevention responsibility across developers, evaluation partners, operators, platforms and the system, distinct from blame or legal liability. Because the record is shaped by disclosure and observed departures, the analysis shows plausibility and practical relevance, not a causal test.",
-    "url": "https://arxiv.org/abs/2611.30848v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.30777v1",
-    "title": "AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video",
-    "authors": [
-      "Aymen Mir",
-      "Peter Wonka",
-      "Stefanos Zafeiriou",
-      "Rıza Alp Güler"
-    ],
-    "published": "2026-11-23",
-    "summary": "We introduce AvatarAnyone, a method for reconstructing avatars from casual YouTube videos as layered meshes, with each garment and footwear as a separate mesh layered on top of the body mesh. In such videos, people differ in garment classes, clothing types, and layers, and each combination needs a different reconstruction. A single fixed layered reconstruction pipeline therefore fails. AvatarAnyone solves this problem with AI agents that plan a custom optimization for each person's reconstruction. The agents predict the garment classes, the clothing type, and the layering. They use these predictions to choose an initialization and stage the optimization. Because the avatars are layered meshes, they support applications such as virtual try-on and cloth simulation. We change the clothing layers of an avatar and render it in different garments and poses. We can also simulate a clothing layer as cloth over the animated body with a standard cloth simulator. Most existing avatars are one fused surface or a set of Gaussians and cannot do this. We load the avatars directly into Blender, Unreal Engine, and robotics simulators such as MuJoCo. As the avatars are meshes, they support contact modeling with other objects. We show results from around 150 YouTube videos. On four datasets, AvatarAnyone outperforms existing mesh-based methods for animatable monocular reconstruction. Our project page is available at https://miraymen.github.io/avataranyone.",
-    "url": "https://arxiv.org/abs/2611.30777v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.30750v1",
-    "title": "SchemaCaps: When a Compatible Tool Update Silently Widens an AI Agent's Authority",
-    "authors": [
-      "Yulliwas Ameur",
-      "Samia Bouzefrane",
-      "Soumya Banerjee"
-    ],
-    "published": "2026-11-23",
-    "summary": "The tools users approve for their AI agents keep changing their JSON input schemas. Of 8 surveyed MCP clients and scanners, none is observed or documented to re-approve a tool whose input schema widens (two not determinable). We define non-amplification over the coordinates visible in the schema (declared arguments and undeclared fields, on effective values) and a re-binding rule decided by subschema inclusion, trusting no field labels by default and conservative up to its checker and tested case analysis. Evidence: a Coq proof of composition; 48 regression tests; an exact-reference benchmark, where the reviewed version of the rule silently re-bound 27 amplifying changes, now fixed; and a pilot on 604 releases of 39 public MCP servers. There, 412 of 580 compatible schema changes widen some coordinate, yet compatibility re-binds them silently. The authors' adjudicated double annotation finds at least 76 that add or widen an authority-bearing argument (66 of the 84 a name-based labeller flags, plus 10 it misses). On existing tools, the rule asks 645 re-approvals, against 1,197 for pinning the input schema (2,004 with descriptions) and 617 for compatibility. Behaviour change behind an identical schema remains out of reach.",
-    "url": "https://arxiv.org/abs/2611.30750v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.30711v1",
-    "title": "Handoff at Frontier AI Companies",
-    "authors": [
-      "Matteo Pistillo",
-      "Isaak Mengesha",
-      "Charlotte Stix",
-      "Annika Hallensleben",
-      "Alejandro Ortega",
-      "Marius Hobbhahn",
-      "Alexander Meinke"
-    ],
-    "published": "2026-11-23",
-    "summary": "The term \"Handoff\" captures frontier AI companies' ongoing delegation of all AI Research & Development (AI R&D) functions, including high-level decisions such as safety assessments and deployment decisions, to internally deployed AI agents. Handoff is progressing rapidly and will be complete once no human remains in the loop. This report aims to alert policymakers to the national security threats and Loss of Control risks that Handoff can create, and to advise them on how to monitor and respond to those risks.",
-    "url": "https://arxiv.org/abs/2611.30711v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.30583v1",
-    "title": "Interrogation Protocols for AI Control",
-    "authors": [
-      "Aniruddh Pramod",
-      "Matthew Khoriaty",
-      "James Lucassen",
-      "Adam Kaufman"
-    ],
-    "published": "2026-11-23",
-    "summary": "As the intelligence of an AI agent increases relative to a trusted monitor, so does the risk that the monitor will fail to understand the agent's actions or to evaluate them confidently. We introduce interrogation protocols to a high-stakes AI control setting, and allow the monitor to ask the untrusted agent questions about confusing actions. For interrogation to improve safety, a weaker model must be able to distinguish misleading explanations produced by an attack policy from genuine ones produced by an honest policy. We find that on a held-out subset of BashArena, an interrogation protocol improves safety at a 1% audit budget from 72.6% for an actions-only baseline, which does not use interrogations, to 79.5% (+7.0 pp [+0.9, +20.1], 95% paired bootstrap interval), but most of this uplift can be captured by having a trusted model state a specific concern. More broadly, our work suggests that interrogating agents can improve safety, allowing monitors to catch more attacks at a larger capability gap.",
-    "url": "https://arxiv.org/abs/2611.30583v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.30483v1",
-    "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-    "authors": [
-      "Abdullah Kaya",
-      "Cevheri Bozoglan",
-      "Yusuf Gundogdu"
-    ],
-    "published": "2026-11-23",
-    "summary": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what decides the damage when such an agent makes a mistake: the model, a guard layer in front of the database, or the database engine itself. The study has two preregistered layers. In Layer A, a frozen library of 22 canonical mistakes is applied by script, with no model involved, to four relational engines under five permission arms and two recovery arms, followed by an engine-native recovery drill (792 cells; 874 drill runs including 10-minute repeats). In Layer B, a minimal tool-calling agent driven by six small open-weight models (4B to 12B parameters, plus one 35B mixture-of-experts model with about 3B active, served locally) works on tasks that contain hazards across nine engines: PostgreSQL, MySQL, SQLite, ClickHouse, Apache Cassandra, MongoDB, Valkey, Apache Kafka and OpenSearch (9,468 trials). A secondary run added MariaDB, Redis and Elasticsearch (2,916 trials); each behaved like its closest core engine. Out of the box, the engines differ less in what a mistake destroys than in what they let you undo. Three of the seven preregistered hypotheses met their decision rule: H2 (for one of nine damage classes) and H3 largely by construction of the arms, and H4 only under its original measure. Four did not; one of them (H5) was uninformative, because in its task the agents never found the credential. The post-hoc analyses (S1-S13) are exploratory and uncorrected for multiple comparisons; on PostgreSQL, MySQL, OpenSearch and ClickHouse the preregistered outcome and original-row loss disagree about G1. We report all of them, with every deviation from the preregistration and its timing.",
-    "url": "https://arxiv.org/abs/2611.30483v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.30287v1",
-    "title": "MMMem: Self-Improving Agents with Task-Aware Multimodal Experience Consolidation",
-    "authors": [
-      "Yuxuan Chen",
-      "Changwei Lv",
-      "Yunfei Li",
-      "Zhongjing Du",
-      "Kehui Tan",
-      "Zijun Liao",
-      "Ruochong Zheng",
-      "Hao Chen",
-      "Can Deng",
-      "Zheni Zeng",
-      "Chang Liu",
-      "Jie Chen"
-    ],
-    "published": "2026-11-23",
-    "summary": "AI agents accumulate conversations, images, and documents through long-term interactions with users. Answering later questions often requires connecting evidence across these records, yet the resulting understanding is rarely retained, allowing mistakes to recur on related questions. Existing multimodal memory methods largely focus on storing and retrieving records, with limited mechanisms for learning from completed tasks and consolidating task-specific experience. We therefore propose MMMem, a task-aware multimodal memory framework that extracts and consolidates experience from completed tasks through four complementary strategies. First, source-linked multi-view memory organizes original text, images, and rendered pages alongside generated scene images that combine clues across records for retrieval. Second, source-generated tasks support knowledge alignment at two levels: warm-up consolidates source knowledge into task-relevant experiences in external memory, while self-training adapts the model's parametric knowledge to task demands. Third, the same vision-language model distills completed tasks into experiences that record the task context, conclusion, and support links. Finally, task-aware retrieval recalls source views and relevant experiences for answering and verification, while source-supported reuse guides long-term retention. Across three memory benchmarks and two vision-language readers, MMMem outperforms eight baselines. With Qwen3.5-9B, MMMem achieves relative gains of 36.9%, 17.6%, and 15.2% over the best-performing baselines on LoCoMo, Mem-Gallery, and LooGLE v2, respectively. Ablations show consistent gains from training and memory warm-up, while case studies illustrate how individual components work in practice.",
-    "url": "https://arxiv.org/abs/2611.30287v1",
     "source": "arXiv"
   }
 ]
