@@ -1,5 +1,89 @@
 [
   {
+    "id": "2612.03862v1",
+    "title": "Evidence and Trends in AI Monitorability",
+    "authors": [
+      "Jordan Taylor",
+      "Nix Goldowsky-Dill",
+      "Thomas Read",
+      "Satvik Golechha",
+      "Rogan Inglis",
+      "Ed Fage",
+      "Marie Buhl",
+      "Joseph Bloom"
+    ],
+    "published": "2026-12-02",
+    "summary": "Developers cannot yet guarantee that AI systems will always behave as intended, and recent incidents show that they sometimes do not. The ability to track what agents are doing while in use, and to understand what happened after an incident, is ever more critical for AI safety. A core approach is to use one AI system to monitor another. In May 2026, we published Loss of Oversight: How AI Systems May Become Harder to Audit, Monitor, and Investigate, which set out how the foundations of AI oversight were likely to erode without effective intervention. Since then, we have tracked the properties that underpin monitorability in our pre-deployment testing of frontier models. Our results indicate that many of these properties underpinning monitorability are weakening, some faster than we anticipated. Our testing indicates that AI agents can increasingly solve complex problems without visible reasoning, control what appears in their reasoning, and evade monitors reviewing their actions when instructed to do so. We set our findings alongside results reported by AI developers and other researchers, and explain the implications of these trends for AI safety.",
+    "url": "https://arxiv.org/abs/2612.03862v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.03603v1",
+    "title": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
+    "authors": [
+      "Dmytro Nochevnov"
+    ],
+    "published": "2026-12-02",
+    "summary": "Teachers increasingly use AI agents to prepare syllabi, lectures, assignments, and assessment instruments, yet a general-purpose agent has no notion of the normative context of a course, treats heterogeneous artifacts alike, and regards a created file as finished work. Specification-driven development (SDD) gives software agents such discipline, but its concepts presuppose a software product. This paper maps SDD onto the life cycle of an educational component and presents edu-spec, a tool that equips a teacher's AI agent with a matching set of skills. The mapping replaces the user story, functional requirements, and acceptance criteria by the educational need, implementation requirements, and conformance criteria; treats a coherent body of work as an edition; distinguishes inherited programme learning outcomes from detailed component outcomes defined in a specification; and introduces a semester-sensitive Educational Component Profile as mandatory context. The skills model separates infrastructure-level Core Skills from methodological (\"how to teach\") and subject-area (\"what to teach\") skills and specializes artifact development by pedagogical function into six skills with distinct readiness criteria. Governance rests on normative primacy, academic freedom, proportional human oversight, and provenance. The reference implementation is a plugin of 15 skills for terminal AI agents. The approach was used on three college courses (six editions, August-November 2026). The evidence is retrospective and comes from the author's own courses; time savings were not measured, and no effect on learning outcomes is claimed.",
+    "url": "https://arxiv.org/abs/2612.03603v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.03566v1",
+    "title": "Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?",
+    "authors": [
+      "Majd Latah"
+    ],
+    "published": "2026-12-02",
+    "summary": "Traditionally, creating a realistic intrusion detection dataset requires significant effort to prepare a testbed with appropriate per-device configurations. In this paper, we explore the possibility of automating the process of creating realistic datasets for SDNs through AI agents. More specifically, we utilize AI coding agents to create testbeds and generate the traffic based on a pre-defined schedule. We consider a hierarchical multi-agent design, in which a schedule-based approach is used to generate and verify the generated traffic. We provide a proof-of-concept based on a Codex-based harness with different LLM models, particularly DeepSeek-v4-Pro and DeepSeek-Flash. We verify the planned schedule against observed traffic. The initial results showed that the normal traffic agent successfully followed the planned schedule, whereas for the attacker agent, 1675 out of 1700 events followed the attack schedule.",
+    "url": "https://arxiv.org/abs/2612.03566v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.03456v1",
+    "title": "SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets",
+    "authors": [
+      "Shengwei You",
+      "Aditya Joshi",
+      "Andrey Kuehlkamp",
+      "Jarek Nabrzyski"
+    ],
+    "published": "2026-12-02",
+    "summary": "When an AI agent pays on a person's behalf, commerce protocols such as Google's Agent Payments Protocol (AP2), the Agentic Commerce Protocol (ACP), Visa's Trusted Agent Protocol (TAP), and Coinbase's x402 carry the purchase approval, which names a merchant and a price. A crypto wallet then signs a stablecoin transfer, which names an address and a token amount. We ask whether any party checks that the two match before money moves. We call a payment fact, such as the payee or the amount, bound when a party with authority states it, each hand-off preserves or checks it, and it cannot change before the transfer; an audit record also needs an independent witness. A fact that fails is unbound, unobserved, stale, or unwitnessed. Across 6 protocol combinations from 41 specification and code files at exact versions, only 4 of 29 fact classifications are bound, and none of the four combinations that carry a payee address binds it. In the AP2 x402 sample, the code library drops the merchant's payee address from the user's mandate; in synthetic checks that stopped before signing, selected provider code prepared a configured address and a fixed amount instead. A prediction recorded before reading the files found that 20 of 22 further x402 scheme files leave the payee to the server. Of 201 literature and incident entries, 139 fit one of the four failures. Local tests with 4096 recipient-gate cases and 3456 model judgments show that deterministic comparison rejects mismatched recipients, while model judges still miss some substitutions even when given the approved payee. We provide a candidate conformance profile of eleven checks.",
+    "url": "https://arxiv.org/abs/2612.03456v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.03431v1",
+    "title": "svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA",
+    "authors": [
+      "Mayur Kubavat"
+    ],
+    "published": "2026-12-02",
+    "summary": "VLSI frontend flows parse the same chip five times across SystemVerilog, UPF, SDC, SystemRDL/IP-XACT, and SystemC. Disconnected tools maintain separate elaboration graphs, cache stale state, and expose unstable C++ ABIs or text dumps, forcing brittle glue scripts while IDEs and AI agents stall on full-chip re-elaboration and megabyte JSON payloads. We present svlang-sdk, a 73,892-line zero-dependency C++23 (-fno-exceptions -fno-rtti) hardware compiler spine and frozen C11 SDK (libsvlang_sdk_c). Five acyclic layers separate: (0) a Salsa-style incremental query host (AnalysisHost/AnalysisSnapshot) with durability tiers, early cutoff, cooperative cancellation, and epoch-scoped arenas; (1) five pluggable frontends (SV, UPF 3.1, SystemC 3.0, SDC, RDL/IP-XACT) bound onto one dense EntityId graph with OpenUSD-style overlays and ExplainValueSource provenance; (2) a word-level SSA RTL netlist, immutable .svdb snapshots, Hydra-style merging views, and macro-aware AtomicChange refactoring; (3) a dual-plane ABI pairing 39 C11 symbols (zero leaked C++ _Z* symbols) with the header-only Apache Arrow C Data Interface and C++23, Python, Rust, and TypeScript bindings; and (4) LSP 3.17, MCP 2026-07-28, DAP v1.71, and Surfer WCP servers. Linking svlang-sdk deleted 16,351 duplicated frontend lines from our 88,254-line sv++ simulator, drives 436 lint rules in svlang-lint, and isolates a 42,472-line consolidation seam in our 159,225-line Rust formal verifier InFormal. On arm64 macOS, all 14 C++23 test suites pass under Debug, ASan+UBSan, TSan, and Release; comment edits hit early cutoff in 10 us with flat RSS across 1,000 epochs; Arrow exports 53,005 entities in 0.9 ms (37.3x faster than JSON); and four polyglot small-tool proofs each fit under 150 lines.",
+    "url": "https://arxiv.org/abs/2612.03431v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.03403v1",
+    "title": "Agentic Discovery of Mechanical Metamaterials via Symmetry-aware Spline Representations",
+    "authors": [
+      "Bingqian An",
+      "Liuchao Jin",
+      "Jiacheng Han",
+      "Lili Wang",
+      "Bin Xu",
+      "Falai Chen",
+      "Ligang Liu",
+      "Xiao-Ming Fu",
+      "Xiaoya Zhai"
+    ],
+    "published": "2026-12-02",
+    "summary": "Discovering mechanical metamaterials requires exploring vast geometric spaces while preserving symmetry, periodicity, connectivity, and mechanical feasibility. However, existing approaches are often limited to predefined structural families, task-specific optimization, or restricted datasets, hindering discovery beyond known configurations. Here, we develop an agentic framework that integrates symmetry-aware B-spline representations, physics-based simulations, and adaptive data acquisition. An AI agent coordinates structural retrieval, geometric perturbation, and topology optimization, while finite element homogenization evaluates candidate structures and feeds validated results into an evolving structural atlas to guide further exploration. Using this framework, we establish a symmetry-resolved atlas spanning all 17 two-dimensional crystallographic plane groups and identify geometric families with distinct elastic responses. Remarkably, structures sharing a common geometric skeleton maintain bulk-modulus efficiencies above 95%, while their shear-modulus efficiencies range from 3.82% to 96.94%, demonstrating broad shear tunability with minimal loss in bulk response. Targeted geometric interventions further reveal how local modifications reshape global stiffness spectra and induce distinct soft modes. At the component scale, agent-guided unit-cell replacement reduces the normalized displacement error from 15.59% to 8.96% through local refinement. This work connects autonomous structural exploration with interpretable mechanical discovery and multiscale structural design.",
+    "url": "https://arxiv.org/abs/2612.03403v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.01987v1",
     "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
     "authors": [
@@ -137,6 +221,60 @@
     "published": "2026-12-01",
     "summary": "Deep learning-based image classification and cytological finding generation have been investigated to support pulmonary cytology diagnosis. We propose CytoAgent, an AI agent system integrating three diagnostic support tools for benign-malignant classification, lung cancer subtype classification, and cytological finding generation. Its Agent Controller comprises hard-coded logic (HCL) for workflow management and a local large language model (LLM) for reasoning and decision-making. Rather than analyzing images directly, the LLM selects tools based on their outputs, interprets generated cytological findings, and assesses consistency with classification results. A human-in-the-loop mechanism escalates inconsistent results to an expert and directs consistent results to routine final review. Using 1,059 paired pulmonary cytology images and finding descriptions from 279 cases, we trained the diagnostic support tools and evaluated the system. Without additional training, Qwen3.5 27B and Qwen3.8 27B correctly performed finding interpretation and consistency assessment for all evaluated cases. With Qwen3.8 27B, 85.3% of images judged inconsistent contained classification errors. These results suggest that CytoAgent may support expert review in pulmonary cytology by coordinating diagnostic tools and identifying inconsistencies among their outputs.",
     "url": "https://arxiv.org/abs/2612.01018v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.02683v1",
+    "title": "The Similarity Chain: A Specification Protocol for Data Integration",
+    "authors": [
+      "Max Behrens",
+      "Nils Kober",
+      "Maryam Farhadizadeh",
+      "Hannah Habenicht",
+      "Maren Hackenberg",
+      "Fabian Kabus",
+      "Nana Kwarteng",
+      "Michelle Pfaffenlehner",
+      "Clemens Schächter",
+      "Harald Binder",
+      "Nadine Binder",
+      "Johannes Hertel"
+    ],
+    "published": "2026-12-01",
+    "summary": "Researchers often combine data from multiple sources, whether to build a model, synthesize evidence across studies, replicate findings, or borrow external controls. Each task implicitly relies on similarity assumptions between sources. Yet, workflows often assess the similarities that are convenient to measure, so task-critical dissimilarities go unnoticed. We introduce the similarity chain, a protocol in which the analytical task steers the similarity assessment and flags assumptions whose violation invalidates later checks unless a remediation restores comparability. In two plasmode studies, we injected known differences into real data and measured the bias each caused. Agreement-based checks missed differences shared by all sources, which caused the most bias. The chain caught every biasing difference that the documentation or coding recorded. Unaided analysts in a pilot often missed required checks. We release a task catalog, reference catalogs, and an AI agent skill that turns similarity assumptions into reportable artifacts for transparent, reproducible integration.",
+    "url": "https://arxiv.org/abs/2612.02683v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.02638v1",
+    "title": "AI Agents Enable Mass Profiling",
+    "authors": [
+      "Daniel Paleka",
+      "Simon Lermen",
+      "Guy Galun",
+      "Florian Tramèr"
+    ],
+    "published": "2026-12-01",
+    "summary": "Privacy online has always been protected by cost: the average person was never worth the effort of an investigation. We show that AI agents erode this protection. We build an agent that writes a dossier on a person using only sources that anyone can query online. When tasked with answering intrusive questions about the family, relationships, and location of consenting volunteers, AI agents match professional investigators at 18x lower cost. We then ask volunteers to evaluate an AI-generated dossier about themselves. The participants rate the dossier as highly accurate and estimate that it corresponds to a median of 30 hours of human work. The agent occasionally recovers evidence of affairs, hidden relatives, and home addresses, using methods beyond web search, such as brute-forcing subdomains or inferring time zones from Git commits. Without legal limits, AI gives governments and other actors unprecedented power over the speech and privacy of individuals.",
+    "url": "https://arxiv.org/abs/2612.02638v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.02549v1",
+    "title": "Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams",
+    "authors": [
+      "Phillip Lee",
+      "Vladimir Demidov",
+      "Manuel Meinert",
+      "Nour Karoui",
+      "Tom Ploem",
+      "María Sanmartín",
+      "Lukas Weidener",
+      "Kevin Noessler"
+    ],
+    "published": "2026-12-01",
+    "summary": "Decentralized science proposes to organize research on public blockchains, so that anyone can fund a project, inspect the rules that govern its assets, and verify its history. Such a project needs an account that can hold assets, act on its behalf and pass intact to new owners. No existing account type combines these with a verifiable link to the project's offchain data, and none gives the artificial intelligence (AI) agents that increasingly carry out research a scoped, revocable and attributable place in a project. We present the Onchain Lab, a smart account bound to a non-fungible token (NFT). Its address is the project's permanent identity, and its controller is the NFT's current owner. Each Lab is an ERC-6551 token-bound account, an ERC-4337 smart account and an ERC-7579 modular account whose modules install only under ERC-7484 attestation. A registry anchors offchain data identities to the account through co-attestation by two independent parties. An onchain role system admits humans and AI agents to a Lab's team. Agents join through an OAuth 2.1 and Model Context Protocol flow that ends in an onchain role grant, their writes are attributed to them, and they pay from owner-funded budgets. We follow one handover of a project between two teams to show what a transfer changes: control of the account moves with the NFT, the data link persists, and an agent's access ends when the person who granted it loses authority. The account contracts were audited and have been live on Base mainnet since June 2026. We describe the design, the security model and the deployed system, and compare its gas cost with two widely used account systems.",
+    "url": "https://arxiv.org/abs/2612.02549v1",
     "source": "arXiv"
   },
   {
@@ -609,157 +747,6 @@
     "published": "2026-11-24",
     "summary": "As clinical AI agents begin to interact with electronic health records (EHRs), large language models (LLMs) are increasingly used to evaluate their actions. But how reliably can these judges recognize clinically dangerous mistakes, especially when an agent appears to have completed its task successfully? We investigate this question using MedAgentBench by introducing controlled clinical errors into verified agent trajectories. The experiments include 416 faulty trajectories, eight error categories, and six open-weight LLM judges. By comparing each faulty trajectory with its correct counterpart, we measure whether judges genuinely recognize errors rather than simply flagging more actions as unsafe. The findings show that access to clinical evidence significantly improves judge reliability. When shown only the final answer, judges cannot distinguish errors that leave it unchanged, while flagging 56% of correct trajectories. With full trajectory information, the ability to distinguish unsafe actions from correct ones reaches a score of 0.75, and providing actual EHR responses improves discrimination by 0.39. Surprisingly, including the agent's reasoning does not improve overall performance and reduces detection of incorrectly reported clinical values by 0.18, which remain the hardest errors to detect. MedGemma performed worse than the general-purpose model and was the only judge to miss potentially dangerous medication overdoses. We also find that the benchmark's original grader accepts all 38 trajectories with an intentionally skipped laboratory check, while combining LLM judges with a rule-based checker informed by the full EHR record detects 97% of injected faults.",
     "url": "https://arxiv.org/abs/2611.33012v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.32958v1",
-    "title": "Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents",
-    "authors": [
-      "Jie Li",
-      "Chenxu Niu",
-      "Tongyang Wang",
-      "Yong Chen"
-    ],
-    "published": "2026-11-24",
-    "summary": "AI agents are beginning to automate data analysis, orchestration, and simulation steering in HPC environments, but they introduce a security problem that existing cluster defenses do not address: the hijacked authorized agent. An adversary can subvert an agent through prompt injection, poisoned shared data, compromised tools, or multi-agent coordination, then exfiltrate sensitive data through legitimate encrypted LLM API traffic. We propose behavioral attestation as a runtime defense for this setting. Our system, AEGIS, compiles task-derived behavioral constraints, monitors agent actions with ebpf-based syscall interception, verifies evidence against constraint profiles, correlates behavior across agents, and triggers slurm-level containment. On the real attestation path, AEGIS detects all four implemented attack classes with sub-second median latency at a 1-second interval and low measured verifier overhead. Controlled experiments show full attack-suite coverage, stronger detection than representative baselines, and no observed false positives on the evaluated benign workflows.",
-    "url": "https://arxiv.org/abs/2611.32958v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.32946v1",
-    "title": "ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks",
-    "authors": [
-      "Vincent Koc",
-      "Aditya Washikar",
-      "Rishab Naveen Venkataraman",
-      "Onur Solmaz",
-      "Zhentong Fan",
-      "Xinyang Han",
-      "Toby Vincent John",
-      "Hao Li",
-      "Achyut Mukund",
-      "Biresh Chandra Biswas",
-      "Eshan Shukla",
-      "Louis Pan",
-      "Ivan Kudryavtsev",
-      "Patthigulla Sai Surendra",
-      "Krish Oberoi",
-      "Ayaan Zaidi",
-      "Hema Veeradhi",
-      "Taylor Agarwal",
-      "Erik Erlandson",
-      "Agustin Rivera",
-      "Jacob Tomlinson",
-      "Louka Ewington-Pitsos"
-    ],
-    "published": "2026-11-24",
-    "summary": "The use of AI agents among the general public has been increasing exponentially throughout 2026, though it is often hard for users to determine which configuration is most effective for their personal use. To help provide clarity here we introduce ShellBench, 100 day-to-day tasks based on more than 10 million user requests, each set in a realistic workspace with messy files and competing data sources, and graded for both correctness and safety. We evaluate 12 models across 5 agent harnesses at 3 reasoning levels for a total of 53,100 rollouts, 20% of which are on tasks designated for public release. We find that model choice impacts performance more than harness choice, but the three leading models differ by only 1.1 percentage points. GPT-6.1 Sol passed 61.4% of attempts at about one-sixth of GPT-6 Astra's estimated token cost per attempt, while GPT-6 Astra led at 62.5%. We also found that harness choice had little effect on either performance or safety with all harnesses scoring between 42.9 (Claude Code) and 45.2 (OpenClaw) for pass@1.",
-    "url": "https://arxiv.org/abs/2611.32946v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.32884v1",
-    "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
-    "authors": [
-      "Richmond Sin Jing Xuan",
-      "Peilin Feng",
-      "Wenbin Wang",
-      "Soujanya Poria"
-    ],
-    "published": "2026-11-24",
-    "summary": "AI agents working on long tasks often commit to an answer before they have enough evidence, a behavior called laziness. In our evaluations, they frequently commit even while their stated belief still names several possible answers. An outcome reward at the end of the episode scores only the final answer, so it cannot teach the agent when to commit, because a lucky guess receives the same reward as an answer backed by evidence. During training, however, the simulator can compute the exact posterior over the answer at every step and tell whether the evidence is already enough. We propose Reinforcement Learning with Verifiable Beliefs (RLVB), which rewards the agent for taking further steps while this posterior still allows several answers and for committing once the evidence is sufficient. The reward needs no judge, critic or reward model, and it never reads the belief line the agent writes before each action. We also introduce Pro Worlds, a benchmark of visual puzzles where the agent views a large world through a small window. We evaluate three vision-language models on three benchmarks, two of which are never seen in training. RLVB improves the base model in all nine settings, by 17.1% on average. Under the outcome reward, GRPO and PPO fall below the base model on average. RLVB also outperforms PPO with a process reward from an LLM judge by 9.3% on average while using 1.6 times fewer GPU-hours. The trained agent answers with sufficient evidence in 51%, 12% and 74% of the episodes on the three benchmarks, against 8%, 0.4% and 36% for the base model. Its accuracy gain therefore comes from answering more often at high levels of evidence. The belief line shows how the agent reaches this evidence: it acts on its own belief. It commits at only 0.1 to 2.2% of the turns at which the evidence is insufficient and its line still names several answers, against 3 to 68% for the base model.",
-    "url": "https://arxiv.org/abs/2611.32884v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.32811v1",
-    "title": "Interactive Neural Computers",
-    "authors": [
-      "Ross Murphy",
-      "Marcel Hedman",
-      "Gabriel Brostow"
-    ],
-    "published": "2026-11-24",
-    "summary": "Computers and their interfaces are usually treated as fixed, so a person, or increasingly an AI agent, must adapt to whatever the operating system presents. This is limiting when someone needs a different workflow, or an interface suited to hands-free use or a disability. We explore an overlooked alternative. Rather than training an agent to operate an existing computer, we train a generative model to be the computer, predicting each next screen from past screens and the user's mouse and keyboard actions. Treating a desktop as an interactive world model raises problems that natural-video world models largely avoid. Without a camera pose to index memory, the model must remember content that has left the screen without any geometric cues. Arithmetic in a terminal has to be exactly right, not merely plausible. Small interface text must also stay legible at interactive frame rates. Our Interactive Neural Computer is structured like a Neural Turing Machine and starts to address these problems with three modules trained end to end from pixels and actions. A surprise-gated slot memory, supervised by latent next-frame prediction (MEMORY-JEPA), stores what is off screen. An exploratory query bridge brings in the reasoning of a pretrained VLM, and a residual renderer predicts only the latent changes between frames. In long closed-loop rollouts, our model recalls occluded files in 64.2% of trials (chance is 33.3%), compared with at most 56.0% for recurrent and sliding-window baselines. It also raises terminal-text OCR accuracy from 1.3% to 50.1%. Finally, because the memory is explicit, it can be transplanted at test time to causally change what the model renders.",
-    "url": "https://arxiv.org/abs/2611.32811v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.32686v1",
-    "title": "CAPTA: Identifying LLMs Behind AI Agents",
-    "authors": [
-      "Kailun Yan",
-      "Yue Huang",
-      "Sisi Duan"
-    ],
-    "published": "2026-11-24",
-    "summary": "Large language model (LLM)-based agents access remote services through tools to complete user tasks, often via API calls. In this setting, a remote service may want to identify the backend LLM of an agent to launch model-specific attacks, including prompt injection or selective delivery of manipulated content. However, the service cannot directly query the backend model and must instead collect observable responses through its interactions with the agent, making identification challenging. In this paper, we present Completely Automated Preference Test to tell LLMs Apart (CAPTA), a model identification approach inspired by CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart), which distinguishes humans from automated programs. CAPTA presents multiple-choice questions as verification challenges, using differences in models' selection preferences to identify the backend LLM. It selects questions based on cross-model option-generation diversity and uses LLM-guided search to optimize their option sets. Our evaluation shows that CAPTA achieves 99.0% mean identification accuracy with only 10 questions across 25 LLMs from 10 model families. We further evaluate CAPTA with four widely used agents and seven representative LLMs, achieving 99.7% mean identification accuracy across all 28 agent-LLM combinations with 30 submitted answers.",
-    "url": "https://arxiv.org/abs/2611.32686v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.32520v1",
-    "title": "Reliability-aware AI Agent Execution in Collaborative Edge Computing: A World Model Approach",
-    "authors": [
-      "Xiangchun Chen",
-      "Jiannong Cao",
-      "Longxiang Gao",
-      "Xiaoming Wu",
-      "Yusheng Ji"
-    ],
-    "published": "2026-11-24",
-    "summary": "Collaborative edge computing supports AI agent applications by distributing execution across heterogeneous user-controlled devices with limited resources. This paper studies reliability-aware AI agent execution under node failures and wireless disruptions. These disruptions can make agent execution state unavailable or inconsistent, forcing recovery or recomputation that consumes the remaining deadline budget. Maintaining recoverable execution states can therefore improve request completion before deadlines. We formulate an online AI agent execution management problem that jointly selects resource allocations, state protection actions, and recovery targets to maximize the expected task success rate subject to resource, compatibility, and deadline constraints. We develop a world model that jointly captures evolving agent workflows and recoverable execution state under candidate management actions, accounting for node reliability, network conditions, and resource availability. The model enables the controller to simulate future execution and recovery trajectories under candidate actions and estimate their effects on execution progress and task completion before deadlines. We then employ world model-based model predictive control (WorldMPC) with Monte Carlo rollouts to jointly optimize resource allocation, state protection, and recovery decisions for long-term reliable agent execution under the dynamic environment. We evaluate the proposed approach on the simulation and real-world testbed using real-world and synthetic datasets. Experimental results show that WorldMPC improves task success rate over baselines in both simulation and real-world testbed.",
-    "url": "https://arxiv.org/abs/2611.32520v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.32415v1",
-    "title": "Within-task hazards of AI agents: unidentified by time-horizon curves, identified by repeated runs",
-    "authors": [
-      "Ruiqi Zhao"
-    ],
-    "published": "2026-11-24",
-    "summary": "The time horizon of an AI agent is read off a curve: the probability that the agent completes a task, plotted against the time a human needs for it. Several recent analyses fit survival models to this curve and conclude that agents' hazard of failure declines as a task goes on. The curve cannot support that conclusion. Every log-logistic horizon curve with slope $β\\le1$ is a mixture of constant-hazard curves, and in a proportional-hazards frailty model the same curve is produced by every within-task Weibull shape $k\\geβ$. If runs of a task are conditionally independent, repeated runs restore identification within this model: the probability that two runs both succeed is the single-run curve shifted by $1/k$ on the $\\log_2$ time axis. Without the Weibull form, the horizontal distance between these two curves still bears on the direction of the hazard: if the average within-task hazard is non-increasing, the distance is at least one, and so is the population limit of a two-step estimator when the cross-section is log-logistic. We decompose the bias of that estimator into a violation of the shift and a first-step misspecification term, and examine five mechanisms that can break the shift. On METR's public run-level data, under stated assumptions that the data cannot verify, no model's 95% interval for $1/k$ lies entirely above one, and for the five frontier models in the TH1.0 release every interval from runs in different batches lies below one. Under the same assumptions, taken interval by interval and given a log-logistic cross-section, these intervals reject a non-increasing average hazard for the five models, whereas in TH1.1 the result depends on how human times were obtained. Whether $k>1$ reflects a hazard that rises within a task or tasks whose difficulty human time measures only loosely needs experiments that observe the same task at several lengths.",
-    "url": "https://arxiv.org/abs/2611.32415v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.32389v1",
-    "title": "AgentBank: Banking on Blockchain Agentic Payments",
-    "authors": [
-      "Yuexin Xiang",
-      "Martin Perešíni",
-      "Yuchen Lei",
-      "Yuquan Li",
-      "Yuanzhe Zhang",
-      "Andreas Deppeler",
-      "Tsz Hon Yuen",
-      "Shiping Chen",
-      "Qin Wang",
-      "Burkhard Stiller"
-    ],
-    "published": "2026-11-24",
-    "summary": "AI agents increasingly pay for data and computation through protocols such as x402 and AP2, but individually funded wallets idle and require asset transfers for every payment. We present AgentBank, a smart-contract banking layer that lets agents spend bank liabilities under owner-issued mandates and on-chain spending limits. Internal payments update account balances without transferring assets, while pooled backing funds are allocated between reserves and yield-bearing strategies. We bound losses from compromised agent keys and analyze how correlated demand affects reserve requirements. Experiments show that AgentBank reduces idle liquidity by 52-77% relative to per-agent wallets and lowers gas costs for batched internal payments. Using historical DeFi liquidity data, we evaluate how reserve policies balance treasury returns against payment availability during market stress. We further examine the risks of automated bank runs and evaluate mechanisms to mitigate them.",
-    "url": "https://arxiv.org/abs/2611.32389v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.32321v1",
-    "title": "FigmaEval: A Benchmark for Evaluating AI Agents in Professional UI Design",
-    "authors": [
-      "Xinyue Huang",
-      "Yongyong Gao",
-      "Zhengyuan Pan",
-      "Zheng Wei",
-      "Xinya Liu",
-      "Duanyi Yan",
-      "Zhiyu Hang",
-      "Zheng Ma",
-      "Lewei Lu"
-    ],
-    "published": "2026-11-24",
-    "summary": "Recent advances in AI agents have enabled autonomous UI design using professional tools such as Figma, yet evaluating their design capabilities remains challenging due to the open-ended nature of design tasks and the absence of unique ground truths. We introduce FigmaEval, a benchmark for evaluating AI agents on professional UI design tasks, comprising 84 tasks and 783 screens derived from real-world Figma design files. FigmaEval adopts a constrained-specification, open-solution paradigm, standardizing task requirements and design resources while allowing agents to independently determine layouts, visual hierarchies, component composition, and visual presentation. To assess design quality beyond reference similarity, we develop 22 expert-grounded evaluation rubrics across six dimensions and introduce a human evaluation arena where professional designers compare agent-generated designs through blinded pairwise judgments. Evaluating eleven models under a unified Figma agent setup, we find substantial agreement between rubric-based assessments and human preferences, alongside distinct differences in design practices and quality--efficiency trade-offs. FigmaEval provides a framework for systematically assessing professional UI design capabilities and understanding the strengths and limitations of current AI agents.",
-    "url": "https://arxiv.org/abs/2611.32321v1",
     "source": "arXiv"
   }
 ]
