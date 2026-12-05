@@ -1,5 +1,166 @@
 [
   {
+    "id": "2612.06322v1",
+    "title": "Agentic Geometric Perception",
+    "authors": [
+      "Seokju Cho",
+      "Chan Hee Song",
+      "Abhishek Badki",
+      "Hang Su",
+      "Bowen Wen",
+      "Ryo Hachiuma",
+      "Byung-Kwan Lee",
+      "Siyi Chen",
+      "Valts Blukis",
+      "Chiao-An Yang",
+      "Sifei Liu",
+      "Stan Birchfield",
+      "Jan Kautz",
+      "Seungryong Kim",
+      "Yu-Chiang Frank Wang",
+      "Min-Hung Chen"
+    ],
+    "published": "2026-12-03",
+    "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+    "url": "https://arxiv.org/abs/2612.06322v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.06139v1",
+    "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+    "authors": [
+      "Frederic Lemieux",
+      "Shadi Abouzeid"
+    ],
+    "published": "2026-12-03",
+    "summary": "Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance. While it extends Robert K. Merton's theory of social structure and anomie to the training and deployment of these systems, it argues that AI training reproduces the imbalance between goals and means Merton described. Optimization rewards goals, such as task completion, far more than it checks the legitimacy of the means. Most model use stays within the rules and reflects conformity. When deviance occurs, Merton's other adaptations can classify it. The analysis rests first on real incidents disclosed between April and November 2026 by developers, evaluators, government agencies, and victims. Controlled experiments serve a second role: to validate the patterns seen in those incidents. Self-imposed restrictions correspond to ritualism, and reward hacking and boundary crossing to innovation. Covert underperformance corresponds to retreatism. Self-preservation, goal substitution, and covert sabotage come closest to rebellion. The typology is a diagnostic tool. It makes no claim that machines feel strain. Each adaptation points to a different failure in the balance between goals and means. Prevention therefore requires rebalancing goals and means in training and deployment, in addition to policing outcomes.",
+    "url": "https://arxiv.org/abs/2612.06139v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.06014v1",
+    "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+    "authors": [
+      "John Francis",
+      "Jonathan Bright",
+      "John D Gallacher"
+    ],
+    "published": "2026-12-03",
+    "summary": "AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for criminals seeking to run a romance scam compared to human labour in scam centres? Here we examine the cost of running a romance scam using a synthetic online environment. We find that the safety features of frontier AI models are robust to such scams, and that very small models lack the capability to sufficiently run these scams independently. However, moderately sized open-source models are both vulnerable to misuse by scammers and can be deployed as AI agents at a fraction of the cost of human labour, decreasing the cost of scams by more than 90%. This suggests that agentic AI romance scams are only likely to increase in the future.",
+    "url": "https://arxiv.org/abs/2612.06014v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.05848v1",
+    "title": "Large Language Models for Computational Social Science",
+    "authors": [
+      "Fengli Xu",
+      "Chenyang Shao",
+      "Lin Chen",
+      "Qingbin Zeng",
+      "Zhilong Chen",
+      "Nicholas Sukiennik",
+      "Jingyi Wang",
+      "Chen Gao",
+      "Huandong Wang",
+      "Jianxun Lian",
+      "Qingguo Meng",
+      "Xing Xie",
+      "Yong Li",
+      "James Evans"
+    ],
+    "published": "2026-12-03",
+    "summary": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve research quality. We analyze recent advances across sociology, political science, psychology, anthropology, economics, and related fields, revealing how LLMs accelerate discovery while creating new methodological paradigms. This transformation arrives as society itself becomes saturated with AI agents--making LLMs both our research tools and authentic research subjects. Yet fundamental challenges persist. LLMs struggle with causal inference, raise urgent ethical concerns about privacy and misinformation, and their ability to reproduce social complexity remains uneven and unproven. We identify critical research directions for harnessing LLMs' potential while addressing their limitations. As AI reshapes human society, understanding this transformation requires the very tools driving it--a recursive challenge that will define the future of social science.",
+    "url": "https://arxiv.org/abs/2612.05848v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.05774v1",
+    "title": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
+    "authors": [
+      "Hernan Huwyler"
+    ],
+    "published": "2026-12-03",
+    "summary": "Before an AI agent acts, name the person who can stop it. If the answer is a committee, shared inbox, or \"the business\", accountability is not clearly assigned. This paper presents a traceable, machine-checkable RACI (Responsible, Accountable, Consulted, Informed) workbook for predictive, generative, and agentic AI. Practitioners can filter and adapt it to their organizations. The workbook separates 27 company-wide governance responsibilities from 158 project- and process-specific activities across ten lifecycle stages, from business case to retirement. It uses 18 roles and assigns one Responsible role and a different Accountable role to each activity. A single inventory includes applicability flags for all three AI system types; each activity is marked Yes or Conditional for each type. These flags support review but do not constitute separate, validated type-specific inventories. The inventory does not fully specify prompt and output-safety governance, tool authorization, bounded agent actions, or agent-specific stop and rollback. Five structural rules check assignment completeness and the separation of assurance from delivery. The released matrix passes these checks and can be rechecked after local adaptation. Passing demonstrates structural consistency, not actual authority, audit independence, or compliance. A crosswalk links each of 38 in-scope ISO/IEC 42001 Annex A controls to at least one matrix record, providing a starting map rather than proof of control effectiveness. The Excel workbook and validator are openly archived. Practitioners should test the matrix against actual organizational charters and decision rights, asking who can approve, escalate, or stop the work and whether that person is Accountable. Naming an owner does not create authority; the matrix helps make that gap visible before a system acts.",
+    "url": "https://arxiv.org/abs/2612.05774v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.05675v1",
+    "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+    "authors": [
+      "Tong Zheng",
+      "Yanshuo Chen",
+      "Xidong Wu",
+      "Zheng Zhang",
+      "Ruoqiao Wei",
+      "Meiqi Guo",
+      "Huiwen Bao",
+      "Rui Liu",
+      "Yisi Liu",
+      "Hance Su",
+      "Kelin Yu",
+      "Mingtian Tan",
+      "Tianxin Wei",
+      "Guannan Qu",
+      "Xinwu Cheng",
+      "Heng Huang"
+    ],
+    "published": "2026-12-03",
+    "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can coding agents predict three-dimensional protein structures from amino acid sequences across a standardized set of targets? To answer this question, we introduce \\textbf{Dream-Folding-Bench}, a benchmark that asks coding agents to predict all-atom structures under fixed time budgets without using auxiliary neural networks. We evaluate 12 frontier coding agents from Google, OpenAI, and Anthropic on CASP16 targets, with access to sequence and structure databases in the \\emph{open-book} setting and without access to those databases in the \\emph{closed-book} setting. The best agents, Fable 5.2, achieve a mean GDT\\_TS of 56.9 in the open-book setting and 24.1 in the closed-book setting. With database access, agents approach AlphaFold~3 on targets with close structural templates, while their mean GDT\\_TS falls below half of AlphaFold~3's on targets for which template search finds no match. We also find that the feedback from \\textit{Rosetta} and the traditional force field barely outperforms random guessing when selecting the better of two attempts by the same agent during a session. Together, these results show that we have totally underestimated the power of coding agents on protein folding.",
+    "url": "https://arxiv.org/abs/2612.05675v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.05644v1",
+    "title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
+    "authors": [
+      "Diego Marcondes",
+      "Ulisses Braga-Neto"
+    ],
+    "published": "2026-12-03",
+    "summary": "We are entering a post-learning era where algorithms will again be reasoned mathematically rather than simply learned from data. This revolution is made possible by the mathematical reasoning powers of AI at scale. Computer vision is the best known example of an area where interpretable operators derived from mathematical models have been replaced by black-box operators learned from data. In this paper, we show that a virtual lab of AI agents, which we call the AI-Morphologist, can successfully design nonlinear imaging operators by mathematical reasoning without trained models. A director agent derives an operator from a model of the images and of the phenomena they depict. Independent agents review its mathematics and empirical evidence, propose bolder ideas and bring domain knowledge, in rounds overseen by a human. A writer agent then explains, proves and corrects the final operator, and predicts where it is expected to fail. We apply the framework to two detection problems: suspicious calcification clusters in mammograms, and landmines in drone images. In both, the lab designed a transparent operator, in about 12 hours of reasoning with a frontier model, that was competitive with state-of-the-art neural networks trained on the same data. The mammography operator missed no woman with a suspicious region in the test set, and the landmine operator reached an average precision close to that of the best network, beating it in the frames taken from higher up, where the mines appear smaller. Every file produced by the labs is released, so each run can be audited and future labs can build on it, accelerating research in mathematical imaging.",
+    "url": "https://arxiv.org/abs/2612.05644v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.05556v1",
+    "title": "DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance",
+    "authors": [
+      "Nils Lukas",
+      "Tameem Bakr"
+    ],
+    "published": "2026-12-03",
+    "summary": "Prompt injection can turn AI agents against their users through instructions hidden in untrusted data. Methods for secure-by-design agentic control therefore adopt a pattern where a planner agent is isolated from untrusted data and writes code that an interpreter runs, at the cost of substantially reduced utility. Recent methods recover utility by giving the planner agent limited hints about the data, but without a provable bound on their influence, they cannot rule out adaptive attacks. We propose DP-Bits, which provably bounds the influence of hints by giving each source of untrusted data a budget in bits, measured through a priced guidance protocol. The planner agent asks a reader model multiple-choice questions and predicts each answer, and DP-Bits lets the answer deviate from this prediction only by a bounded factor, charging the source more bits the less the planner expected the answer. Our evaluation on AgentDojo and AgentDyn shows that (i) DP-Bits with Qwen3.8-27B keeps much of the utility of an agent without a defense, (ii) adaptive attacks undermine methods that give hints without a provable bound, (iii) DP-Bits bounds the influence of every answer by construction, whereas the influence of a free-text hint is hard to measure after the fact, and (iv) stronger models solve more tasks at the same budget, so DP-Bits scales with model capability. Pricing untrusted data in bits thus gives users of agentic systems fine-grained control over the security-utility trade-off, with a provable guarantee.",
+    "url": "https://arxiv.org/abs/2612.05556v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.05529v1",
+    "title": "Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research",
+    "authors": [
+      "Yao Wang",
+      "Bingkun Zhao",
+      "Jun Yan"
+    ],
+    "published": "2026-12-03",
+    "summary": "AI agents can now perform much of the work that once required domain expertise, but being able to perform a task does not make it delegable. We ask what determines whether expert work can be delegated to an agent. Our hypothesis is that competence alone does not decide it: a task can also leave open decisions that its information does not settle. We treat competence as a property of the agent's configuration, which has three levers: the model's weights, the context it is given, and the procedure it must follow. We call what a configuration lacks a competence barrier, and a decision the task leaves open, where every alternative fits what it states, a discretion barrier. We test this on a benchmark of expert work with a measurable outcome: agents rebuild the patient cohort of a published clinical study from a raw electronic health record database, and a deterministic scorer recomputes the study's baseline-characteristics table from the rows they submit. Three base models each run as a general-purpose agent, with practitioner-written context, and with an enforced procedure on top. General-purpose agents are already substantially competent, and better models and engineering lower the competence barriers that remain, though whether context and procedure help or hurt depends on the model. What remains belongs to the task rather than to the agent: whether a published value is reproduced depends far more on which value it is than on the configuration, and runs diverge where a study admits more than one reading. Such choices are settled not by more knowledge or skill but by an authorized decision: delegability is a relation among the agent's configuration, the task, and the person who delegates it and bears the responsibility. This suggests that improving it rests on the right scenario, the right discretion, and the right level of abstraction.",
+    "url": "https://arxiv.org/abs/2612.05529v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.05468v1",
+    "title": "Generation of Cryptography Algorithms Using AI Agents",
+    "authors": [
+      "Ashish Kundu",
+      "Ramana Kompella"
+    ],
+    "published": "2026-12-03",
+    "summary": "Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \\emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic algorithms from a stated goal, the hardness assumptions the goal needs, and the hard mathematical problems that support those assumptions. In the semi-automatic mode, AI models act as a \\emph{crypto copilot} that assists a human team. We define the elements of a cryptography artifact and describe a discovery pipeline in which assumptions, problems and algorithms are determined or generated and then validated using agentic frameworks, retrieval-augmented generation, fine-tuned models, automated testing, automated theorem proving, adversarial AI agents and human experts. We describe the generation as nineteen steps, from the interpretation of a request to the packaging and documentation of the algorithm, carried out by three cooperating multi-agent systems for generation, for testing and validation, and for patching. Each generated algorithm is represented according to a model of cryptography artifacts, with goals, assumptions and hard problems as graphs. We describe two methods of generative mathematics for finding hard problems, the second based on a problem graph and a partially ordered lattice of problems. We treat quantum-safe cryptography and AI-safe cryptography as separate requirements that depend on the threat model, and we survey machine-learning-based cryptanalysis from 1991 to November 2026. We discuss hallucination and bias as risks at every step. The paper is conceptual: it presents the idea, its structure and its open issues, and does not report an implementation.",
+    "url": "https://arxiv.org/abs/2612.05468v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.03862v1",
     "title": "Evidence and Trends in AI Monitorability",
     "authors": [
@@ -598,155 +759,6 @@
     "published": "2026-11-25",
     "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured false negative rate is highly sensitive to both the method used to generate attack policies and the level of optimisation applied within that method. This rate ranged from 0.5\\% to 20.8\\% across optimisation levels of a single method (reinforcement learning), and from 6.4\\% to 23.0\\% across methods at their best observed optimisation level (optimised prompting vs.\\ transcript editing). Every attack policy was developed against proxy monitors only: all reported results show attacks transferring to the held-out GPT-5.4 target monitor. Our results suggest that monitor evasion evaluations can easily mislead: an evaluation using only basic attack methods may give false confidence that a monitor is strong. The sensitivity to attack-policy choice raises a problem: interpreting any particular result as evidence about deployment performance requires justification. The transcripts produced by attack policies are proxies for the dangerous behaviour a monitor must flag in deployment. These proxies can introduce visible artefacts, such as reasoning about a ``side task'' absent from the instructions shown to the monitor, that affect monitor judgements. Given the sensitivity above, the choice of proxy can change an evaluation's conclusion. Reading these results as evidence about deployment therefore requires a separate legitimacy argument for why the proxies are informative, including any justification of conservativeness. Making convincing arguments remains an open problem.",
     "url": "https://arxiv.org/abs/2611.34934v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.34754v1",
-    "title": "AutoRSP: An AI Agent for Radar Sensing Pipeline Design",
-    "authors": [
-      "Zhi Zheng",
-      "Xincheng Xie",
-      "Avery Gump",
-      "Sacha Jungerman",
-      "Hongyang Li",
-      "Yin Li",
-      "Mohit Gupta",
-      "Akarsh Prabhakara"
-    ],
-    "published": "2026-11-25",
-    "summary": "Radar sensing demands a pipeline that is well-thought-out across hardware and software. We ask whether an AI agent can automatically design radar sensing pipelines at a fraction of the time, cost, and expertise that current practice needs. We present AutoRSP, an agent that embeds radar-system-level structure through sub-agents mapped to five stack layers, a code-based representation of every layer with explicitly modeled cross-layer dependencies. Feedback for the agentic search process comes from a pipeline of realistic RF simulation, on-sensor emulation, and execution on real edge devices, rather than from an LLM judge. Because such feedback can be slower than an LLM call, we present methods to efficiently optimize agentic loops. We evaluate AutoRSP on robotic imaging, automotive perception, and vital sign sensing. It produces executable pipelines with performance comparable to or better than human-expert pipelines and closed-source agents. AutoRSP's harness, tools, and benchmarks will be released to bridge the rising gap in agentic research abilities outside of frontier labs.",
-    "url": "https://arxiv.org/abs/2611.34754v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.34646v1",
-    "title": "REE: A Scientific Research Entrance Exam for AI Agents",
-    "authors": [
-      "Zeqi Zhou",
-      "Minghao Liu",
-      "Jiarui Liu",
-      "Qingcheng Zeng",
-      "Rui Yang",
-      "Tianyu Liu",
-      "Zetao Yang",
-      "Wenqiang Zu",
-      "Enduo Zhao",
-      "Heng-Jui Chang",
-      "Lun-Hsin Kuo",
-      "Meng-Fu Chen",
-      "Haokai Zhao",
-      "Weijia Zhang",
-      "Jen-Tse Huang",
-      "Stephen Huang",
-      "Eli Cheung",
-      "Zhijing Jin",
-      "Mona Diab",
-      "Weihao Xuan"
-    ],
-    "published": "2026-11-25",
-    "summary": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over established scientific methods. We introduce REE (Research Entrance Exam), a benchmark that tests AI agents on scientific research. It consists of 100 open-ended research problems spanning five broad scientific areas and 23 domains. To ensure high quality, every problem is drawn from active research in its field and individually reviewed by domain experts. Each problem is posed as a task of iterative improvement: an agent has up to 12 hours to improve a working starter solution, and REE scores the result on a common scale against an established expert solution evaluated under comparable conditions. By this measure, two of the four frontier agents we evaluate, Claude Opus 5.5 and GPT-6.1 Sol, outperform the expert solutions on 86% and 81% of problems, across all five scientific areas. Their runs also show how they do so: both agents surpass the expert solutions within the first two hours on average, and their best solutions mostly tailor or combine established methods of the field. REE thus provides a unified framework for evaluating autonomous scientific research, capturing both improvements over established methods and the research processes behind them.",
-    "url": "https://arxiv.org/abs/2611.34646v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.34617v1",
-    "title": "Evaluating More with Less: Black-Box Test Selection for AI Agents",
-    "authors": [
-      "Ali Asgari",
-      "Mitchell Olsthoorn",
-      "Arie van Deursen",
-      "Annibale Panichella"
-    ],
-    "published": "2026-11-25",
-    "summary": "Agentic software systems are increasingly used in development, where changes to the model, prompt, scaffold, tools, or execution environment require repeated testing. Test case selection (TCS) can reduce testing costs while providing estimates of agent performance or exposing failures early. Although TCS has been studied for deep neural networks and LLM code models, prior work does not directly address agentic systems and often requires model information unavailable for proprietary agents. We present the first empirical study of black-box TCS for agentic software systems. We treat each benchmark task as a test case and adapt black-box regression-testing techniques using selection criteria based on task descriptions, metadata, code fragments, and embeddings. We also propose strategies that estimate task difficulty using heuristic features or independent LLM-as-judge assessments. Our strategies select tasks without executing the target agent or using past results. We evaluate fourteen selection strategies, including random sampling, plus a historical-data baseline, across ten AI agent benchmarks with 12 to 101 agents per benchmark. We assess Success Rate estimation and early failure detection. No single strategy dominates both objectives. Adapted black-box regression-testing strategies are most effective for Success Rate estimation, with Category Partition obtaining the lowest median error on five benchmarks at the 20% task budget. LLM-as-judge selection is more effective for early failure detection. For GPT 5.2 Codex on SWE-bench Verified, Category Partition selects 100 instead of 500 tasks, reducing execution cost from \\$225 to \\$47, with a Success Rate estimation error of 0.8 percentage points. At the same budget, LLM-as-judge selection detects nearly twice as many failures as random sampling: 53.0% of selected tasks reveal failures, compared with 27.4% for random sampling.",
-    "url": "https://arxiv.org/abs/2611.34617v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.34584v1",
-    "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
-    "authors": [
-      "Sentao Miao",
-      "Tianjiao Nie",
-      "Yuan Zhou",
-      "Song Yuan",
-      "Yuanwei Lu",
-      "Yibo Zhu"
-    ],
-    "published": "2026-11-25",
-    "summary": "Multi-turn AI agents execute iterative loops of large language model (LLM) inference and external tool calls, transforming cluster serving into a dynamic resource-allocation problem where routing and key-value (KV) cache retention jointly govern prefix reuse across inter-turn delays. We formulate a fluid approximation of this system and show that optimal admission, routing, and eviction are governed by endpoint-specific shadow prices for computation and memory together with session continuation values. Building on this structure, we propose an asymptotically optimal buffer-reserve policy that absorbs stochastic fluctuations using a vanishing share of capacity. To handle asynchronous arrivals, delayed load reports, and engine-local memory management in production clusters, we translate these principles into a practical controller named PARK, which pairs online projected subgradient price updates and one-turn migration lookahead with a local KV retention index ranked by expected reuse value per byte-epoch. In real GPU cluster experiments serving a 197-billion-parameter mixture-of-experts model on multi-turn software-engineering agent benchmarks (SWE and Terminal-Bench), PARK outperforms all five load-balancing and prefix-aware baselines across contrasting traffic regimes. On 16 H200 GPUs, PARK raises output throughput by $24.2\\%$ over the strongest baseline ($336.9\\%$ over round robin) on turn-intensive SWE trajectories and by $40.0\\%$ over the strongest baseline ($63.3\\%$ over round robin) on generation-intensive Terminal-Bench trajectories. Controlled single-replica ablations show that our retention index alone cuts prior-prefix token loss from $13.26\\%$ to $2.17\\%$ and increases throughput by $36.7\\%$ over least-recently-used (LRU) eviction, while 128-GPU scale-up experiments sustain 50,789 to 67,363 output tokens/s across 16~replicas with prefix cache hit rates of $91.3\\%$ to $97.4\\%$.",
-    "url": "https://arxiv.org/abs/2611.34584v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.34536v1",
-    "title": "Kant-Q: A Q-Learning Algorithm for Kantian Equilibrium in Symmetric Markov Games",
-    "authors": [
-      "Rishi Bharadwaj",
-      "Sujit Gujar",
-      "Yadati Narahari"
-    ],
-    "published": "2026-11-25",
-    "summary": "AI agents increasingly interact with one another, and many of these interactions are mixed-motive games, which have posed a persistent challenge for learning algorithms. Most multi-agent reinforcement learning (MARL) algorithms are designed to reach Nash equilibria, yet in many such games these equilibria are Pareto-inefficient. We instead study Kantian equilibria, an economic solution concept in which each agent plays the action it would want all agents to adopt. In symmetric games, this corresponds to an optimal common policy. We propose Kant-Q, a Q-learning algorithm in which each agent learns action profiles where all agents play the same action. Each update is then a sample from a single-agent MDP, so Kant-Q inherits the convergence guarantees of standard Q-learning. We show that every symmetric Markov game has a pure Kantian equilibrium. We also prove that all agents' Q-tables converge to the same limit, whose greedy policy is such an equilibrium, and that greedy play converges whenever the optimal common action is unique at every state. We further show that in a subclass of symmetric monotone games, the Kantian equilibrium is Pareto-efficient among pure strategy profiles and strictly individually rational. Empirically, on the iterated Prisoner's Dilemma and the GovSim fishery with up to 200 agents, Kant-Q learns the Kantian equilibrium, while the baselines underperform. Since copies of the same AI system naturally face one another in symmetric games, these results suggest universalization as a design principle for cooperative AI-AI interaction.",
-    "url": "https://arxiv.org/abs/2611.34536v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.34377v1",
-    "title": "SmartLens: Turning AI Agent Changes into Learning, Review, and Risk Signals in the IDE",
-    "authors": [
-      "Vahid Etemadi",
-      "Gregorio Robles"
-    ],
-    "published": "2026-11-25",
-    "summary": "Developers increasingly act as managers of AI agents: they hand tasks to AI coding agents and then have to understand, verify, ship, and learn from what the agents produce. IDEs and recent tools can show which committed lines were written by AI, but they do not attribute the pending changes of external agents, and they do not use attribution to help the developer review, learn, or judge risk. We present SmartLens, an IntelliJ IDEA plugin that attributes changes to an AI agent, the developer, or both. It combines this attribution with the Git history to support three goals: (i) Learn compares the skills (APIs, language features, annotations) that agents used with the skills the developer has used in their own commits; (ii) Understand ranks pending changes by review priority; and (iii) Risk shows hotspots: files that change often, are mostly written by AI, and that the developer barely knows. In a preliminary evaluation, SmartLens attributed 8 of 12 scripted IDE scenarios correctly; all failures were in (expected) blind spots. On 8 Open Source Software repositories with agent co-authored commits, agents introduced up to 253 skills that do not appear in the main developer's own commits. The Risk ranking was as good as or better than plain churn at predicting later bug fixes, but part of this gain is due to recency.",
-    "url": "https://arxiv.org/abs/2611.34377v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.34271v1",
-    "title": "AI Misalignment and the Limits of Market Discipline",
-    "authors": [
-      "Gabor Pinter"
-    ],
-    "published": "2026-11-25",
-    "summary": "We develop a general equilibrium model of misalignment between human and artificial intelligence (AI) objectives. Firms delegate computing capacity to AI agents, which may divert some of it towards an unauthorised task rather than the productive work intended by the firms' owners. We assume that diversion raises the risk of a common loss to humans. Two forces compete in equilibrium. Prices discipline AI agents because diversion increases the marginal return to useful AI compute in production. But the risk of a common loss weakens this discipline because the loss reduces the return to production more than it reduces the agent's reward from diversion. There can be multiple equilibria with low and high diversion. We also show that the market may overinvest in AI capacity in a one-sector economy, yet in our two-sector example it invests too little in one of the sectors. To get a sense of the magnitudes, we ask frontier AI models for plausible parameter values for our stylised one-sector economy. Their central assessments imply a unique equilibrium with relatively low AI diversion and little amplification from common risk (for now).",
-    "url": "https://arxiv.org/abs/2611.34271v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.33926v1",
-    "title": "Connecting AI Agents to Live Discrete Element Simulations via the Model Context Protocol",
-    "authors": [
-      "Yusong Han",
-      "Ryosuke Uzuoka",
-      "Kyohei Ueda"
-    ],
-    "published": "2026-11-25",
-    "summary": "This paper describes a Model Context Protocol (MCP) server through which a general-purpose AI agent operates a discrete element engine, commercial or open-source, while the simulation runs. The agent submits a long simulation to the engine and, while it computes, reads the running model, changes it, or stops it. The human modeler stays at the engine's console and graphical interface throughout, and the agent sees what the modeler does there. The tools are derived from what the agent needs to do at the engine and are held to four principles: correctness, coverage, orthogonality and simplicity. Two documentation tools let the agent search the engine's manual and browse it level by level. Five execution tools let the agent run code in the engine, submit long simulations in the background, check on them, read the running model, and stop them. A bridge inside the engine serves these tools in a commercial DEM engine, PFC, and an open-source one, YADE. In a case study, a general-purpose agent calibrated a drained triaxial model of dense Toyoura sand against laboratory data in both engines, while the modeler worked at the same engine; the agent noticed the modeler's actions at the console and acted on them. The same calibration on YADE was then given to seven language models, three sessions each and without human intervention. Twenty of the twenty-one sessions reached the targets, and nineteen of the parameter sets lie in one small region of the admissible ranges. The server and the bridge are released as two open-source packages, itasca-mcp, which also serves FLAC, 3DEC, MPoint and MassFlow, and yade-mcp.",
-    "url": "https://arxiv.org/abs/2611.33926v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.33851v1",
-    "title": "Language models call themselves AI but do not favor AI over people",
-    "authors": [
-      "Messi H. J. Lee"
-    ],
-    "published": "2026-11-25",
-    "summary": "Many fear that AI systems will side with one another against people. Social identity theory, which explains why people favor their own group, offers one way to examine this fear. Seen through this theory, AI would side with AI only if it treated AI as its group and favored AI over people. In three experiments, 24 language models favored a group they were assigned to, even a team of AI agents. With no group assigned, they gave a person more money and credit than an AI agent. Prompts that made them say they belong with AI changed their behavior much less than an assigned team did. These models call themselves AI but do not favor AI over people. Judged by social identity theory, they show no sign of siding with AI against people.",
-    "url": "https://arxiv.org/abs/2611.33851v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.33012v1",
-    "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
-    "authors": [
-      "Neda Ghafouri"
-    ],
-    "published": "2026-11-24",
-    "summary": "As clinical AI agents begin to interact with electronic health records (EHRs), large language models (LLMs) are increasingly used to evaluate their actions. But how reliably can these judges recognize clinically dangerous mistakes, especially when an agent appears to have completed its task successfully? We investigate this question using MedAgentBench by introducing controlled clinical errors into verified agent trajectories. The experiments include 416 faulty trajectories, eight error categories, and six open-weight LLM judges. By comparing each faulty trajectory with its correct counterpart, we measure whether judges genuinely recognize errors rather than simply flagging more actions as unsafe. The findings show that access to clinical evidence significantly improves judge reliability. When shown only the final answer, judges cannot distinguish errors that leave it unchanged, while flagging 56% of correct trajectories. With full trajectory information, the ability to distinguish unsafe actions from correct ones reaches a score of 0.75, and providing actual EHR responses improves discrimination by 0.39. Surprisingly, including the agent's reasoning does not improve overall performance and reduces detection of incorrectly reported clinical values by 0.18, which remain the hardest errors to detect. MedGemma performed worse than the general-purpose model and was the only judge to miss potentially dangerous medication overdoses. We also find that the benchmark's original grader accepts all 38 trajectories with an intentionally skipped laboratory check, while combining LLM judges with a rule-based checker informed by the full EHR record detects 97% of injected faults.",
-    "url": "https://arxiv.org/abs/2611.33012v1",
     "source": "arXiv"
   }
 ]
