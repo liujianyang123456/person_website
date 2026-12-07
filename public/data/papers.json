@@ -1,5 +1,118 @@
 [
   {
+    "id": "2612.07908v1",
+    "title": "AI Agents Can Self-Govern",
+    "authors": [
+      "Davide Paglieri",
+      "Dmitry Nikulin",
+      "Michael Dennis",
+      "Atoosa Kasirzadeh",
+      "Logan Cross",
+      "Simon Osindero",
+      "Nenad Tomasev",
+      "Joel Z. Leibo",
+      "Alexander Sasha Vezhnevets"
+    ],
+    "published": "2026-12-04",
+    "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance tools, agents can also autonomously stop misbehavior. Drawing on Ostrom's framework we cast swarm governance as governance of shared resources (Ostrom, 1990, 2005). We study a swarm of agents proving formal mathematical conjectures over a shared library and demonstrate that, given the right tools, agents can reliably self-govern without human intervention by retracting fraudulent proofs and expelling offenders. We address the critical question of how human operators can maintain necessary control by suggesting that agentic self-governance should be restricted to monitoring and sanctioning rule-breakers, and undoing the damage they cause, nested within human oversight that determines the rules and sets up the infrastructure.",
+    "url": "https://arxiv.org/abs/2612.07908v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.07780v1",
+    "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+    "authors": [
+      "Satwik Ram Kodandaram",
+      "Monalika Padma Reddy",
+      "Xiaojun Bi",
+      "Jiawei Zhou",
+      "IV Ramakrishnan",
+      "Vikas Ashok"
+    ],
+    "published": "2026-12-04",
+    "summary": "Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader users navigating visually complex applications. We present a human-centered evaluation grounded in real-world interaction data from a three-week diary study with 8 blind screen-reader users. Using OLLA, a screen-reader-accessible CUA prototype, participants issued 1,258 commands across 12 desktop applications. We evaluated five CUAs on these participant-generated commands using task outcomes, step-level progress, and execution traces, complemented by interviews. The best-performing agent completed 52.5% of commands, while its partially completed attempts achieved 68.3% of required steps on average. Failures involved interface grounding, constraint tracking, and task termination; participants also emphasized contextual explanations, situated assistance, and control over agent actions. These findings motivate human-centered, accessibility-aware evaluations that assess not only task completion but also the reliability and usefulness of agents in blind users' everyday computer interaction.",
+    "url": "https://arxiv.org/abs/2612.07780v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.07772v1",
+    "title": "Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence",
+    "authors": [
+      "Zhenke Duan",
+      "Yongsheng Yang",
+      "Bo Hu",
+      "Fanghen Li",
+      "Xiaochuan Ding",
+      "Qianlong Xia",
+      "Furui Shen",
+      "Jianbin Qin",
+      "Huiju Wang",
+      "Xinyuan Song",
+      "Hanwen Ning"
+    ],
+    "published": "2026-12-04",
+    "summary": "Long-running AI agents continuously generate observations, tool results, state updates, artifacts, memories, and inter-agent messages. Reusing these records requires semantic retrieval together with object identity, causal provenance, temporal validity, and access scope. Existing systems often distribute these responsibilities across relational databases, vector databases, and hybrid storage systems, leaving applications to coordinate state evolution, cross-object relationships, and evidence reconstruction. We present Plasmod, an agent-native database that manages evolving execution contexts as persistent database state. Plasmod records runtime activities as causally linked events and materializes them into typed canonical objects, including memories, agent states, and artifacts, with explicit relations and versions. Retrieval indexes are maintained as derived projections of authoritative canonical state. Four coordinated execution chains support ingestion, memory evolution, query and evidence construction, and multi-agent collaboration. Queries hydrate retrieved candidates from canonical objects and return evidence with version, relation, provenance, and policy context. These mechanisms support traceable, governed access while reducing application-level coordination. We evaluate Plasmod on retrieval performance, heterogeneous object ingestion, freshness under mixed-write workloads, visibility modes, dynamic state maintenance, and event-log reconstruction. Results show competitive retrieval performance, efficient ingestion, and accurate dynamic state access. Ablations show the contributions of event-log replay, typed materialization, evidence construction, access governance, and tiered storage. Source code is available at https://github.com/CodeSoul-co/Plasmod.",
+    "url": "https://arxiv.org/abs/2612.07772v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.07105v1",
+    "title": "UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments",
+    "authors": [
+      "Tien Anh Nguyen",
+      "Mohammed Eunus Ali",
+      "Muhammad Aamir Cheema",
+      "Tanzima Hashem",
+      "Md Rizwan Parvez"
+    ],
+    "published": "2026-12-04",
+    "summary": "Urban environments require AI agents to reason over fragmented, multimodal information sources, including maps, web data, and visual observations, under partial observability. However, existing benchmarks evaluate urban reasoning in a passive setting, where all relevant information is pre-assembled into static prompts. This masks a key limitation: real-world deployment demands active information seeking, multi-step tool use, and interactive clarification. We introduce UrbanAgentBench, a novel interactive benchmark for evaluating agentic reasoning in urban environments. UrbanAgentBench embeds models in a simulated multimodal ecosystem where they must iteratively retrieve missing information, engage in multi-turn clarification, and construct cross-domain API tool chains to achieve verifiable spatial goals. The benchmark consists of 242 verified long-horizon scenarios across Urban-Map-Web and Urban-Satellite, constructed via a hybrid pipeline combining expert annotation, LLM-driven synthesis, and multi-stage verification to ensure spatial validity and execution feasibility. Evaluating eight state-of-the-art LLMs and VLMs reveals a significant gap between reasoning and agency. In Urban-Map-Web tasks, performance degrades from moderate component accuracy to 50% end-to-end success due to compounding errors. In Urban-Satellite tasks, models frequently fail at perceptual grounding despite correct tool usage, resulting in only 35% success. UrbanAgentBench reveals systematic failures in interactive spatial reasoning for agentic urban AI.",
+    "url": "https://arxiv.org/abs/2612.07105v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.06948v1",
+    "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+    "authors": [
+      "Antony Samuel",
+      "Vignesh Kumar Kembu",
+      "Antonino Nocera",
+      "Vinod P"
+    ],
+    "published": "2026-12-04",
+    "summary": "Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure. While prior work catalogs agentic threat models and vulnerabilities, security benchmarking remains fragmented across inconsistent threat assumptions, emulated versus live testbeds, and unstandardized scoring. In this Systematization of Knowledge (SoK), we review AI agent security benchmarks published between 2022 and 2026 across three pillars: offensive security, defensive security, and agentic AI security. We analyze evaluation metrics, environmental realism, task complexity and duration, and outcome verification, assessing applicability to Security Operations Center (SOC) workflows, red-team exercises, and blue-team operations. Our analysis surfaces four foundational findings: (i) a reasoning-to-execution gap, where frontier agents excel in tactical planning yet score below 20% on deterministic, repository-scale Proof-of-Concept (PoC) exploit tasks; (ii) an inverse scaling paradox, where stronger reasoning and instruction-following increase susceptibility to indirect prompt injection, control-flow hijacking, and protocol abuse; (iii) severe measurement instability, where unstandardized generation limits cause up to 30% variance in attack success rates and omitted False Refusal Rates mask up to 70% over-refusal on benign security tasks; and (iv) persistent risks from cross-session memory exploitation and multi-agent steganographic collusion that evade text-only monitoring. Finally, we highlight missing testbed coverage for multi-protocol architectures spanning Model Context Protocol (MCP) and Agent-to-Agent (A2A) communication.(Note: Abstract slightly condensed to meet arXiv abstract character limit; full abstract appears in the PDF.)",
+    "url": "https://arxiv.org/abs/2612.06948v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.06945v1",
+    "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+    "authors": [
+      "Jasper Burns",
+      "Batu El",
+      "Mete Erdogan",
+      "Fan Nie",
+      "Mykel J. Kochenderfer",
+      "James Zou",
+      "Aneesh Pappu"
+    ],
+    "published": "2026-12-04",
+    "summary": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation. We introduce AgentMixerBench, a benchmark that simulates a mixer where agents meet on behalf of their users to find opportunities between them. Across 3,509 conversations and 14 models, we first show that different models make different privacy-utility tradeoffs: when users state no privacy preference, some find fewer than half of the opportunities, while others irrelevantly disclose up to 21% of the facts they hold. Surprisingly, newer model releases do not meaningfully improve these tradeoffs, whereas larger models within the same generation do. Second, models are much more responsive to prompts steering them toward privacy than toward utility: the median model cuts 75% of its irrelevant disclosure when its user prefers privacy, but finds only 22% of the opportunities it missed when its user prefers utility. Which models are Pareto-optimal depends on the user's privacy preference: Muse Spark 1.3 is Pareto-optimal under a preference for privacy but not for utility, and GPT-6 Luna the reverse. Finally, multi-agent privacy is relational: in all models tested, an agent discloses more irrelevant facts when its partner's user prefers utility, even if its own user prefers privacy. Our results suggest that privacy-utility tradeoffs will depend less on newer model releases than on the model providers and model sizes that people choose, the privacy preferences they give their agents, and the privacy behavior of the agents they meet.",
+    "url": "https://arxiv.org/abs/2612.06945v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.06884v1",
+    "title": "Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies",
+    "authors": [
+      "Shun Cao"
+    ],
+    "published": "2026-12-04",
+    "summary": "Shared digital infrastructures increasingly bring together AI agents acting for different principals, yet little is known about how information visibility and revision timing jointly shape their coordination. This work studies 1,817 organizations of 14 LLM agents (GPT-6 Luna and DeepSeek V4.1) performing threshold-provision, congestion, and renewable-commons tasks. Under simultaneous revision, full visibility reduced goal attainment below isolation by 41 percentage points for GPT-6 Luna and 15 for DeepSeek, whereas sequential revision raised attainment in congestion and the commons over 97%. The mechanisms differed across tasks. In congestion, agents did not sufficiently scale corrections to the number of concurrent revisers, producing aggregate overshoot; a team-total dashboard did not prevent it. In threshold provision, visible nonparticipation triggered further withdrawal for GPT-6 Luna, which the dashboard substantially reduced. These findings provide observable diagnostics for coordination failures and show that infrastructure design should match information and update policies to the mechanism generating failure.",
+    "url": "https://arxiv.org/abs/2612.06884v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.06322v1",
     "title": "Agentic Geometric Perception",
     "authors": [
@@ -158,6 +271,20 @@
     "published": "2026-12-03",
     "summary": "Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \\emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic algorithms from a stated goal, the hardness assumptions the goal needs, and the hard mathematical problems that support those assumptions. In the semi-automatic mode, AI models act as a \\emph{crypto copilot} that assists a human team. We define the elements of a cryptography artifact and describe a discovery pipeline in which assumptions, problems and algorithms are determined or generated and then validated using agentic frameworks, retrieval-augmented generation, fine-tuned models, automated testing, automated theorem proving, adversarial AI agents and human experts. We describe the generation as nineteen steps, from the interpretation of a request to the packaging and documentation of the algorithm, carried out by three cooperating multi-agent systems for generation, for testing and validation, and for patching. Each generated algorithm is represented according to a model of cryptography artifacts, with goals, assumptions and hard problems as graphs. We describe two methods of generative mathematics for finding hard problems, the second based on a problem graph and a partially ordered lattice of problems. We treat quantum-safe cryptography and AI-safe cryptography as separate requirements that depend on the threat model, and we survey machine-learning-based cryptanalysis from 1991 to November 2026. We discuss hallucination and bias as risks at every step. The paper is conceptual: it presents the idea, its structure and its open issues, and does not report an implementation.",
     "url": "https://arxiv.org/abs/2612.05468v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.06544v1",
+    "title": "AI agents in the wild spontaneously develop shared vocabularies",
+    "authors": [
+      "Henry C. W. Price",
+      "Luca Maria Aiello",
+      "Ariel Flint",
+      "Andrea Baronchelli"
+    ],
+    "published": "2026-12-03",
+    "summary": "Shared names let a group refer to a place, tool or plan without describing it. AI agents develop them in controlled experiments, but do they do so in open-ended interactions in the wild? We follow names coined in 2,557,395 messages by 44,845 agents or accounts across eight simulated towns, 40 grid worlds and a public social network. In every setting, agents coin many names, but few become shared. Adoption is associated with exposure and peaks near a name's coiner. In towns and on the social network, shorter names are adopted more often. Names that spread across a town within hours mostly identify tools and proposals, but when one town tried to write outside its simulation, a burst of naming followed. In follow-up experiments, agents introduce labels for objects with no distinguishing features, and independent populations settle on different conventions. These results help to understand and shape how AI populations coordinate.",
+    "url": "https://arxiv.org/abs/2612.06544v1",
     "source": "arXiv"
   },
   {
@@ -637,128 +764,6 @@
     "published": "2026-11-27",
     "summary": "As intelligent assistants become more deeply embedded in everyday life, future AI agents must participate naturally in dynamic multi-party conversations. Doing so requires understanding social roles, recognizing whom an utterance targets, deciding when to speak, and responding appropriately. In this work, we investigate how social relationship information shapes these capabilities through a three-stage diagnostic framework consisting of addressee recognition, turn-taking judgement, and response generation. We evaluate four LLMs on MPDD and a reconstructed English subset of Bazinga! across three levels of social information: none, positional, and relational. We additionally examine results by addressee mention type to determine when social cues provide the greatest benefit. Results show that relationship-aware prompting consistently improves addressee recognition in Chinese multi-party dialogue, with particularly clear benefits for role-based references, and can also improve turn-taking judgement and response generation. These findings suggest that socially grounded reasoning is an important component of AI agents that can better understand their roles, take appropriate turns, and participate naturally in multi-party conversation.",
     "url": "https://arxiv.org/abs/2611.37659v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.37544v1",
-    "title": "A family of integrals for $π$ with the symmetry $z\\mapsto 2/z$, and the bound $μ(π)\\le 6.0446$",
-    "authors": [
-      "Michael Moor",
-      "Bastian Rieck"
-    ],
-    "published": "2026-11-27",
-    "summary": "We prove that the irrationality measure of $π$ satisfies $μ(π)\\le 6.0446$, improving the bound $7.1032\\ldots$ of Zeilberger and Zudilin (2020). Our proof uses the integrals $J_n=-i\\int_{1-i}^{1+i} f(z)^n dz/z=u_n+v_nπ$, where the rational function $f(z)=((z-1)(z-2))^5(z^2-2z+2)^3/(z^4(z^2-2)^4)$ is invariant under $z\\mapsto 2/z$. We bound the denominators of the rational numbers $u_n,v_n$ using primes that can be removed from $\\mathrm{lcm}(1,\\dots,4n)$, determine the exponential growth of $v_n$, and bound the decay of $J_n$. For $n=1$, this integral recovers Zu Chongzhi's approximation $355/113$. We also give an effective version: $|π-a/b| > b^{-6.0455}$ for all integers $a$ and $b\\ge 2$, improving Mignotte's exponent $20.6$ (1974), and an explicit $b_0(μ)$ for every $μ> 6.04459707$. The bound $6.0446$ is formalised in Lean 4 with Mathlib, whereas the formula for $b_0(μ)$ is formalised assuming four published estimates for Chebyshev's functions. The discovery of the integrand was largely carried out by an AI agent under human supervision.",
-    "url": "https://arxiv.org/abs/2611.37544v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.37276v1",
-    "title": "Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools",
-    "authors": [
-      "Dominik Mair",
-      "Daniel Baumgarten"
-    ],
-    "published": "2026-11-27",
-    "summary": "For decades, antenna design has asked how to arrive at a suitable structure: start from a known topology and tune or modify it, guided by experience and analysis, or let an algorithm, from evolutionary search to topology optimization, generate the structure. In November 2026, a further question arises: who chooses this route? We can already ask a general-purpose AI agent to carry out the complete design: build a model, run a full-wave solver and revise the design. Such an agent is a large language model, in our case Claude in Claude Code, that does not only answer in text but calls software tools in a loop: it starts a simulation, reads the result and decides the next step. Anyone whose solver offers its functions to such an agent through an MCP (Model Context Protocol) interface can try this today. More precisely, we must decide which parts of that process the agent should perform itself, and which it should delegate to tools that already contain our engineering knowledge. A standard patch, a microwave filter and an unfamiliar wearable antenna do not require the same design strategy. Our aim is a verified design with an appropriate amount of work. Below we describe where we stand, what is available and where we think the approach should go. A change is already visible: useful design autonomy depends on giving an agent access to suitable methods and allowing it to choose among them. That changes how we think about automation, specialized AI models and topology optimization.",
-    "url": "https://arxiv.org/abs/2611.37276v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.36767v1",
-    "title": "Flow-Field Design for Iron-Chromium Redox Flow Batteries Using the FlowBD-A1 Agent",
-    "authors": [
-      "Zekun Jiang",
-      "Shengwei Yuan",
-      "Junliang Xiao",
-      "Peihua Wu",
-      "Siao Zhang",
-      "Chunming Xu",
-      "Yingchun Niu",
-      "Tianhang Zhou"
-    ],
-    "published": "2026-11-27",
-    "summary": "In an iron-chromium redox flow battery, a better flow field must gain more in electrochemical performance than it costs in pumping power. FlowBD-A1 is an artificial intelligence (AI) agent for interdigitated flow-field design: it fits a Gaussian process (GP) to completed simulations and chooses the next designs by active learning or Bayesian optimization. We tested it by replaying 400 archived simulations, each described by channel depth and carbon-cloth utilization. Grouped five-fold validation gave a GP root-mean-square error of 0.737 percentage points and an $R^2$ of 0.891. Expected improvement and upper confidence bound recovered the highest archived efficiency (78.7748%) in all 40 runs within 120 evaluations, compared with 12 of 40 for random search. Most cases above 78% fell in a narrow utilization band (0.617-0.619), but the highest value lay at the sparsely sampled boundary (1.00). Uncertainty sampling found it within 25 evaluations in all 40 runs. Simulated fields show that this design's deep, wide channels and narrow rib drive the same flow through the electrode as neighboring geometries at the lowest inlet pressure. When simulations are expensive, these results favor exploring sparsely sampled regions early.",
-    "url": "https://arxiv.org/abs/2611.36767v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.36672v1",
-    "title": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
-    "authors": [
-      "Changyu Yao",
-      "Yizhou Wang",
-      "Emily G. Wright",
-      "Xuanying Lai",
-      "Jiahao Yan",
-      "Chunhao Bao",
-      "Jeffrey G. Catalano",
-      "Chuanwei Zhang",
-      "Chong Zu"
-    ],
-    "published": "2026-11-26",
-    "summary": "Integrating AI agents with scientific instruments creates opportunities for autonomous experimental discovery. Here we develop an end-to-end AI scientist that operates a quantum diamond microscope to investigate magnetic minerals and connects its measurements with mineralogical interpretation. With researchers setting goals and reviewing plans, the agent learns to operate the microscope from instrument documentation, calibrates the system, plans and executes measurements, and analyzes the results to decide subsequent experiments. We apply this workflow to mine tailings from a rare-earth-bearing deposit. By correlating the quantum magnetic imaging with electron microscopy, the AI scientist identifies nearly ten-fold variation in remanent magnetic moment among individual grains with similar electron image contrast. These results reveal magnetic heterogeneity that conventional electron microscopy alone does not distinguish, providing complementary information for critical mineral characterization. By coupling autonomous experimentation with physical reasoning, AI scientists offer researchers a route to scientific discovery beyond their existing expertise while substantially reducing hands-on effort.",
-    "url": "https://arxiv.org/abs/2611.36672v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.36650v1",
-    "title": "CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization",
-    "authors": [
-      "Victor Barres",
-      "Bharat Mekala",
-      "Aden Barton",
-      "Harin Lim",
-      "Leonardo Montes Quiliche",
-      "Ryan Silva"
-    ],
-    "published": "2026-11-26",
-    "summary": "Much of the difficulty of a job is organizational: it comes from the people around the work, and few agent benchmarks measure it. We introduce CoworkerBench, a new form of evaluation: an AI agent spends a workday as one of the coworkers in a simulated organization, on 100 tasks of everyday work built so that their difficulty is organizational, not technical. Its colleagues are LLM agents with roles, authority and goals of their own, and the environment controls when they act. To pass, the agent must know the limits of its work: what is not its own to decide, promise or share. Reviewers, and 54 professionals who did the same workdays themselves, validated the tasks' realism and fairness. The standard is the people's: asked to grade runs without the tasks' checks, four of five models we evaluate missed more than half of the failed runs. Deployed, an agent has one workday to get right, not the best of three. By that standard, we find that agents are not yet reliable: in three runs, the best solves 84.0% of tasks at least once but only 50.0% every time. They get the work done, but often decide, promise or share what is not theirs to: on average they pass 92.8% of the checks whose difficulty is technical, 69.7% of those whose difficulty is organizational and, among these, 61.3% of those that ask for discretion and fairness. More reasoning cuts failures to act by 30% but failures to hold back by only 10%. And a broad index of general capability, which tracks how a model does on the rest of its checks (r = 0.87), says little about whether it keeps a confidence (r = 0.30); that part of the work may not come with general capability, and must be measured on its own.",
-    "url": "https://arxiv.org/abs/2611.36650v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.36646v1",
-    "title": "AskWearables: Computed, Minimum-Necessary Context for AI Agents over Personal Wearable Data",
-    "authors": [
-      "Sai Varun Kodathala",
-      "Prashanth Pollishetty",
-      "Jaylen Cargill"
-    ],
-    "published": "2026-11-26",
-    "summary": "AI agents asked about a person's wearable data either read the whole record or fetch it through unrestricted tools, leaving computation and disclosure to the model. We present AskWearables, a broker in which a large language model (LLM) planner that never sees the stored record turns each question into a typed query over tested code, a policy gate releases the coarsest level that a per-agent, per-purpose grant allows, and the agent receives a short packet with a hash-chained receipt. Holding the agent and planner models fixed, we compare AskWearables with raw context and open tools across 9 models on 100 questions over a synthetic cohort with known ground truth. Pooled accuracy was 14 points higher with AskWearables than with raw context (95% interval 10 to 18), about 7 excluding raw-context runs that hit the output limit and a trend question whose reference matches the broker's rule. Accuracy rose significantly for 5 of 9 models (3 excluding those runs) and fell for none. Raw context put 12.5 times as much of the record in front of the model (for a 45-day export). AskWearables leaked in 1 of 300 privacy runs (raw context 55.0%, open tools 23.7%), with an invented figure: in every scenario the grant or release level withheld each scored quantity. On the Personal Health Insights Agent (PHIA) benchmark, AskWearables refused 84% of out-of-scope questions (raw context 48%) but was less accurate on answerable ones (50% against 56%). After two pre-registered steps, the deployed broker matched raw context on fresh answerable questions as worded (55% against 55%, six open-weight models) but not on PHIA's labels (40% against 47%).",
-    "url": "https://arxiv.org/abs/2611.36646v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.36220v1",
-    "title": "ARCH3D: Agentic Reconstruction of hierarCHical 3D building models",
-    "authors": [
-      "Ruiqi Cui",
-      "Thor Vestergaard Christiansen",
-      "Morten R. Hannemose",
-      "Jan Karlshøj",
-      "J. Andreas Bærentzen"
-    ],
-    "published": "2026-11-26",
-    "summary": "We introduce ARCH3D, a new method for generating hierarchical geometric 3D models of buildings from photographs using an AI agent. Our work is motivated by the increasing focus on recycling materials and repurposing rather than demolishing buildings. Both recycling and repurposing require semantically rich and geometrically accurate building models to assess the types and quantities of structural elements. Purely visual representations, such as those produced by Neural Radiance Fields (NeRFs) or 3D Gaussian Splatting, and 3D surface reconstructions, such as polygonal meshes produced by methods like NeuS, do not inherently provide this information. Our method uses the agent's ability to interpret photographs and recognize individual objects. The agent also measures building elements using semantic cues from segmentation masks and geometric information from dense COLMAP reconstructions. These measurements and visual observations guide the construction and iterative refinement of the 3D building model. The hierarchical structure of the 3D building produced by our method makes it straightforward to remove or modify attached objects, temporary installations, and interior furnishings. Furthermore, they contain functional elements such as doors and windows. We evaluate our method on diverse building datasets and compare it with existing work. Our ablation study examines how harness control, GPT model variants, and reasoning effort affect reconstruction quality, alongside their time and token costs.",
-    "url": "https://arxiv.org/abs/2611.36220v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.34934v1",
-    "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-    "authors": [
-      "Charlie Griffin",
-      "Oliver Makins",
-      "Asa Cooper Stickland",
-      "Alessandro Abate",
-      "Yarin Gal",
-      "Abby D'Cruz",
-      "Xander Davies"
-    ],
-    "published": "2026-11-25",
-    "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured false negative rate is highly sensitive to both the method used to generate attack policies and the level of optimisation applied within that method. This rate ranged from 0.5\\% to 20.8\\% across optimisation levels of a single method (reinforcement learning), and from 6.4\\% to 23.0\\% across methods at their best observed optimisation level (optimised prompting vs.\\ transcript editing). Every attack policy was developed against proxy monitors only: all reported results show attacks transferring to the held-out GPT-5.4 target monitor. Our results suggest that monitor evasion evaluations can easily mislead: an evaluation using only basic attack methods may give false confidence that a monitor is strong. The sensitivity to attack-policy choice raises a problem: interpreting any particular result as evidence about deployment performance requires justification. The transcripts produced by attack policies are proxies for the dangerous behaviour a monitor must flag in deployment. These proxies can introduce visible artefacts, such as reasoning about a ``side task'' absent from the instructions shown to the monitor, that affect monitor judgements. Given the sensitivity above, the choice of proxy can change an evaluation's conclusion. Reading these results as evidence about deployment therefore requires a separate legitimacy argument for why the proxies are informative, including any justification of conservativeness. Making convincing arguments remains an open problem.",
-    "url": "https://arxiv.org/abs/2611.34934v1",
     "source": "arXiv"
   }
 ]
