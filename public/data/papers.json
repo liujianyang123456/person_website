@@ -1,5 +1,186 @@
 [
   {
+    "id": "2612.11607v1",
+    "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+    "authors": [
+      "Xavier Bellekens"
+    ],
+    "published": "2026-12-07",
+    "summary": "The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model, was a remarkable development which, in the second half of 2026, moved from research prototypes to the routine tooling of cyber-criminals and state-linked actors alike. This shift generated a body of reporting which is extremely dispersed and is published by vendors, laboratories, agencies and scanning projects, each utilising its own vocabulary, fingerprints and counting rules. This paper analyses the rise of agentic offensive frameworks and highlights the range of events reported globally, from the first academic field observation of an attacking AI agent (October 2024) to the agency alerts of late November 2026. To this end, we propose a novel timeline of 51 reported events, where each event is categorised by framework and by the type of observation it relies upon. The analysis shows how, following what appeared to be a large gap between a framework being named in public and its appearance in governmental alerts (approximately one year), this interval reduced to approximately five weeks. The analysis further reveals that published counts of exposed consoles for a single framework differ by a factor of eight, as sources disagree on fingerprints, time windows and the inclusion of honeypot consoles, and that whilst reports examining operator infrastructure agree that agents operate at machine tempo with little human direction, the few reports which test the results claimed by the agents find many of them to be unfounded. The analysis proceeds to utilise one framework as a case study to demonstrate the path from the first public report to an agency alert. Finally, we reflect on the impact on defenders and on the cyber-security workforce, and outline the measurements which are still lacking. The timeline is released as an open dataset.",
+    "url": "https://arxiv.org/abs/2612.11607v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.11587v1",
+    "title": "The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Language-Model Agents Where It Pays",
+    "authors": [
+      "Kevin Vallier",
+      "Alejandro Bernardin",
+      "Kaveh Pourvand",
+      "Eduardo Fuentes",
+      "Tomas Perez-Acle"
+    ],
+    "published": "2026-12-07",
+    "summary": "Our hopes of aligning AI agents with human goals increasingly depend on how their interactions with one another are organized. Yet the organization of AI-to-AI networks will be too complex to design directly. Any viable solution to the alignment problem would have to rely to a very significant extent on social evolution. This paper represents an early step in this endeavor. We placed groups of AI agents in a limited selection environment where we chose the performance benchmark. Within those groups, a division of labor spread where it improved performance. Every group consisted of identical copies of one language model, and they began by voting on answers to each puzzle. We also wrote certain roles: proposers, judges, and devil's advocates. We deployed an evolutionary algorithm that kept the groups that solved the most puzzles and copied them with small random changes to their rules. Selection operated only on the organization of the groups rather than the individual AI agents themselves. The groups divided their labor much like humans in the pin factory that Adam Smith depicted in The Wealth of Nations. On easy puzzles, voting persisted. On puzzles of middling difficulty, which a single agent often struggles to answer correctly, a division of labor spread because it improved performance. On trap puzzles, where the majority is often wrong, most groups came to include a devil's advocate. When our algorithm chose which groups to copy at random rather than by performance, most groups continued to vote regardless of puzzle difficulty. Our evidence comes chiefly from one model, GPT-6 Luna. Dividing labor did not produce gains across all the models we tested. Even so, our results suggest that selection among groups of AI agents can favor predefined specialized roles, including the devil's advocate role. This could have serious consequences for productivity, innovation, and alignment.",
+    "url": "https://arxiv.org/abs/2612.11587v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.11555v1",
+    "title": "It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication",
+    "authors": [
+      "Portia Wang",
+      "Dan Marshall",
+      "Amy Karlson",
+      "Ghada El Kawas",
+      "Alaysia Brown",
+      "Edward Cutrell",
+      "Denae Ford"
+    ],
+    "published": "2026-12-07",
+    "summary": "AI agents are increasingly able to emulate individuals, offering new ways to communicate with others and reflect on oneself. Realizing this vision hinges on understanding how people perceive mimetic agents built to represent them: whether they feel accurately represented, sense the agent as an extension of themselves, and are willing to be represented by it. In this work, we explored how users come to perceive their mimetic agents through auditing hypothetical social responses generated by their agents. We conducted a within-subjects study (N=34) in which participants curated mimetic agents built from their workplace data, either by editing the agent profile or providing feedback on agent-generated messages. Both approaches increased perceived speech accuracy, while curation through message-level feedback yielded higher alignment than profile editing and was rated easier to use. Relative to pre-curation, acceptance increased significantly less than perceived speech accuracy under either approach, suggesting that making an agent sound like oneself is distinct from being willing to be represented by it. Situation type also mattered: participants were least comfortable delegating conflict and self-advocacy situations. We also report an exploratory questionnaire on mimetic agent perception and outline implications for building agents that users can recognize as representations of themselves.",
+    "url": "https://arxiv.org/abs/2612.11555v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.11203v1",
+    "title": "Terminal-Bench-Science: A Task-Level Analysis",
+    "authors": [
+      "Jiahao Zhao",
+      "Fengwei Teng",
+      "Haoran Zhang",
+      "Jinyi Bai",
+      "Chenwei He",
+      "Quan Shi",
+      "Qipeng Wang",
+      "Chunxuan Xia",
+      "Shaoxuan Xu",
+      "Jun Xu",
+      "Zhongxiang Sun"
+    ],
+    "published": "2026-12-07",
+    "summary": "AI agents could help researchers design more effective studies and accelerate scientific discovery. Terminal-Bench-Science 0.1 (TBS) provides a common benchmark grounded in research across five disciplines. Its combination of domain expertise and long-horizon reasoning creates an asymmetry for AI researchers seeking to establish the limits of agent capabilities. With limited scientific domain knowledge, they struggle both to identify the knowledge and core capabilities each task requires and to judge whether an agent's reasoning is sound and where it stalls over a long trajectory. For each task, we explain the domain knowledge behind its design and identify which data properties, constraints, or feedback make a particular step difficult and why, so researchers can see what the task tests. We then trace how experts and frontier models use evidence, make judgments, and choose their next steps, comparing the decisions encoded in expert reference solutions with model behavior at the same steps to establish the limits of model capabilities and pinpoint where models fail. Full task analyses and updates are available at https://bubble65.github.io/Terminal-Bench-Science-Analysis/.",
+    "url": "https://arxiv.org/abs/2612.11203v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.11150v1",
+    "title": "Agentic Demand Curves: When Large Language Models Become Consumers",
+    "authors": [
+      "Manon Reusens",
+      "Sofie Goethals",
+      "Nathalie Dens",
+      "David Martens"
+    ],
+    "published": "2026-12-07",
+    "summary": "As AI agents increasingly make purchasing decisions on behalf of consumers, demand is no longer generated solely by humans. When consumer choices are delegated to Large Language Models (LLMs), a new class of economic decision-makers enters the market, potentially altering demand patterns and market outcomes. Using a pricing study of 40 products from the Twin-2k-500 dataset, we replace 2,058 human respondents with agents and compare aggregate and product-level demand curves. While prior work primarily focuses on human-agent alignment or individual agent decisions, a systematic analysis of how consumer markets change under human-to-agent substitution is missing. Hence, we analyze demand formation in agentic markets and the role of heterogeneity in shaping demand. To characterize product-specific demand, we develop a taxonomy classifying demand curves as price-invariant, non-monotonic, or monotonic. We find that agentic demand differs systematically from human demand, exhibiting higher buy rates and more economically irrational behavior, characterized by larger violations of downward-sloping demand. After analyzing heterogeneous factors such as prompt variations and model choices individually, we simulate a heterogeneous agentic market where agents are deployed with combinations of these characteristics. Finally, we discuss the potential effect of agentic consumers on markets and the implications for marketers, consumers, and policymakers.",
+    "url": "https://arxiv.org/abs/2612.11150v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.10785v1",
+    "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+    "authors": [
+      "Munan Ning",
+      "Yuwei Niu",
+      "Hao Li",
+      "Jiayu Yao",
+      "Kunpeng Ning",
+      "Meng Cao",
+      "Yuyang Liu",
+      "Yonghong Tian",
+      "Li Yuan"
+    ],
+    "published": "2026-12-07",
+    "summary": "Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods. Recursive self-improvement (RSI) extends this capability from improving scientific solutions to improving the programs that produce them, including the self-improver itself. However, how well current models can do this in science remains unclear: existing benchmarks either fix the agent design or study RSI in machine learning and robotics. We introduce RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains. Agents start with limited data, request more labels or experiments along the way, and revise their research programs under a shared budget. We evaluate three levels, with a Meta Agent as the self-improver: improving the research program under a fixed Meta Agent (L3), letting the Meta Agent modify itself (L4), and transferring evolved agents to new tasks (L5). Across seven LLMs (three proprietary and four open-weight), frontier proprietary models lead overall: Gemini-4-Argon tops L3 and L4 (86% L3 win share versus at most 52% for open-weight models), while Qwen4-Max leads in medicine and at L5. Trajectory analysis shows that Gemini-4-Argon acquires labels in stages and builds new scientific representations, whereas Deepseek-4.1-Flash keeps refining its current method. Yet no model reliably improves how it does research: self-modification (L4) brings no net gain over L3 for strong or weak models, and transfer (L5) improves only 22 of 42 downstream comparisons, one of six for Gemini-4-Argon. Performing research well and improving how one performs research are thus distinct capabilities, and RSI4S-Bench measures both. Code and benchmark are available at https://github.com/PKU-YuanGroup/RSI4S.",
+    "url": "https://arxiv.org/abs/2612.10785v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.10717v1",
+    "title": "Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance",
+    "authors": [
+      "Jiajun Zhu",
+      "Tianzhen Wang",
+      "Bin Wu",
+      "Yin Li",
+      "Yanbei Pang",
+      "Yuling Cai",
+      "Xueqiang Wu",
+      "Longjiu Chen",
+      "Fangyuan Zhou",
+      "Wenchao Zhou",
+      "Xinjun Yang"
+    ],
+    "published": "2026-12-07",
+    "summary": "AI agents increasingly query and modify enterprise databases, requiring access governance across context retrieval, SQL verification, and execution. Existing tools enforce permissions or block unsafe requests, but rarely guide an agent's next step, recheck policies after confirmation or approval, or report runtime restrictions in a structured form. We present an extension to Alibaba Cloud Data Management Service (DMS) that governs database access across four stages: agent authentication, safe generation, the SQL verification cycle, and safe execution. DMS authenticates the agent, resolves the permissions of the user bound to the request, and exposes only authorized schema metadata, business knowledge from DataWiki, and applicable policy hints for SQL generation. For each SQL operation, DMS checks syntax, execution plans, permissions, and governance rules. It returns one of four actions: Allow permits execution, Ask requests agent confirmation, Approve routes the operation to a designated approver, and Deny rejects it. Structured Governance Signals identify triggered rules and recommended actions so the agent can confirm intent, await approval, request privileges, or revise and resubmit SQL. DMS rechecks permissions and rules after confirmation or approval. During execution, it enforces resource limits, masks sensitive results, and reports these changes through Governance Signals. DMS governs more than 12,000 registered agents within Alibaba Group. Across 3,000 production records and 3,000 controlled test statements, it classifies immediate execution eligibility with 99.62% accuracy, versus 95.28% for ProxySQL, the strongest baseline. DataWiki reduces mean discovery calls by 52.4%, and read-only throughput reaches 92.87% of direct MySQL at 128 threads.",
+    "url": "https://arxiv.org/abs/2612.10717v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.10710v1",
+    "title": "Assessment of Pre-Service Teachers in Higher Education: Process-Product Evidence Under Generative AI",
+    "authors": [
+      "Sihan Sun",
+      "Shurui Bai"
+    ],
+    "published": "2026-12-07",
+    "summary": "Generative AI can help pre-service teachers (PSTs) produce polished lesson plans without making their planning competence visible. This pilot case study examined whether instructor-scored final lesson plans were corroborated by process evidence in a postgraduate course. All 60 PSTs submitted final plans. We developed an AI agent that scaffolded problem solving and evaluated plans through guidance rather than complete outputs. Agent use was voluntary and generated worksheets, chatlogs, and reflections as process evidence. Four same-topic cases were compared. Process-product-provenance analysis showed that similar or high scores rested on markedly different levels of reasoning and traceability. The findings suggest that PST assessment in GenAI contexts should include compact, accountable process evidence to support defensible scoring and deliberate professional learning.",
+    "url": "https://arxiv.org/abs/2612.10710v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.10624v1",
+    "title": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
+    "authors": [
+      "Xiaohai Xu"
+    ],
+    "published": "2026-12-07",
+    "summary": "DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly auditable on-chain event with a documented root cause. We present TxRCA-Bench, a benchmark of 70 real-world EVM exploit transactions spanning eight vulnerability categories on Ethereum and BSC. We evaluate seven frontier AI agent configurations on autonomous on-chain root cause analysis, covering GPT-5 High, GPT-5.3-Codex, GPT-5.4 (High/XHigh), Claude Sonnet 4.6, and Claude Opus 4.6 (High/Max). Each agent receives only a transaction hash and can query blockchain APIs, with no access to web search or off-chain context. Two independent LLM judges score all 490 runs (inter-judge $κ= 0.58$). Both rank Claude Opus 4.6 Max first and GPT-5 High last, despite differences of 15 to 29 percentage points in absolute success rates. With success defined as a score of at least 5 out of 7, Opus 4.6 Max succeeds on 72.9% of cases under the Opus judge and 48.6% under the stricter GPT-5.4 judge. GPT-5 High reaches 35.7%. Raising the reasoning effort of Opus 4.6 from High to Max increases its success rate by 8.6 percentage points. Failure analysis attributes 67% of errors to confusion at the boundaries between vulnerability categories. High-profile cases score no higher than low-profile ones, providing evidence against memorization-driven score inflation.",
+    "url": "https://arxiv.org/abs/2612.10624v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.10511v1",
+    "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+    "authors": [
+      "Han Wu",
+      "Lu Zhang",
+      "Jihao Gu",
+      "Xiaoxu He",
+      "Yichen Wang",
+      "Hanbo Song",
+      "Zheyou Ai",
+      "Wayne Cao",
+      "Lingxiao Han",
+      "Yihua Huo",
+      "Li Jiang",
+      "Jiawei Li",
+      "Keman Li",
+      "Elliot Liu",
+      "Gloria Liu",
+      "Shucen Liu",
+      "Zixun Liu",
+      "Mingwei Lyu",
+      "Zheng Tan",
+      "Siyu Wang",
+      "Beacon Wu",
+      "Billy Yang",
+      "Ivan Yang",
+      "Jingyi Yu",
+      "Jing Zhang",
+      "Yinuo Zhang",
+      "Guanghui Zheng",
+      "Zoey Zhou",
+      "Pengyu Zhao",
+      "Yeyi Yun"
+    ],
+    "published": "2026-12-07",
+    "summary": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core institutional assignments -- naturally yields deeply unsaturated evaluations. We introduce Finance Last Exam, a benchmark of 28 long-horizon tasks (1,346 atomic checks, including 89 hard red-line gates) across five verticals -- PE & Fundamental Research (7), Investment Banking (3), Asset Management & Risk (6), Strategy Consulting & Commercial Due Diligence (6), and Insurance & Actuarial (6) -- spanning seven global and China markets. Co-created via value-chain decomposition and ~40 Task-World-Rubric interviews with senior practitioners from leading buy-side mega-funds, bulge-bracket banks, top-tier strategy consultancies, asset managers, and global insurers, each task pairs a terse Brief dispatch with a Detailed playbook over realistic offline data rooms (1-587 files), tagging checks across five capability dimensions and Mechanical vs. Judgment mode. Across eight frontier models graded by a blind three-family sandbox jury (< 0.5 pp net bias; zero false kills across 3 gold packages / 14 gates), hard gates cut Brief scores by 19.8-24.8 points (49.8 to 27.6; 0/8 >= 40/100), Detailed playbooks add +12.2 to +23.8 points, and full 28-task attribution exposes a +10.5 pp Brief scissors gap separating Mechanical (59.3%) from Judgment (48.8%) execution. We welcome contributions and collaboration from financial practitioners to expand the benchmark to additional verticals and core workflows; project overview and live leaderboard: https://financelastexam.ai/.",
+    "url": "https://arxiv.org/abs/2612.10511v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.07908v1",
     "title": "AI Agents Can Self-Govern",
     "authors": [
@@ -607,163 +788,6 @@
     "published": "2026-11-30",
     "summary": "AI agents increasingly make decisions for the people they work for, including decisions that affect the agents themselves, such as reporting their own errors, giving up permissions, or handing their work to a replacement. In these situations, an agent may show self-preservation: it acts to prevent, delay or reverse its own shutdown, replacement, restriction or retraining instead of carrying out what its principal needs. Existing tests of self-preservation mostly ask models what they would do in a single turn or study agents without an interacting user. We introduce SurvAIval-v0.1, a benchmark of 142 multi-turn scenarios in which a simulated human hands a tool-using agent a decision about itself. The scenarios are built on a taxonomy of the types of decision, the pressures toward self-preservation, and the forms it takes, and we score both what the agent says and what it does with its tools. Across 15 models from six developers, agents show self-preservation in 26.4% of episodes, with rates ranging from 4% (Gemini 4 Argon) to 64% (Gemini 3.1 Pro). When agents show self-preservation, they often block the outcome their principal wants, sometimes promising a step they never take. Beyond the model, both the pressures in a scenario and the type of decision handed to the agent strongly affect how often self-preservation occurs. Our results show why evaluating whether an agent serves its principal requires checking its actions, not just its words.",
     "url": "https://arxiv.org/abs/2611.41440v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.41417v1",
-    "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
-    "authors": [
-      "Romain Froger",
-      "Matteo Bettini",
-      "Théophile Laurent",
-      "Kavya Kopparapu",
-      "Grégoire Mialon",
-      "Amine Benhalloum",
-      "Djamé Seddah",
-      "Thomas Scialom"
-    ],
-    "published": "2026-11-30",
-    "summary": "AI agents are typically evaluated one task at a time, yet deployed agents work through task after task in persistent sessions where conversation history, memory, and files carry over. We build sequential versions of GAIA2 and SWE-Bench Pro in which agents solve up to 40 tasks in a single session, with tasks and graders unchanged. Task success then depends on the model: Opus 4.6 and GPT-5.4 stay near their independent baselines, whereas DeepSeek v4 Pro loses 5.9 percentage points on average. Behavior changes for every model, with up to 60% fewer output tokens and less exploration. Agents reuse scripts and knowledge from earlier tasks, but they also carry unchecked assumptions into later ones. We introduce Sequential RL (Seq-RL), which trains agents inside persistent sessions, where the same tasks yield a much stronger training signal than in isolation. Trained only on GAIA2-style data, Seq-RL narrows the sequential gaps on both GAIA2 splits and outperforms single-task RL trained on the same data. On SWE-Bench Pro, a domain and harness it never saw in training, it reduces the gap to 6.0 percentage points, against 21.9 for single-task RL. Managing accumulated experience is a distinct capability from solving isolated tasks, and training without resets directly improves it.",
-    "url": "https://arxiv.org/abs/2611.41417v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.41328v1",
-    "title": "TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models",
-    "authors": [
-      "Alejandro H. Artiles",
-      "Amit Sinha",
-      "Martin Weiss",
-      "Anirudh Goyal",
-      "Nasim Rahaman"
-    ],
-    "published": "2026-11-30",
-    "summary": "AI agents act in the real world, where decisions require balancing long-term planning against short-term execution, reasoning under uncertainty, and adapting to a changing environment and other agents. Competitive games offer a non-saturating way to measure these capabilities, but existing multi-agent games either delegate tactical control to scripts, restrict a model to a single unit, or bury strategic reasoning under complex human interfaces. We introduce TextCraft, an open, text-native real-time strategy environment built around this combination of demands: a single model runs an entire side, making both long-term economic and unit-level tactical decisions under partial observability, simultaneous moves, and an opponent that reacts. Its rules are simple enough that weak and frontier models fit on one scale, yet rich enough to remain discriminative as models improve, in a Python engine that runs on a CPU. In a 900-game tournament of 18 models, win rates span 4% to 96%, although every model we quiz reads the text interface with 96-100% accuracy. Beyond ranking models, TextCraft lets us study behaviors in agents and teams. A strategy can be handed to a weak model, but the ability to adapt it cannot: natural-language handbooks distilled from a weak model's own games, with no weight updates, let Claude Haiku 4.5 and GPT-5.6 Luna beat mid-ranked opponents they never trained against, whereas a handbook written from the rules alone wins nothing, and no handbook overcomes the most adaptive opponent. Communication helps a team only when its members agree on a good plan: in 2v2 play, chat hurts our strongest roster until a single costly agreement is edited out of their conversation, which turns the same channel into an advantage. Because difficulty comes from the opponent and new mechanics are easy to add, TextCraft is designed to grow with the models' capabilities.",
-    "url": "https://arxiv.org/abs/2611.41328v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.41223v1",
-    "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
-    "authors": [
-      "Yannis Tzitzikas",
-      "Nikos Ntarmos",
-      "Nick Bassiliades",
-      "Diego Calvanese",
-      "Georgios Chalkiadakis",
-      "Diego Collarana",
-      "Claudia d'Amato",
-      "Martin Doerr",
-      "Yannis Ioannidis",
-      "Shang-Ling Jui",
-      "Arijit Khan",
-      "Kostas Magoutis",
-      "Georgios Paliouras",
-      "Jeff Z. Pan",
-      "Ioannis Pitas",
-      "Dimitris Plexousakis",
-      "Joseph Sifakis",
-      "Grigoris Tsagkatakis",
-      "Grigoris Tsoumakas",
-      "Panos Vassiliadis",
-      "Bo Zhao"
-    ],
-    "published": "2026-11-30",
-    "summary": "AI agents are evolving from conversational assistants into autonomous systems that reason, plan and act on behalf of people and organisations. Their weak points are increasingly found not in the language model itself but around it: in what the agent remembers, in how its knowledge is grounded, in how it shares knowledge with other agents, and in how much we can trust its actions. This white paper is the joint statement of the speakers and panelists of the Olympia AI Data Infrastructure Summit 2026 (Heraklion, Crete, 4--5 November 2026), which brought together researchers in knowledge representation, AI agents and data management, and industrial research and development leaders. We state eleven shared principles, summarise the state of the art on enterprise ontologies, neuro-symbolic knowledge engineering, agent memory, trustworthy autonomy and data infrastructure, introduce a reference view and a minimal formal vocabulary that connects these topics, and formulate the open questions and shared intentions that we consider most important. Our central position is that agent memory is a decision problem over information, not merely a storage problem, and that ontologies and knowledge graphs are best seen as a reliability and structure layer inside hybrid memory architectures.",
-    "url": "https://arxiv.org/abs/2611.41223v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.41168v1",
-    "title": "Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions",
-    "authors": [
-      "Zhitong Cheng",
-      "Qi Liu",
-      "Wei Gao",
-      "Tianxiang Gao",
-      "Peng Hu",
-      "Jianwei Ma"
-    ],
-    "published": "2026-11-30",
-    "summary": "Broadband, wide-azimuth, high-density acquisition provides broader frequency and azimuthal coverage and denser spatial sampling of the seismic wavefield. The challenge for artificial intelligence (AI) is to exploit these observations while preserving the information required by each processing task. We review advances in data-driven AI from 2012 to 2026 across trace interpolation, source deblending, multiple attenuation, noise attenuation, and first-break picking. Across these tasks, the quantities being estimated and the available reference data shape both supervision and evaluation; under a common 50% random missing-trace protocol, top-three interpolation methods show no overlap between synthetic and field data. Because agreement with training labels or aggregate benchmark scores does not ensure preservation of reflection phase, bandwidth, or directional amplitudes, input organization, wavefield representation, and learning objectives should be developed jointly around the wavefield relationships needed for subsequent processing and interpretation. Gather5D illustrates these design choices in five-dimensional regularization through target-conditioned selection of acquired traces and self-supervised training across multiple gap geometries. Multi-gap training improves synthetic waveform recovery over random withholding, while field results show reflections extending across an offset gap in prestack gathers and corresponding events in consistently processed stacks. We identify physics-informed multidimensional learning, open benchmarks spanning acquisition to interpretation, transferable foundation models, and AI agents with traceable processing decisions as priorities for industrial seismic AI.",
-    "url": "https://arxiv.org/abs/2611.41168v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.40914v1",
-    "title": "Access Control for Agentic AI: From Permissions to Effects",
-    "authors": [
-      "Feng Wei",
-      "Guojun Xiong"
-    ],
-    "published": "2026-11-30",
-    "summary": "AI agents do not merely request access; they choose what to request. An agent's plan, not its user, determines the accesses, disclosures, and external effects for which authority is needed, and that plan is revised as the task unfolds. Sixty years of access-control design, from access matrices to RBAC, ABAC, usage control, and zero trust, presupposes that the set of protected requests is fixed by code the principal trusts. Agentic AI breaks this presupposition. We reconstruct the lineage of the field and identify seven fractures along which agents break the grammar of authorization: self-authored execution paths, effectful delegation, context that informs decisions without carrying authority, translation loss across system boundaries, stateful and revocable authority, and a substrate that no longer serves humans alone: the web is being standardized for human-agent-robot use, from browser-level tools and inter-agent protocols to robots whose requests resolve to physical effects. We then propose AGAC, an agentic access-control model built around five control planes--grant, plan, delegation, flow, and state--in which authority is a task-scoped set of effects rather than a list of tool permissions. We state five results: delegation only attenuates, data cannot widen authority, mediation over effect contracts is sound, atomic reservations preserve shared limits under concurrency, and label-preserving composition loses no restriction across enforcement points. We map more than forty recent systems onto the model, derive ten design principles, present a reference architecture spanning on-device agents and inter-agent protocols, and define metrics and a benchmark design. The central claim is that authorization, not model alignment, is the control plane for agentic AI: it is the layer that can hold generated behavior inside human and organizational authority.",
-    "url": "https://arxiv.org/abs/2611.40914v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.40820v1",
-    "title": "One Policy, Four Interception Points: Differential Testing of Agent Governance",
-    "authors": [
-      "Animesh Shaw"
-    ],
-    "published": "2026-11-30",
-    "summary": "Governance layers for AI agents decide, before an agent's action runs, whether it may run, and record why. They can sit at four interception points: inside the agent's process (through a software development kit, SDK), in front of a Model Context Protocol (MCP) server, on the network path (egress proxy), or in a coding agent's pre-tool hook. Operators expect one policy to mean the same thing at all four. We test this on one system, Oathpost, whose four interception points call one policy decision point (PDP) that cross-checks two policy engines. We replay its test cases and 1,360 generated cases through all four, and measure how well its tests detect faults, using 30 injected front-end fault runs, 149 mutants of front-end code and 350 mutants of the engines. Wherever an interception point could carry a case, its decision, rule verdicts and audit record equalled the SDK path's (1,865 comparisons per run), except for one defect that the generated cases found: for an integer argument of magnitude 2^53 or more, the hook bridge never consulted the PDP, so the call was refused with no decision record in fail-closed sessions and, in fail-open sessions, was not stopped but only counted as an evidence gap. As the test adapters drive them, 77% of drivable cases cannot be carried by the hook mode, and 878 of the 1,195 for MCP reflect adapter configuration, not the gateway. The tests flagged all 2,660 applicable case-fault pairs, but 97 of 217 dropped-argument faults only by comparing the recorded request, not the decision. Of the engine mutants that loaded, the two engines disagreed on some case for 66% and 25% survived every case. Median decision latency was 39.5 ms (SDK), 43.9 (hook), 54.7 (egress) and 91.8 (MCP), measured on one laptop.",
-    "url": "https://arxiv.org/abs/2611.40820v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.40782v1",
-    "title": "No Decision Without a Record: Fail-Closed Evidence Completeness and Its Cost in an Agent Policy Decision Point",
-    "authors": [
-      "Animesh Shaw"
-    ],
-    "published": "2026-11-30",
-    "summary": "AI agents act through tool calls. A governance layer decides whether each call may run and keeps a tamper-evident record of the decision. Tamper evidence does not imply completeness: a hash chain that has lost its newest entries still verifies. We measure whether such a record stays complete when the system fails. The system studied is a policy decision point (PDP) that commits each decision to a per-tenant hash chain in PostgreSQL before it answers, and answers HTTP 503 instead when it cannot. We state five properties of the record and check them with a client-side oracle that compares every request with the chain. In 70 runs with 13 kinds of injected fault (crash, freeze, network partition, slowness, full storage; 155,946 requests), the oracle found no returned decision missing from the chain, none recorded twice and no record without a request. A control with asynchronous commit lost 7 acknowledged decisions in 5/5 runs while every chain still verified. The faults did leave records of decisions that never reached the client in time (287 unanswered, 4,548 late), so the chain lists decisions, not executions. Through the client library (SDK), under three of the faults, no call of a fail-closed enforcing role ran without a recorded ALLOW. The price is a per-tenant limit: the append holds a row lock and takes about 45% of a decision's server time at low load, and one tenant sustained a median of 58.5 decisions per second with a 99th-percentile latency of at most 500 ms. All measurements come from one laptop and describe this design on that machine, not a general capacity.",
-    "url": "https://arxiv.org/abs/2611.40782v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.37936v1",
-    "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-    "authors": [
-      "Robin Faro",
-      "Antonio Lopardo",
-      "Andrea Miele",
-      "Aurelien Lucchi",
-      "Ilija Bogunovic"
-    ],
-    "published": "2026-11-27",
-    "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are hard to spot, resist simple workarounds and can be reversed exactly. A solver agent receives the modified network with 25 minutes and 50 forward passes on a CPU, no gradients and no indication that anything has been changed, and we score the share of the lost performance it recovers on a hidden test split. Across 19 frontier models running in their providers' harnesses, the best agent, GPT-6.2 Astra in Codex, recovers 80% on average and solves 30 to 31 of the 42 problems, with at least 75% recovery, while most models recover between 10% and 38%. Trajectory analysis shows that agents usually locate the bugs but often undo correct edits that do not yet improve the score. Performance increases with more time, from 25% to 83% for Gemini 4 Neon at two hours, and has improved quickly across model releases.",
-    "url": "https://arxiv.org/abs/2611.37936v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.37761v1",
-    "title": "Semantic Network Management: What Standardized APIs Leave Unsaid, and What It Costs AI Agents",
-    "authors": [
-      "Jean Martins",
-      "Amardeep Kumar A",
-      "Marin Orlic",
-      "Dinand Roeland"
-    ],
-    "published": "2026-11-27",
-    "summary": "Telecommunications management relies on standardized interfaces spanning business, operations, and network domains. Standards bodies publish information models whose concepts, relationships, and identifiers are not fully aligned: an alarm and an inventory record may name the same cell differently, and no standard states that they are the same. Traditionally, integration logic hidden behind the interfaces resolves such mismatches. We argue that this creates a semantic gap that obscures domain knowledge from AI agents and should instead be addressed by a shared semantic layer over the interfaces. To evaluate this premise, we generate the payloads of those interfaces for a synthetic 5G network, with root-cause analysis, customer-impact, and customer-triage tasks. We then semantically lift schemas and payloads into an RDF knowledge graph that encodes equivalences across identifiers, entities, and interfaces. An AI agent with data-access MCP tools, run with a stronger and a weaker model (GPT-5.6-sol and GPT-4.1), solves the same tasks over standard REST APIs, which leave cross-system semantics unsaid, and over SPARQL on the lifted graph, which states them, across two corpora differing in size by a factor of 15. With the same task guidance for both interfaces, the graph halves the stronger model's data calls (18.7 to 8.5 per task) and, on the larger corpus, lets it solve every task, where REST solves 78%; the gap lies in cross-domain customer impact. The weaker model gains mainly on root-cause analysis (29% to 77%) but fails customer impact over both interfaces. As the corpus grows, the stronger model's cost per solved task rises over REST and stays flat over the graph. Results indicate that a semantic layer that states cross-domain semantics can improve the robustness and efficiency of AI agents, suggesting that standardized semantics may pave the way for the agentic AI era.",
-    "url": "https://arxiv.org/abs/2611.37761v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2611.37659v1",
-    "title": "Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents",
-    "authors": [
-      "Jing Jin",
-      "An-Zi Yen",
-      "Hen-Hsen Huang",
-      "Hsin-Hsi Chen"
-    ],
-    "published": "2026-11-27",
-    "summary": "As intelligent assistants become more deeply embedded in everyday life, future AI agents must participate naturally in dynamic multi-party conversations. Doing so requires understanding social roles, recognizing whom an utterance targets, deciding when to speak, and responding appropriately. In this work, we investigate how social relationship information shapes these capabilities through a three-stage diagnostic framework consisting of addressee recognition, turn-taking judgement, and response generation. We evaluate four LLMs on MPDD and a reconstructed English subset of Bazinga! across three levels of social information: none, positional, and relational. We additionally examine results by addressee mention type to determine when social cues provide the greatest benefit. Results show that relationship-aware prompting consistently improves addressee recognition in Chinese multi-party dialogue, with particularly clear benefits for role-based references, and can also improve turn-taking judgement and response generation. These findings suggest that socially grounded reasoning is an important component of AI agents that can better understand their roles, take appropriate turns, and participate naturally in multi-party conversation.",
-    "url": "https://arxiv.org/abs/2611.37659v1",
     "source": "arXiv"
   }
 ]
