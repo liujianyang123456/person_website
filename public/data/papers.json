@@ -1,5 +1,155 @@
 [
   {
+    "id": "2612.15489v1",
+    "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+    "authors": [
+      "Thao Nguyen",
+      "Viet Nguyen",
+      "Krishna Kumar Singh",
+      "Eli Shechtman",
+      "Alexei A. Efros",
+      "Yong Jae Lee",
+      "Yuheng Li"
+    ],
+    "published": "2026-12-09",
+    "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access to downstream questions. Experiments demonstrate a 12.3% improvement in downstream question-answering scores while reducing task-agent token usage. Our results highlight the importance of learning not just what to see, but what to remember for personal AI agents.",
+    "url": "https://arxiv.org/abs/2612.15489v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.15482v1",
+    "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+    "authors": [
+      "Thao Nguyen",
+      "Viet Nguyen",
+      "Krishna Kumar Singh",
+      "Eli Shechtman",
+      "Alexei A. Efros",
+      "Yong Jae Lee",
+      "Yuheng Li"
+    ],
+    "published": "2026-12-09",
+    "summary": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040 independently validated question--answer pairs guided by user-elicited needs. This benchmark reveals that long-horizon visual understanding is costly, and that the key to an effective personal AI agent is knowing how to find relevant evidence and decide when to escalate from textual memory to visual inspection. Motivated by these insights, we present camroll-agent, a trainable agent for question answering over personal photo histories. Our camroll-agent searches a hierarchy of summaries, image captions, and source images. To learn this evidence-acquisition policy, we introduce a modality-aware GRPO objective that relates textual and visual evidence use to answer quality while reweighting question groups. Our trained agent, using Qwen3.8-27B, performs on par with proprietary models, including Gemini 3.7 Flash, Claude Opus 5, and GPT 5.6 Sol.",
+    "url": "https://arxiv.org/abs/2612.15482v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.15340v1",
+    "title": "When does BDRS converge? Counterexamples and convergence theorems for matrix scaling and optimal transport",
+    "authors": [
+      "Harrison Lemley"
+    ],
+    "published": "2026-12-09",
+    "summary": "This paper builds on a recent line of research regarding the Bregman Douglas-Rachford splitting method (BDRS) introduced by Ma, Xiao, and Zhao for optimal transport by studying the question of its convergence as a matrix scaling algorithm. On the side of failure to converge, positive real matrices of shape $4\\times3$ and $3\\times4$ for which BDRS has an attracting cycle are presented, having much smaller shapes than Ma's original $36\\times6$ counterexample which is proved here to have a cycle which is a saddle. A lemma lifts these counterexamples to any shape $m\\times n$ with $m,n\\ge3$ and at least one greater than $3$, so that every such shape admits an explicit counterexample and a positive-measure set of inputs for which BDRS fails to converge. A $33\\times6$ counterexample with largest cross-ratio less than $2^{48}$, much smaller than that of Ma's counterexample, is also presented. On the side of convergence, the paper also proves convergence for all positive matrices with at most $2$ rows or at most $2$ columns, and for any positive matrix with any shape as long as its largest cross-ratio is at most $43$, improving on Ma's $7+4\\sqrt3\\approx13.93$. These results were produced by a team of four AI agents with distinct roles led by the author, followed by additional follow-up sessions to extend and finish verifying the original results, and the AI-assisted methodology is explained here in detail.",
+    "url": "https://arxiv.org/abs/2612.15340v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.15283v1",
+    "title": "AI agents write the fastest GPU molecular dynamics engine",
+    "authors": [
+      "Gianni De Fabritiis",
+      "Stefan Doerr"
+    ],
+    "published": "2026-12-09",
+    "summary": "AI coding agents can write a molecular dynamics (MD) engine that is faster than the fastest GPU code that we know of when their only constraint is to respect the physics: starting from the source of the 2009 ACEMD code, groups of up to 20 agents working in parallel wrote a GPU engine, acemd-engine, in about 49 hours of elapsed time, free to change any algorithm. A verifier that they could not modify accepted a version only if its energies and forces were at least as accurate as those of OpenMM with default settings, and if its dynamics held the temperature and conserved energy within fixed limits; twice the agents produced faster engines that passed only because the tests were too weak, and each time the remedy was a further physics test. On the tested solvated proteins at constant volume, acemd is 3.8 to 4.4 times faster than OpenMM on the same GPU and 1.22 to 1.32 times faster than OpenMM accelerated by NVIDIA's cuPotential library, within the force error of OpenMM's default particle-mesh Ewald, and relative binding free energies computed on it with the ACEMD~5 package agree with experiment as well as those of AToM-OpenMM on the CDK2 and p38 benchmarks, with an edge running 6.5 to 6.8 times faster. acemd-engine is open source under the MIT license, and anyone can direct their own agents at the GitHub repository to make it faster while still respecting the physics; the time of hand-written computational chemistry codes may be over.",
+    "url": "https://arxiv.org/abs/2612.15283v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.15270v1",
+    "title": "Verifying Distributed Systems with Self-Checking Workloads",
+    "authors": [
+      "Upamanyu Sharma",
+      "Joseph Tassarotti",
+      "M. Frans Kaashoek",
+      "Nickolai Zeldovich"
+    ],
+    "published": "2026-12-09",
+    "summary": "Formal verification can establish the correctness of a distributed system across all executions, including concurrency, crashes, and network failures. While modern LLMs can write formal proofs with little human effort, formulating the right top-level theorems for complex systems remains challenging. We propose formulating correctness theorems for distributed systems using self-checking workloads (SCWs): executable programs that drive a system with client operations and assert end-to-end correctness properties, such as linearizability, on the results. Unlike traditional formal specifications, SCWs are as easy to write and understand as end-to-end tests, yet proving that an SCW never fails guarantees correctness across all concurrent interleavings, crashes, and network failures. Holt is our framework for using AI agents to automatically construct machine-checked proofs of SCW safety for Go distributed systems. Using Holt, we verified correctness properties for nine open-source production and research systems, including linearizability of etcd's production Raft library. Proving these theorems required several code changes to the systems, some of which have since been adopted by their developers.",
+    "url": "https://arxiv.org/abs/2612.15270v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.14933v1",
+    "title": "EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis",
+    "authors": [
+      "Bo Xu",
+      "Quanhao Zhu",
+      "Rui Lin",
+      "Boling Zhu",
+      "Jiuyan Sun",
+      "Xinyu Wang",
+      "Hongfei Lin",
+      "Feng Xia"
+    ],
+    "published": "2026-12-09",
+    "summary": "Pediatric cardiovascular diseases drive high childhood mortality, which can be significantly mitigated through early echocardiography screening, with Left Ventricular Ejection Fraction (LVEF) as the key indicator. However, due to the vast differences in data characteristics and diagnostic pipeline between pediatric and adult echocardiography, existing mainly adult-specific methods cannot be directly transferred. Current end-to-end deep learning regression and vision-language foundation models function as an opaque \"black box\". They suffer from the \"regression to the mean\" phenomenon, limiting their sensitivity to severe systolic dysfunction and reducing clinical traceability. To address these challenges, we propose EchoPed-Agent, a traceable multi-agent framework tailored for pediatric echocardiography. EchoPed-Agent constructs an automated diagnostic pipeline driven by Large Language Models. It utilizes a domain-adapted Segment Anything Model 3 to extract high-precision left ventricular masks from dual-view (A4C and PSAX) videos. The system then rigorously applies the clinical gold-standard $5/6$ Area-Length method for LVEF calculation, complemented by a data-driven linear calibration to correct systematic 2D imaging biases. Finally, specialized AI agents collaboratively analyze the quantitative data and cardiac cycle curves to generate an evidence-based diagnostic report. Evaluated on the EchoNet-Pediatric dataset, EchoPed-Agent achieves state-of-the-art performance. By seamlessly integrating precise physical computation with multi-agent reasoning, this framework overcomes the regression to the mean trap, ensuring both robust diagnostic accuracy and clinical traceability.",
+    "url": "https://arxiv.org/abs/2612.14933v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.14807v1",
+    "title": "Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap",
+    "authors": [
+      "Fabio Palomba",
+      "Simone Scalabrino",
+      "Vittorio Cortellessa",
+      "Fabio Calefato",
+      "Davide Falessi",
+      "Alessandro Margara",
+      "Gemma Catolino",
+      "Dario Di Nucci",
+      "Rocco Oliveto",
+      "Daniele Di Pompeo",
+      "Michele Tucci",
+      "Luca Traini",
+      "Federico Di Menna",
+      "Marcello M. Bersani"
+    ],
+    "published": "2026-12-09",
+    "summary": "AI coding agents are changing what developers produce: instead of code, developers increasingly express intent, i.e., goals, requirements, constraints, and trade-offs that agents turn into software. Intent thus becomes the system specification, the source of oracles for judging the work of agents, the memory of why the system is as it is, and the basis for accountability. Yet it is still handled as a prompt that is lost when the session ends or, at best, as free text against which nothing is checked. Incidents in which agents destroyed production data despite a rule in their context show the cost of this intent debt. Prompt and context engineering improve how intent is phrased and persisted. However, what happens to intent after it has been expressed? We propose intent engineering, a discipline that treats intent as a first-class, versioned artifact against which the plans, code, and actions of AI agents are continuously verified and validated, under the governance of its owners. We motivate the necessity for such a discipline through a real incident and a critical analysis of the state of the art. Then, we characterize it through the intent artifact and five principles that organize its lifecycle. Finally, we derive a roadmap of seven research challenges, each framed by one open question.",
+    "url": "https://arxiv.org/abs/2612.14807v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.14793v1",
+    "title": "Community detection in AI-agent social networks: A comparative study of Moltbook",
+    "authors": [
+      "Jenan Moosa"
+    ],
+    "published": "2026-12-09",
+    "summary": "AI agents built on large language models are becoming increasingly autonomous, and a striking recent example is Moltbook, a social platform open only to such agents, where they post and interact. These interaction networks can be analysed with tools developed for human social networks, and several studies have reported communities on Moltbook. These studies, however, used different algorithms, found 5 to over 100 communities, rarely tested whether they were real, and never compared them with a large, matched human network. This study asks whether AI agents form communities the way humans do, and which algorithms can be trusted on such networks. Ten community detection algorithms were compared on two independent Moltbook networks and a human Bluesky network covering the same 30 days. Communities were tested against chance, for stability and for accuracy, and compared with stochastic block models. The results revealed that AI agents formed communities beyond chance, but the signal was weak: on the main network, degree-preserving randomisations reached about two-thirds of the observed modularity, and the communities changed with the random seed, edge removals, the resolution and time, reflecting a hub-dominated organisation that block models described better than communities. At equal density, the human network had a community signal 1.7 times stronger and 1.6 times more stable, consistent with agents responding to popular content rather than forming relationships. Leiden was the most accurate algorithm, though only partly so, and label propagation the least. Claims about AI-agent communities therefore require null models and stability checks.",
+    "url": "https://arxiv.org/abs/2612.14793v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.14735v1",
+    "title": "Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction",
+    "authors": [
+      "Leon Witt",
+      "Lucy Klinger"
+    ],
+    "published": "2026-12-09",
+    "summary": "Governing large AI swarms requires rewarding useful computation without verifying every answer. Multi-task peer prediction offers a route by paying agents from relationships among answers across tasks. To our knowledge, we provide the first empirical study of controllers choosing provider-supplied LLM reasoning settings under these payments. We model a game where utility is reward times peer score minus token cost and evaluate six models. A five-run online comparison finds no clear accuracy advantage over raw-agreement or flat payments. In a symmetric signal model, large rewards sustain maximum-effort equilibria in which agents systematically merge distinct answers.",
+    "url": "https://arxiv.org/abs/2612.14735v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.14701v1",
+    "title": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
+    "authors": [
+      "Yuanchun Zhou",
+      "Hengshu Zhu",
+      "Hao Wang",
+      "Qingqing Long"
+    ],
+    "published": "2026-12-09",
+    "summary": "Next-generation artificial intelligence (AI) is evolving from LLM-based applications toward agentic AI systems with autonomous perception, planning, decision-making, and execution capabilities. Meanwhile, the service of scientific data sharing is shifting from \"whether scientists can find and access data\" to \"whether they can use those data effectively to make new scientific discoveries\". Based on this background, the concept of AI-ready scientific data has emerged, aiming to address the key question of how AI models can use scientific data. In the agentic AI era, AI for Science (AI4S) applications further require scientific data to be autonomously discovered, understood, evaluated and traced by AI agents. This paper proposes the new concept of agent-ready scientific data and develops the PACT principles as its basic requirements. It further puts forward a new agent-ready scientific data sharing service design based on scientific data skills. Finally, this paper suggests that China should promote the formulation of standards for scientific data skills and the development of a corresponding global sharing platform, so as to build the scientific data infrastructure and governance system for open science in the agentic AI era.",
+    "url": "https://arxiv.org/abs/2612.14701v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.13673v1",
     "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
     "authors": [
@@ -686,146 +836,6 @@
     "published": "2026-12-02",
     "summary": "Teachers increasingly use AI agents to prepare syllabi, lectures, assignments, and assessment instruments, yet a general-purpose agent has no notion of the normative context of a course, treats heterogeneous artifacts alike, and regards a created file as finished work. Specification-driven development (SDD) gives software agents such discipline, but its concepts presuppose a software product. This paper maps SDD onto the life cycle of an educational component and presents edu-spec, a tool that equips a teacher's AI agent with a matching set of skills. The mapping replaces the user story, functional requirements, and acceptance criteria by the educational need, implementation requirements, and conformance criteria; treats a coherent body of work as an edition; distinguishes inherited programme learning outcomes from detailed component outcomes defined in a specification; and introduces a semester-sensitive Educational Component Profile as mandatory context. The skills model separates infrastructure-level Core Skills from methodological (\"how to teach\") and subject-area (\"what to teach\") skills and specializes artifact development by pedagogical function into six skills with distinct readiness criteria. Governance rests on normative primacy, academic freedom, proportional human oversight, and provenance. The reference implementation is a plugin of 15 skills for terminal AI agents. The approach was used on three college courses (six editions, August-November 2026). The evidence is retrospective and comes from the author's own courses; time savings were not measured, and no effect on learning outcomes is claimed.",
     "url": "https://arxiv.org/abs/2612.03603v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.03566v1",
-    "title": "Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?",
-    "authors": [
-      "Majd Latah"
-    ],
-    "published": "2026-12-02",
-    "summary": "Traditionally, creating a realistic intrusion detection dataset requires significant effort to prepare a testbed with appropriate per-device configurations. In this paper, we explore the possibility of automating the process of creating realistic datasets for SDNs through AI agents. More specifically, we utilize AI coding agents to create testbeds and generate the traffic based on a pre-defined schedule. We consider a hierarchical multi-agent design, in which a schedule-based approach is used to generate and verify the generated traffic. We provide a proof-of-concept based on a Codex-based harness with different LLM models, particularly DeepSeek-v4-Pro and DeepSeek-Flash. We verify the planned schedule against observed traffic. The initial results showed that the normal traffic agent successfully followed the planned schedule, whereas for the attacker agent, 1675 out of 1700 events followed the attack schedule.",
-    "url": "https://arxiv.org/abs/2612.03566v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.03456v1",
-    "title": "SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets",
-    "authors": [
-      "Shengwei You",
-      "Aditya Joshi",
-      "Andrey Kuehlkamp",
-      "Jarek Nabrzyski"
-    ],
-    "published": "2026-12-02",
-    "summary": "When an AI agent pays on a person's behalf, commerce protocols such as Google's Agent Payments Protocol (AP2), the Agentic Commerce Protocol (ACP), Visa's Trusted Agent Protocol (TAP), and Coinbase's x402 carry the purchase approval, which names a merchant and a price. A crypto wallet then signs a stablecoin transfer, which names an address and a token amount. We ask whether any party checks that the two match before money moves. We call a payment fact, such as the payee or the amount, bound when a party with authority states it, each hand-off preserves or checks it, and it cannot change before the transfer; an audit record also needs an independent witness. A fact that fails is unbound, unobserved, stale, or unwitnessed. Across 6 protocol combinations from 41 specification and code files at exact versions, only 4 of 29 fact classifications are bound, and none of the four combinations that carry a payee address binds it. In the AP2 x402 sample, the code library drops the merchant's payee address from the user's mandate; in synthetic checks that stopped before signing, selected provider code prepared a configured address and a fixed amount instead. A prediction recorded before reading the files found that 20 of 22 further x402 scheme files leave the payee to the server. Of 201 literature and incident entries, 139 fit one of the four failures. Local tests with 4096 recipient-gate cases and 3456 model judgments show that deterministic comparison rejects mismatched recipients, while model judges still miss some substitutions even when given the approved payee. We provide a candidate conformance profile of eleven checks.",
-    "url": "https://arxiv.org/abs/2612.03456v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.03431v1",
-    "title": "svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA",
-    "authors": [
-      "Mayur Kubavat"
-    ],
-    "published": "2026-12-02",
-    "summary": "VLSI frontend flows parse the same chip five times across SystemVerilog, UPF, SDC, SystemRDL/IP-XACT, and SystemC. Disconnected tools maintain separate elaboration graphs, cache stale state, and expose unstable C++ ABIs or text dumps, forcing brittle glue scripts while IDEs and AI agents stall on full-chip re-elaboration and megabyte JSON payloads. We present svlang-sdk, a 73,892-line zero-dependency C++23 (-fno-exceptions -fno-rtti) hardware compiler spine and frozen C11 SDK (libsvlang_sdk_c). Five acyclic layers separate: (0) a Salsa-style incremental query host (AnalysisHost/AnalysisSnapshot) with durability tiers, early cutoff, cooperative cancellation, and epoch-scoped arenas; (1) five pluggable frontends (SV, UPF 3.1, SystemC 3.0, SDC, RDL/IP-XACT) bound onto one dense EntityId graph with OpenUSD-style overlays and ExplainValueSource provenance; (2) a word-level SSA RTL netlist, immutable .svdb snapshots, Hydra-style merging views, and macro-aware AtomicChange refactoring; (3) a dual-plane ABI pairing 39 C11 symbols (zero leaked C++ _Z* symbols) with the header-only Apache Arrow C Data Interface and C++23, Python, Rust, and TypeScript bindings; and (4) LSP 3.17, MCP 2026-07-28, DAP v1.71, and Surfer WCP servers. Linking svlang-sdk deleted 16,351 duplicated frontend lines from our 88,254-line sv++ simulator, drives 436 lint rules in svlang-lint, and isolates a 42,472-line consolidation seam in our 159,225-line Rust formal verifier InFormal. On arm64 macOS, all 14 C++23 test suites pass under Debug, ASan+UBSan, TSan, and Release; comment edits hit early cutoff in 10 us with flat RSS across 1,000 epochs; Arrow exports 53,005 entities in 0.9 ms (37.3x faster than JSON); and four polyglot small-tool proofs each fit under 150 lines.",
-    "url": "https://arxiv.org/abs/2612.03431v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.03403v1",
-    "title": "Agentic Discovery of Mechanical Metamaterials via Symmetry-aware Spline Representations",
-    "authors": [
-      "Bingqian An",
-      "Liuchao Jin",
-      "Jiacheng Han",
-      "Lili Wang",
-      "Bin Xu",
-      "Falai Chen",
-      "Ligang Liu",
-      "Xiao-Ming Fu",
-      "Xiaoya Zhai"
-    ],
-    "published": "2026-12-02",
-    "summary": "Discovering mechanical metamaterials requires exploring vast geometric spaces while preserving symmetry, periodicity, connectivity, and mechanical feasibility. However, existing approaches are often limited to predefined structural families, task-specific optimization, or restricted datasets, hindering discovery beyond known configurations. Here, we develop an agentic framework that integrates symmetry-aware B-spline representations, physics-based simulations, and adaptive data acquisition. An AI agent coordinates structural retrieval, geometric perturbation, and topology optimization, while finite element homogenization evaluates candidate structures and feeds validated results into an evolving structural atlas to guide further exploration. Using this framework, we establish a symmetry-resolved atlas spanning all 17 two-dimensional crystallographic plane groups and identify geometric families with distinct elastic responses. Remarkably, structures sharing a common geometric skeleton maintain bulk-modulus efficiencies above 95%, while their shear-modulus efficiencies range from 3.82% to 96.94%, demonstrating broad shear tunability with minimal loss in bulk response. Targeted geometric interventions further reveal how local modifications reshape global stiffness spectra and induce distinct soft modes. At the component scale, agent-guided unit-cell replacement reduces the normalized displacement error from 15.59% to 8.96% through local refinement. This work connects autonomous structural exploration with interpretable mechanical discovery and multiscale structural design.",
-    "url": "https://arxiv.org/abs/2612.03403v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.01987v1",
-    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
-    "authors": [
-      "Francesco Altiero",
-      "Domenico Cotroneo"
-    ],
-    "published": "2026-12-01",
-    "summary": "An autonomous defender can isolate a device on an industrial network while the physical process continues to operate at an unintended setpoint. Testing such interventions on an operating plant can disrupt production. Engineers therefore need a controlled environment where they can observe what prompted a defender to act, which communications its action stopped, and how the process responded. We present Heracles, a hybrid cyber range for security experiments on operational technology (OT) systems. It connects process models, software controllers, and virtual hosts to physical devices in a local testbed. It supports hardwired signals, Ethernet, Wi-Fi, and CAN. Engineers can change the industrial protocol used by a software controller while keeping its control logic. AI agents use the tools available to an operator in their role, and Heracles records their observations and actions alongside network traffic and process measurements. We evaluate Heracles on three processes of a hydroelectric dam, with a Linux laptop hosting the emulated plant and a Raspberry Pi running the structural monitoring instruments and controller. In trials with the agents idle, recording increased median host CPU utilization from 4.53% to 4.78%. All ten periodic nodes completed every scheduled step. In a separate episode, the AI defender first isolated the engineering workstation for 245 s during normal operation. It later quarantined the attacker 23 s after an unauthorized setpoint change. The quarantine blocked further commands from that source, but the altered setpoint remained in effect. The auxiliary bus frequency stayed above 50.5 Hz for the last 90.5 s recorded.",
-    "url": "https://arxiv.org/abs/2612.01987v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.01881v1",
-    "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
-    "authors": [
-      "Dolly Sah",
-      "Tanmay Sah",
-      "Harshul Jain",
-      "Tanya Sah",
-      "Saroj Pradhan"
-    ],
-    "published": "2026-12-01",
-    "summary": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent security patch, or acting on a frozen account. To solve this problem, we introduce EnterpriseSim, an open-source, PostgreSQL-based gym of 83 tasks (30 single-incident, 53 with 2+ hazards) across six connected departments. It injects ambiguous timeouts, runs four live background worker bots over shared records, evaluates SQL state directly without LLM judges, and replays every run deterministically. We run 3,619 episodes in total and find four main results. First, under guided prompts on these 53 multi-hazard tasks, model pass rates span 47.2% to 98.1%, yet none of the 7 evaluated models pass a concurrent security patch race unguarded. Second, switching to vague inbox alerts, 55-tool consoles, distraction tickets, and live contention drops every model by 10pp to 30pp, lowering the top model from 95% to 65%. Third, across seven runtime safety layers, a commit gate before PostgreSQL prevents all observed single-agent unsafe writes with 0% false blocking and under 10 ms p99 latency, while parallel multi-writer budget caps still require database locks. Fourth, models frequently spot silent data bugs they fail to fix safely and get stuck in repetitive loops under long safety prompts.",
-    "url": "https://arxiv.org/abs/2612.01881v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.01742v1",
-    "title": "Collaborative AI agents uncover compact symbolic patterns in human behaviour",
-    "authors": [
-      "Qifei Li",
-      "Jiaxu Cui",
-      "Nachuan Xing",
-      "Yang Yu",
-      "Qipeng Wang",
-      "Weiting Liu",
-      "Qiuyang Huang",
-      "Xuemin Zhang",
-      "Bo Yang"
-    ],
-    "published": "2026-12-01",
-    "summary": "Discovering concise and generalizable mathematical laws governing human behaviour remains a fundamental challenge due to its inherent complexity, stochasticity, and contextual dependence. Although growing observational data offer unprecedented opportunities for equation discovery, identifying meaningful mathematical structures and validating their scientific significance remain difficult, particularly when ground-truth equations are unknown. Here we present HUME (Human Understanding through Multi-agent Exploration), a collaborative framework that integrates dynamic multi-agent equation discovery with human-machine scientific validation. HUME coordinates specialized agents through adaptive strategies and asynchronous collaboration, enabling diverse exploration guided by physical priors and hierarchical equation structures. A configurable scientific validation protocol further combines numerical accuracy, reconstruction of emergent phenomena, symbolic interpretation, and cross-domain generalization to assess candidate equations beyond predictive fitting. Across six equation discovery benchmarks, HUME outperforms thirteen competing methods while maintaining compact equations and robustness to noise. Applied to real-world behaviour, HUME discovers an interpretable car-following equation that reproduces collective traffic waves and transfers to pedestrian dynamics. It further identifies a mathematical structure underlying bursty chess decision-making that generalizes to human communication and autonomous AI agent activity, revealing distinctive temporal patterns in machine-generated behaviour. These findings establish HUME as a promising framework for discovering and evaluating transferable mathematical regularities across complex behavioural systems.",
-    "url": "https://arxiv.org/abs/2612.01742v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.01499v1",
-    "title": "OrbitSift: Linking, Vetting and Archival Extension of Outer Solar System Orbits from Single-Night Catalogue Detections",
-    "authors": [
-      "Gioele Cerati"
-    ],
-    "published": "2026-12-01",
-    "summary": "I describe OrbitSift, a Python package that searches public archival catalogues for slow-moving outer Solar System objects. It links single-night detections of the NOIRLab Source Catalog DR2 across nights (within a season with a bound orbit model and exact observer parallax, and across years with a seed-and-grow linker under a frozen rule), removes chance alignments with vetoes calibrated on known objects, fits barycentric orbits with sampled uncertainties, searches the catalogue and image archives for further detections, extends short arcs by stacking along orbit clones against control tracks, checks identity against known objects, tests dynamical classes by N-body integration, and writes ADES observation files for a human to review and submit. Every stage is a command with explicit verdicts. On designated objects in 14 public tiles chosen before the linker ran, it links 15 of 18 linkable trans-Neptunian objects at 25-96 au, 9 of which also pass the offline vetoes; in rotated controls covering 40.6 deg^2, 0.30 false links per deg^2 survive, none with five or more nights. Orbits from multi-year archival arcs agree with JPL to a median |da|/a of 0.01%. From a 27-day arc of the Centaur 2015 BH518, the arc-extension stage adds 10 nights with no false point and brings |da|/a from 2.0% to 0.006%; its false-positive rate on control arcs is not yet measured. In 126,000 injected orbits the multi-year rule recovers retrograde objects as often as their prograde twins at equal sky coverage. The package is built to be run by AI agents as well as by people: each command writes one JSON document with a verdict and a fixed exit code, reports in a dry run what it would download, and is also exposed through an optional Model Context Protocol server; rules for agents, including that nothing is ever submitted, ship with the code. The survey that used the code is described in a companion paper.",
-    "url": "https://arxiv.org/abs/2612.01499v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.01400v1",
-    "title": "Time-Consistent Evidence Assembly for AI Agents",
-    "authors": [
-      "Genliang Zhu",
-      "Ziyuan Wang",
-      "Xiaobo Chen",
-      "Chu Wang"
-    ],
-    "published": "2026-12-01",
-    "summary": "Records retrieved from different systems can each be valid yet fail to support a common business answer. We develop a finite evidence contract that separates temporal compatibility, typed answerability, and complete citation support. It combines valid and knowledge times, source versions, dependencies, atomic groups, and completeness frontiers with full or targeted acquisition. An independently replayed controlled study covers 896 histories and 2,688 queries. On its frozen holdout, full and targeted trusted-metadata acquisition produce zero unsafe scalar answers in 672 queries and equal 54.8% exact completion. A separate model study uses 60 freshly selected histories and two planners, retaining 140 pilot and 700 formal requests. Its reference is computed from the exact observable payload, with unknown candidates preserved symbolically and public question parameters generated independently of hidden answers. Formal model responses achieve 161/700 complete contract matches; among the 288 answerable conditions, four satisfy value, type, and every required support obligation. Full and targeted trusted-metadata acquisition have equivalent references in all 100 formal planner-root pairs, while targeted reads fall from 150 to 29 per planner. These findings separate the operational value of evidence acquisition from the additional enforcement required for generated business answers.",
-    "url": "https://arxiv.org/abs/2612.01400v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.01375v1",
-    "title": "Dependency-Complete Tool Discovery for Enterprise AI Agents",
-    "authors": [
-      "Genliang Zhu",
-      "Ziyuan Wang",
-      "Xiaobo Chen",
-      "Chu Wang"
-    ],
-    "published": "2026-12-01",
-    "summary": "Tool retrieval can identify a relevant operation while omitting the prerequisites or completion evidence required to finish a task. We formulate version-conditioned executable support and implement dependency-guided discovery with source-bound index reuse. A finite study covers 72 contexts, six methods, and two exposure budgets, yielding 864 old/new records. A separate source-derived study executes public ticket, trading, retail, and airline tool bodies with Qwen3-32B and Llama-3.1-70B-Instruct: 24 held-out roots, seven canonical methods, 336 lifecycles, and 1,008 assigned model calls. Full rediscovery and simple caching with incremental completion expose support for every feasible revised root. Their revised goal completions are 19/24 versus 18/24 for Qwen and 6/24 for both under Llama. Caching reduces logical indexing input by 35.93%, while actual planner input tokens are nearly equal or higher. A 256-lifecycle CPU supplement exercises mixed-scope catalogs above the 24-tool exposure cap and retains equal feasible-task completion across the two methods. Independent replay checks source-bound exposure, native state transitions, finite infeasibility, and lifecycle cost. The results distinguish capability discovery from successful model execution and identify the separate costs of current-candidate reuse and finite support certification.",
-    "url": "https://arxiv.org/abs/2612.01375v1",
     "source": "arXiv"
   }
 ]
