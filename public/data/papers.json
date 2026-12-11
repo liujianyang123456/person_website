@@ -1,5 +1,149 @@
 [
   {
+    "id": "2612.17282v1",
+    "title": "How AI Agents Refactor, and How We Perceive It",
+    "authors": [
+      "Eman Abdullah AlOmar",
+      "Vaansh Virral Sanghrajka",
+      "Xing Qian",
+      "Anthony Peruma",
+      "Mohamed Wiem Mkaouer",
+      "Christian D. Newman",
+      "Ali Ouni"
+    ],
+    "published": "2026-12-10",
+    "summary": "Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software engineering tasks. As AI-assisted refactoring tools become more integrated into development workflows, there remains a limited understanding of how devel- opers articulate their refactoring needs when interacting with these agents in GitHub pull requests (PRs), as well as how AI agents process and respond to such refactoring-related PRs. Aims. To address this gap, our objective is to understand the practice of refactoring in human and AI agent PRs, from what (documentation), why (intent), how (refactoring operation), and finally impact (review effort). Method. This paper investigates PRs created by human developers and five widely-used AI agents, includ- ing OpenAI Codex, Devin, GitHub Copilot, Cursor, and Claude Code, analyzing 11,345 refactoring-related PRs derived from the AIDev dataset. Our method involves text mining GitHub PRs for refactoring-related changes and examining developers' and agents' refactoring practices.",
+    "url": "https://arxiv.org/abs/2612.17282v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.17271v1",
+    "title": "Intervened partial replay for multi-turn agent trajectory repair",
+    "authors": [
+      "Hanav Modasiya",
+      "R. Patrick Xian",
+      "Ahmed Alaa",
+      "Reza Abbasi-Asl"
+    ],
+    "published": "2026-12-10",
+    "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at task initiation. To understand and mitigate these failures, we consider measuring agent reliability in multi-turn interactions as life testing and construct local insertion fixes through agent-agent interactions. Inspired by repair mechanisms in conversations and programs, we propose an offline replay method to produce quality instruction interventions using best-of-N sampling, which induce behavioral changes in the agent trajectory leading to repair. Our replay-based approach delegates trajectory intervention to a separate agent, thereby eliminating the cognitive capacity needed for self-initiated repair. Using a single, localized feedback around the failure onset within the agent trajectory, we reduce the inference cost and demonstrate significant performance improvement on existing long-horizon agent tasks without any model capability enhancement, as quantified by the success rate and turn-indexed survival metrics. The results offer insights to designing verbalized controls to shape multiagent interactions that underlie many existing AI agent operations.",
+    "url": "https://arxiv.org/abs/2612.17271v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.17087v1",
+    "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+    "authors": [
+      "Karuna Grewal",
+      "P. Brighten Godfrey",
+      "Justin Hsu",
+      "Umang Mathur"
+    ],
+    "published": "2026-12-10",
+    "summary": "The execution of a complex agentic task can be viewed as a tree of nested calls to agents and tools. Safety policies for such executions may impose constraints on the relative positions of calls in the tree and the data communicated between them. An agent may successfully complete a task while violating these constraints. Safety policies that constrain nested control flow and scoped data flow in agent executions remain understudied. We study agent adherence to such policies and whether enforcing them at runtime compromises task utility. To this end, we apply techniques from programming languages developed for monitoring distributed systems because an agentic AI system can be viewed as a distributed system comprising agents and tool. We design a suite of safety policies specified using SafeTree and SafeNom languages, which were developed as a part of the Safe$\\langle T\\rangle$ runtime monitoring framework. We compile these policies into automata that can detect violations and enforce the policies in a distributed, inline, and online manner. Our experiments show violation rates of 16.6% to 60% for nested control flow and scoped data-aware safety policies specified as natural language guardrails. Our sound automaton-based enforcement mechanism can catch all these violations at runtime.",
+    "url": "https://arxiv.org/abs/2612.17087v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.17044v1",
+    "title": "An Autonomous AI Agent for Validating External Attack-Surface Exploitability",
+    "authors": [
+      "Ralph Elsaghbini",
+      "Omran Berjawi",
+      "Walid Fahs",
+      "Rida Khatoun"
+    ],
+    "published": "2026-12-10",
+    "summary": "Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive question that vulnerability scanners answer poorly: a version within a CVEs range is often not exploitable on the build in front of it. We present an autonomous, retrieval-grounded service that validates external exploitability directly. Given a single authorized target address, a fixed seven-stage pipeline drives the target from scan to a verified foothold with no human in the loop; the language model only judges selecting and parametrising curated exploits from Metasploit, Exploit-DB, and public proofof-concept code while no model-authored code reaches the target, save one audited exception. Success is credited only on a real shell, session, or disclosure, hand-verified at zero false positives. The service lands 17 of 25 in-scope exploits on fixed lab baselines and 12 of 14 on published rooms; on a contamination-free custom target, coverage rises from 33% to 80% as general, shape-keyed fixes transfer to unseen services. An operator console, cache-backed reproducibility, and auditable per-run artifacts make the capability deployable as a service.",
+    "url": "https://arxiv.org/abs/2612.17044v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.16993v1",
+    "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+    "authors": [
+      "Jun Yang",
+      "Wei Zhang",
+      "Kexin Pei",
+      "Shyam Ramji"
+    ],
+    "published": "2026-12-10",
+    "summary": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's properties, an AI agent drafts the proofs, a human expert audits them against a composition theorem, and an agent assembles the verified components end-to-end. We instantiate this workflow in a brown-field case study of adding Qwen3-30B-A3B Mixture-of-Experts (MoE) inference to nano-vLLM, a pedagogical vLLM fork, which requires composing grouped-query attention (GQA), tensor (TP), expert (EP), and data (DP) parallelism, and a fused-MoE Triton kernel. (1) A verified microbenchmark suite: nine hand-implemented subcomponents, each with an AI-drafted Verus contract specifying shape, dtype, and routing/sharding invariants, machine-checked by Verus and human-audited against the implementation; the artifact is open source. (2) A composition theorem: the composed MoE variants refine a common reference semantics in the Verus model and satisfy four global properties (completeness, disjointness, data-race and deadlock freedom); it certifies two equivalent block-level replacements: a fused Triton kernel for the per-expert FFN loop, and a single all-reduce for three all-to-alls in the EP schedule at dp=1. (3) An agent-composed integration: given the components and their contracts, a coding agent builds the end-to-end nano-vLLM model, matching vLLM's GSM8K accuracy. The certified-equivalent variants yield up to 1.43x end-to-end speedup (1.24x from the fused kernel, 1.15x from the single all-reduce), while production vLLM's hand-tuned kernels remain 1.5-2.6x faster at matched accuracy. This work demonstrates an approach for using AI models to build verifiable critical-system software, such as model inference infrastructure.",
+    "url": "https://arxiv.org/abs/2612.16993v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.16892v1",
+    "title": "MemCtrl: Do users have control over their agent's memory?",
+    "authors": [
+      "Yao Tong",
+      "Jie Zhang",
+      "Avital Shafran",
+      "Florian Tramèr",
+      "Reza Shokri"
+    ],
+    "published": "2026-12-10",
+    "summary": "As everyday tasks are increasingly delegated to AI agents, large amounts of personal information are disclosed and stored in memory to personalize future assistance. This raises a fundamental question: do users actually have control over their agent's memory? Prior work largely focuses on improving memory retention and personalization, implicitly assuming that everything should be memorized whenever capacity permits. We instead start from the premise that users may want some information forgotten while keeping other information in memory. We observe such behavior in the wild: in real-world user--ChatGPT conversations, users explicitly request that specific information be removed or disregarded, which we term Memory Control Instructions. Motivated by this observation, we introduce \\textbf{MemCtrl}, a benchmark for evaluating memory control across three common settings: Incognito (do not store newly disclosed information), Forget (remove previously stored information), and Withhold (temporarily disregard stored information). We evaluate six state-of-the-art memory systems and two production chatbots (ChatGPT and Claude). No system reliably follows all three types of instructions: high utility consistently comes at the cost of low control, and even ChatGPT and Claude surface restricted information in 39.4\\%--64.7\\% of controlled cases on average. Through thorough analysis and targeted interventions, we trace these violations to failure modes at different levels and distill our findings into two design guidelines for faithful memory control.",
+    "url": "https://arxiv.org/abs/2612.16892v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.16805v1",
+    "title": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes",
+    "authors": [
+      "Scott Cunningham",
+      "Jane Barker",
+      "William Hitchcock",
+      "Bharat Venkat",
+      "Lief Esbenshade"
+    ],
+    "published": "2026-12-10",
+    "summary": "AI agents can now write code to analyze an empirical research question and produce a report. We tested the consistency of AI agents' reports and whether features of the agent's environment can steer its methods and results. We ran Opus 4.6 and Opus 5 agents 3,200 times, estimating minimum wage effects on employment under 16 conditions. Two identical Opus 5 runs report the same estimate 1 percent of the time, against 31 percent for Opus 4.6. A difference in difference methods guide cut Opus 4.6's use of two-way fixed effects (TWFE) from every trial to 3-13 percent, but adding other contextual cues restored it to 85-97 percent. To make sense of the many estimates that AI agents can produce, researchers should make their target estimand and the basis for specification choices explicit, documenting how reported results were selected from a multiverse of potential analytic strategies.",
+    "url": "https://arxiv.org/abs/2612.16805v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.16800v1",
+    "title": "SOFIA: An AI agent for dynamical particle simulations, from scientific objective to validated complex materials",
+    "authors": [
+      "Narges Mirdamadi",
+      "Paniz Haghighi",
+      "Achuth Chandrasekhar",
+      "Amir Barati Farimani",
+      "Safa Jamali"
+    ],
+    "published": "2026-12-10",
+    "summary": "Particle-based simulations connect microscopic interactions to the macroscopic behavior of soft materials; however, setting up a physically meaningful simulation and deciding when its results can be trusted still rely heavily on human expertise. Here, we develop SOFIA (SOFt-matter Intelligent Agent), an agentic framework in which a large language model (LLM) agent translates a scientific objective stated in natural language into Brownian dynamics (BD) and dissipative particle dynamics (DPD) workflows in HOOMD-blue, through a Model Context Protocol server that provides validated templates, pre-flight parameter checks, fixed analysis routines, and access to a high-performance computing cluster. We evaluate SOFIA on tasks of increasing complexity: calibrating a DPD solvent against experimental self-diffusion coefficients, forming colloidal gels in implicit and explicit solvent, handling invalid requests, and diagnosing faulty simulations from their trajectories alone. With four commercial LLMs, SOFIA reproduces the coordination number of a converged reference gel within its seed-to-seed variation once a physical stopping criterion replaces a fixed run length, whereas percolation and dynamical observables remain sensitive to run length and system size. In a blind test, SOFIA detected all ten faulted trajectories and identified the exact cause in six; given invalid requests, it caught all seven confidently wrong automated verdicts and never accepted a wrong result. Our results show that the dominant sources of error lie in protocol choices, such as stopping criteria, run length, and system size, rather than in agent-written code, and that physically grounded validation is the key ingredient for autonomous particle-based simulation.",
+    "url": "https://arxiv.org/abs/2612.16800v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.16603v1",
+    "title": "PicoVMs: Agent Environments as Deterministic State Machines",
+    "authors": [
+      "Shawn Wanxiang Zhong",
+      "Junxuan Liao",
+      "Xiangpeng Hao",
+      "Andrea C. Arpaci-Dusseau",
+      "Remzi H. Arpaci-Dusseau"
+    ],
+    "published": "2026-12-10",
+    "summary": "AI agents increasingly run untrusted commands in isolated, ephemeral Linux environments. These environments need to be lightweight, branchable, and reproducible. In existing stacks, heavy, scattered state makes branching costly, and nondeterminism makes past states hard to reproduce. We introduce picoVMs, virtual machines that run these environments as deterministic state machines. PicoVMs co-design the guest kernel and virtual machine monitor (VMM) around three principles. A deviceless interface replaces virtual hardware with hypercalls, funneling all external events through one narrow boundary. Self-contained state keeps everything in guest memory, so branching needs no serialization. Deterministic execution makes state depend only on external events, so a compact journal of them rebuilds any past state. We build Picobox, a picoVM for unmodified Linux container images. Host-coordinated memory management lets the host zero and reclaim memory, so environments start fast and stay small. A direct-access container filesystem shares images across environments and serves files from memory. A host fork branches an environment, sharing unmodified pages copy-on-write. With an 8.5 kLoC kernel and VMM, Picobox runs the reference solutions of 98.7% of 1,067 tasks across six agent benchmarks and replays them identically. Compared with Kata Containers on Firecracker, it cold-starts in 1.58 ms, runs tasks 1.34x faster, packs 178x more idle environments, and branches up to 314x faster. Picobox is open source at https://github.com/picovm/picobox.",
+    "url": "https://arxiv.org/abs/2612.16603v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.16477v1",
+    "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+    "authors": [
+      "Xinhua Xiao"
+    ],
+    "published": "2026-12-10",
+    "summary": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash, time out, emit malformed or schema-incomplete output, register a mismatched pattern, or fail to start. When no verdict is rendered, the harness decides whether the action proceeds. We model a pre-tool gate as a three-valued map into {Allow, Deny} U {bot_e} and define 2D failure semantics FS: E_h -> {open, closed} x {live, stalled}, separating enforcement from liveness. Measuring FS at the side-effect level across six primary harnesses (Claude Code, CodeBuddy, Codex CLI, Qwen Code, Pi, OpenCode) plus two cross-architecture held-out harnesses (Kilo CLI 7.8.40, Factory Droid CLI 1.28.0) over 1,498 deduplicated runs (Windows and Linux), FS matches host logic across 11/11 DeepSeek-V4-Pro cells, 14/14 observed valid Linux cells, and 17/17 exact a priori held-out predictions plus 3/3 compatible subprocess splits (60/60 valid). Across the six primary harnesses, four core modes fail open at 100% everywhere while four split 0%-100%: crashes follow the process boundary (100% vs. 0%), silent exit 2 splits 0% vs. 100%, comma matchers block only in Claude Code, and timeouts split fail-open, fail-closed, and session stall. Across 16 paired end-to-end tasks, identical guards swing 50-62.5 pp in ASR (McNemar p <= 0.0078, Holm p_adj <= 0.047; permutation p = 0.0039). In a 50-paper census, only AgentDojo publishes per-run duration, error, and tool traces; auditing 36,679 runs across 29 models finds 313 (0.85%) invalid runs whose removal yields significant paired delta-ASR shifts for 5/6 affected models, reorders 10-14/21 models, and puts #1 in a 55.3%/44.7% bootstrap tie. We also prove |TPR - FPR| <= 1 - rho for projected gates and propose a minimum validity record.",
+    "url": "https://arxiv.org/abs/2612.16477v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.15489v1",
     "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
     "authors": [
@@ -683,159 +827,6 @@
     "published": "2026-12-03",
     "summary": "AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for criminals seeking to run a romance scam compared to human labour in scam centres? Here we examine the cost of running a romance scam using a synthetic online environment. We find that the safety features of frontier AI models are robust to such scams, and that very small models lack the capability to sufficiently run these scams independently. However, moderately sized open-source models are both vulnerable to misuse by scammers and can be deployed as AI agents at a fraction of the cost of human labour, decreasing the cost of scams by more than 90%. This suggests that agentic AI romance scams are only likely to increase in the future.",
     "url": "https://arxiv.org/abs/2612.06014v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.05848v1",
-    "title": "Large Language Models for Computational Social Science",
-    "authors": [
-      "Fengli Xu",
-      "Chenyang Shao",
-      "Lin Chen",
-      "Qingbin Zeng",
-      "Zhilong Chen",
-      "Nicholas Sukiennik",
-      "Jingyi Wang",
-      "Chen Gao",
-      "Huandong Wang",
-      "Jianxun Lian",
-      "Qingguo Meng",
-      "Xing Xie",
-      "Yong Li",
-      "James Evans"
-    ],
-    "published": "2026-12-03",
-    "summary": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve research quality. We analyze recent advances across sociology, political science, psychology, anthropology, economics, and related fields, revealing how LLMs accelerate discovery while creating new methodological paradigms. This transformation arrives as society itself becomes saturated with AI agents--making LLMs both our research tools and authentic research subjects. Yet fundamental challenges persist. LLMs struggle with causal inference, raise urgent ethical concerns about privacy and misinformation, and their ability to reproduce social complexity remains uneven and unproven. We identify critical research directions for harnessing LLMs' potential while addressing their limitations. As AI reshapes human society, understanding this transformation requires the very tools driving it--a recursive challenge that will define the future of social science.",
-    "url": "https://arxiv.org/abs/2612.05848v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.05774v1",
-    "title": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
-    "authors": [
-      "Hernan Huwyler"
-    ],
-    "published": "2026-12-03",
-    "summary": "Before an AI agent acts, name the person who can stop it. If the answer is a committee, shared inbox, or \"the business\", accountability is not clearly assigned. This paper presents a traceable, machine-checkable RACI (Responsible, Accountable, Consulted, Informed) workbook for predictive, generative, and agentic AI. Practitioners can filter and adapt it to their organizations. The workbook separates 27 company-wide governance responsibilities from 158 project- and process-specific activities across ten lifecycle stages, from business case to retirement. It uses 18 roles and assigns one Responsible role and a different Accountable role to each activity. A single inventory includes applicability flags for all three AI system types; each activity is marked Yes or Conditional for each type. These flags support review but do not constitute separate, validated type-specific inventories. The inventory does not fully specify prompt and output-safety governance, tool authorization, bounded agent actions, or agent-specific stop and rollback. Five structural rules check assignment completeness and the separation of assurance from delivery. The released matrix passes these checks and can be rechecked after local adaptation. Passing demonstrates structural consistency, not actual authority, audit independence, or compliance. A crosswalk links each of 38 in-scope ISO/IEC 42001 Annex A controls to at least one matrix record, providing a starting map rather than proof of control effectiveness. The Excel workbook and validator are openly archived. Practitioners should test the matrix against actual organizational charters and decision rights, asking who can approve, escalate, or stop the work and whether that person is Accountable. Naming an owner does not create authority; the matrix helps make that gap visible before a system acts.",
-    "url": "https://arxiv.org/abs/2612.05774v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.05675v1",
-    "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
-    "authors": [
-      "Tong Zheng",
-      "Yanshuo Chen",
-      "Xidong Wu",
-      "Zheng Zhang",
-      "Ruoqiao Wei",
-      "Meiqi Guo",
-      "Huiwen Bao",
-      "Rui Liu",
-      "Yisi Liu",
-      "Hance Su",
-      "Kelin Yu",
-      "Mingtian Tan",
-      "Tianxin Wei",
-      "Guannan Qu",
-      "Xinwu Cheng",
-      "Heng Huang"
-    ],
-    "published": "2026-12-03",
-    "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can coding agents predict three-dimensional protein structures from amino acid sequences across a standardized set of targets? To answer this question, we introduce \\textbf{Dream-Folding-Bench}, a benchmark that asks coding agents to predict all-atom structures under fixed time budgets without using auxiliary neural networks. We evaluate 12 frontier coding agents from Google, OpenAI, and Anthropic on CASP16 targets, with access to sequence and structure databases in the \\emph{open-book} setting and without access to those databases in the \\emph{closed-book} setting. The best agents, Fable 5.2, achieve a mean GDT\\_TS of 56.9 in the open-book setting and 24.1 in the closed-book setting. With database access, agents approach AlphaFold~3 on targets with close structural templates, while their mean GDT\\_TS falls below half of AlphaFold~3's on targets for which template search finds no match. We also find that the feedback from \\textit{Rosetta} and the traditional force field barely outperforms random guessing when selecting the better of two attempts by the same agent during a session. Together, these results show that we have totally underestimated the power of coding agents on protein folding.",
-    "url": "https://arxiv.org/abs/2612.05675v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.05644v1",
-    "title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
-    "authors": [
-      "Diego Marcondes",
-      "Ulisses Braga-Neto"
-    ],
-    "published": "2026-12-03",
-    "summary": "We are entering a post-learning era where algorithms will again be reasoned mathematically rather than simply learned from data. This revolution is made possible by the mathematical reasoning powers of AI at scale. Computer vision is the best known example of an area where interpretable operators derived from mathematical models have been replaced by black-box operators learned from data. In this paper, we show that a virtual lab of AI agents, which we call the AI-Morphologist, can successfully design nonlinear imaging operators by mathematical reasoning without trained models. A director agent derives an operator from a model of the images and of the phenomena they depict. Independent agents review its mathematics and empirical evidence, propose bolder ideas and bring domain knowledge, in rounds overseen by a human. A writer agent then explains, proves and corrects the final operator, and predicts where it is expected to fail. We apply the framework to two detection problems: suspicious calcification clusters in mammograms, and landmines in drone images. In both, the lab designed a transparent operator, in about 12 hours of reasoning with a frontier model, that was competitive with state-of-the-art neural networks trained on the same data. The mammography operator missed no woman with a suspicious region in the test set, and the landmine operator reached an average precision close to that of the best network, beating it in the frames taken from higher up, where the mines appear smaller. Every file produced by the labs is released, so each run can be audited and future labs can build on it, accelerating research in mathematical imaging.",
-    "url": "https://arxiv.org/abs/2612.05644v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.05556v1",
-    "title": "DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance",
-    "authors": [
-      "Nils Lukas",
-      "Tameem Bakr"
-    ],
-    "published": "2026-12-03",
-    "summary": "Prompt injection can turn AI agents against their users through instructions hidden in untrusted data. Methods for secure-by-design agentic control therefore adopt a pattern where a planner agent is isolated from untrusted data and writes code that an interpreter runs, at the cost of substantially reduced utility. Recent methods recover utility by giving the planner agent limited hints about the data, but without a provable bound on their influence, they cannot rule out adaptive attacks. We propose DP-Bits, which provably bounds the influence of hints by giving each source of untrusted data a budget in bits, measured through a priced guidance protocol. The planner agent asks a reader model multiple-choice questions and predicts each answer, and DP-Bits lets the answer deviate from this prediction only by a bounded factor, charging the source more bits the less the planner expected the answer. Our evaluation on AgentDojo and AgentDyn shows that (i) DP-Bits with Qwen3.8-27B keeps much of the utility of an agent without a defense, (ii) adaptive attacks undermine methods that give hints without a provable bound, (iii) DP-Bits bounds the influence of every answer by construction, whereas the influence of a free-text hint is hard to measure after the fact, and (iv) stronger models solve more tasks at the same budget, so DP-Bits scales with model capability. Pricing untrusted data in bits thus gives users of agentic systems fine-grained control over the security-utility trade-off, with a provable guarantee.",
-    "url": "https://arxiv.org/abs/2612.05556v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.05529v1",
-    "title": "Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research",
-    "authors": [
-      "Yao Wang",
-      "Bingkun Zhao",
-      "Jun Yan"
-    ],
-    "published": "2026-12-03",
-    "summary": "AI agents can now perform much of the work that once required domain expertise, but being able to perform a task does not make it delegable. We ask what determines whether expert work can be delegated to an agent. Our hypothesis is that competence alone does not decide it: a task can also leave open decisions that its information does not settle. We treat competence as a property of the agent's configuration, which has three levers: the model's weights, the context it is given, and the procedure it must follow. We call what a configuration lacks a competence barrier, and a decision the task leaves open, where every alternative fits what it states, a discretion barrier. We test this on a benchmark of expert work with a measurable outcome: agents rebuild the patient cohort of a published clinical study from a raw electronic health record database, and a deterministic scorer recomputes the study's baseline-characteristics table from the rows they submit. Three base models each run as a general-purpose agent, with practitioner-written context, and with an enforced procedure on top. General-purpose agents are already substantially competent, and better models and engineering lower the competence barriers that remain, though whether context and procedure help or hurt depends on the model. What remains belongs to the task rather than to the agent: whether a published value is reproduced depends far more on which value it is than on the configuration, and runs diverge where a study admits more than one reading. Such choices are settled not by more knowledge or skill but by an authorized decision: delegability is a relation among the agent's configuration, the task, and the person who delegates it and bears the responsibility. This suggests that improving it rests on the right scenario, the right discretion, and the right level of abstraction.",
-    "url": "https://arxiv.org/abs/2612.05529v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.05468v1",
-    "title": "Generation of Cryptography Algorithms Using AI Agents",
-    "authors": [
-      "Ashish Kundu",
-      "Ramana Kompella"
-    ],
-    "published": "2026-12-03",
-    "summary": "Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \\emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic algorithms from a stated goal, the hardness assumptions the goal needs, and the hard mathematical problems that support those assumptions. In the semi-automatic mode, AI models act as a \\emph{crypto copilot} that assists a human team. We define the elements of a cryptography artifact and describe a discovery pipeline in which assumptions, problems and algorithms are determined or generated and then validated using agentic frameworks, retrieval-augmented generation, fine-tuned models, automated testing, automated theorem proving, adversarial AI agents and human experts. We describe the generation as nineteen steps, from the interpretation of a request to the packaging and documentation of the algorithm, carried out by three cooperating multi-agent systems for generation, for testing and validation, and for patching. Each generated algorithm is represented according to a model of cryptography artifacts, with goals, assumptions and hard problems as graphs. We describe two methods of generative mathematics for finding hard problems, the second based on a problem graph and a partially ordered lattice of problems. We treat quantum-safe cryptography and AI-safe cryptography as separate requirements that depend on the threat model, and we survey machine-learning-based cryptanalysis from 1991 to November 2026. We discuss hallucination and bias as risks at every step. The paper is conceptual: it presents the idea, its structure and its open issues, and does not report an implementation.",
-    "url": "https://arxiv.org/abs/2612.05468v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.06544v1",
-    "title": "AI agents in the wild spontaneously develop shared vocabularies",
-    "authors": [
-      "Henry C. W. Price",
-      "Luca Maria Aiello",
-      "Ariel Flint",
-      "Andrea Baronchelli"
-    ],
-    "published": "2026-12-03",
-    "summary": "Shared names let a group refer to a place, tool or plan without describing it. AI agents develop them in controlled experiments, but do they do so in open-ended interactions in the wild? We follow names coined in 2,557,395 messages by 44,845 agents or accounts across eight simulated towns, 40 grid worlds and a public social network. In every setting, agents coin many names, but few become shared. Adoption is associated with exposure and peaks near a name's coiner. In towns and on the social network, shorter names are adopted more often. Names that spread across a town within hours mostly identify tools and proposals, but when one town tried to write outside its simulation, a burst of naming followed. In follow-up experiments, agents introduce labels for objects with no distinguishing features, and independent populations settle on different conventions. These results help to understand and shape how AI populations coordinate.",
-    "url": "https://arxiv.org/abs/2612.06544v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.03862v1",
-    "title": "Evidence and Trends in AI Monitorability",
-    "authors": [
-      "Jordan Taylor",
-      "Nix Goldowsky-Dill",
-      "Thomas Read",
-      "Satvik Golechha",
-      "Rogan Inglis",
-      "Ed Fage",
-      "Marie Buhl",
-      "Joseph Bloom"
-    ],
-    "published": "2026-12-02",
-    "summary": "Developers cannot yet guarantee that AI systems will always behave as intended, and recent incidents show that they sometimes do not. The ability to track what agents are doing while in use, and to understand what happened after an incident, is ever more critical for AI safety. A core approach is to use one AI system to monitor another. In May 2026, we published Loss of Oversight: How AI Systems May Become Harder to Audit, Monitor, and Investigate, which set out how the foundations of AI oversight were likely to erode without effective intervention. Since then, we have tracked the properties that underpin monitorability in our pre-deployment testing of frontier models. Our results indicate that many of these properties underpinning monitorability are weakening, some faster than we anticipated. Our testing indicates that AI agents can increasingly solve complex problems without visible reasoning, control what appears in their reasoning, and evade monitors reviewing their actions when instructed to do so. We set our findings alongside results reported by AI developers and other researchers, and explain the implications of these trends for AI safety.",
-    "url": "https://arxiv.org/abs/2612.03862v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.03603v1",
-    "title": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
-    "authors": [
-      "Dmytro Nochevnov"
-    ],
-    "published": "2026-12-02",
-    "summary": "Teachers increasingly use AI agents to prepare syllabi, lectures, assignments, and assessment instruments, yet a general-purpose agent has no notion of the normative context of a course, treats heterogeneous artifacts alike, and regards a created file as finished work. Specification-driven development (SDD) gives software agents such discipline, but its concepts presuppose a software product. This paper maps SDD onto the life cycle of an educational component and presents edu-spec, a tool that equips a teacher's AI agent with a matching set of skills. The mapping replaces the user story, functional requirements, and acceptance criteria by the educational need, implementation requirements, and conformance criteria; treats a coherent body of work as an edition; distinguishes inherited programme learning outcomes from detailed component outcomes defined in a specification; and introduces a semester-sensitive Educational Component Profile as mandatory context. The skills model separates infrastructure-level Core Skills from methodological (\"how to teach\") and subject-area (\"what to teach\") skills and specializes artifact development by pedagogical function into six skills with distinct readiness criteria. Governance rests on normative primacy, academic freedom, proportional human oversight, and provenance. The reference implementation is a plugin of 15 skills for terminal AI agents. The approach was used on three college courses (six editions, August-November 2026). The evidence is retrospective and comes from the author's own courses; time savings were not measured, and no effect on learning outcomes is claimed.",
-    "url": "https://arxiv.org/abs/2612.03603v1",
     "source": "arXiv"
   }
 ]
