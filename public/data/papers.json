@@ -1,5 +1,153 @@
 [
   {
+    "id": "2612.22831v1",
+    "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+    "authors": [
+      "Jasin Cekinmez",
+      "Addison J. Wu",
+      "Thomas L. Griffiths",
+      "Zhuang Liu",
+      "Karthik Narasimhan"
+    ],
+    "published": "2026-12-14",
+    "summary": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble jigsaw puzzles and 3D brick structures in a shared environment, where their actions can help or interfere with one another. Across frontier models, we find that larger teams generally build faster, but with diminishing returns. Doubling a jigsaw team from one to two agents yields a median 1.7$\\times$ speedup, compared with 1.2$\\times$ from 16 to 32 agents. Larger tasks benefit more from additional agents, but oversized teams can perform worse. Tasks requiring agents to move objects together take longer, but benefit more from additional agents than tasks without such constraints. ConstructionBench provides a foundation for studying how AI agents coordinate and build together in shared physical environments.",
+    "url": "https://arxiv.org/abs/2612.22831v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.22765v1",
+    "title": "Procedural VFX Generation with AI Agents",
+    "authors": [
+      "Yuekun Dai",
+      "Weifeng Chen",
+      "Yijun Li",
+      "Xinyu Gong",
+      "Dong Liu",
+      "Shangchen Zhou",
+      "Chen Change Loy"
+    ],
+    "published": "2026-12-14",
+    "summary": "Professional visual effects (VFX) are authored as layered, procedural projects whose components, parameters, and timelines remain editable. Existing generative approaches instead synthesize flattened videos, limiting fine-grained control, reuse, and integration into authoring workflows. We introduce VFXGen, an agentic framework that generates editable 2D and 3D VFX directly as executable Adobe After Effects projects. VFXGen exposes projects through a structured JSON representation and decomposes generation into two stages: a Planner converts a text prompt and reference image into a compositional plan, and an Executor realizes the plan as operations and parameters that reconstruct a valid project. With the same base model, this structured-file interface reduces token consumption by about 90% and project complexity by 70 to 84% compared with GUI- or MCP-based interaction. Since high-quality artist-authored After Effects projects are scarce, we further introduce a hybrid training strategy that learns temporal and spatial structure from Unreal Engine assets, VFX composition from online tutorials, and executable operations and parameters from After Effects projects. We also establish, to our knowledge, the first benchmark for procedural VFX generation, comprising 120 film-compositing and 80 game-style cases, each pairing a text prompt with a reference image. After fine-tuning, VFXGen achieves the highest video-quality score among the compared agents and a 47.8% top-1 user preference, matching or surpassing strong general-purpose coding agents while retaining full editability. These results establish structured project generation as a practical alternative to flattened VFX synthesis.",
+    "url": "https://arxiv.org/abs/2612.22765v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.22685v1",
+    "title": "A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data",
+    "authors": [
+      "Emanuele Nicoletti",
+      "Fabrizio Pittorino",
+      "Wesley Qi Tong Poh",
+      "Simon Achatz",
+      "Manuel Roveri"
+    ],
+    "published": "2026-12-14",
+    "summary": "Battery machine learning models learn from public data in which experiments often test several cells under one condition. Such cells form a condition group, and we call them twins. When twins fall on both sides of a split, the test includes conditions already seen in training. Whether this is leakage depends on the claim. Matching a split to the claim, and measuring how many test cells have a twin in training, needs file-level metadata that most public datasets lack. RedoX Battery Hub is a catalog of public battery datasets that provides it. Of 441 experiments, 434 have a specification of their test conditions. A metadata record describes the system, the cells, the tests and the supported tasks. A parser converts the raw files into one schema. An AI agent wrote these records, scripts checked them against the sources, and an author reviewed the unconfirmed cases. Split tools build splits matched to a claim and report the exposure of any split.",
+    "url": "https://arxiv.org/abs/2612.22685v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.22656v1",
+    "title": "CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle",
+    "authors": [
+      "Guanyun Zou",
+      "Fei Ye",
+      "Tianyi Zhang",
+      "Zeming Liu",
+      "Jianghao Lin",
+      "Quanming Yao",
+      "Yangqiu Song",
+      "Jiajun Li",
+      "Huan Zhao"
+    ],
+    "published": "2026-12-14",
+    "summary": "Frontier AI agents perform strongly on coding and reasoning benchmarks, yet these advances have not produced reliable decision-making in economically consequential workflows such as digital marketing. We argue that this disconnect reflects a core evaluation gap: existing benchmarks reward closed-form answers or surface file completion rather than professional judgment under coupled budget, channel and compliance constraints. This paper introduces CMO-Bench, a benchmark designed to evaluate AI agents on decision-time marketing judgment across the full digital campaign lifecycle. Developed with senior marketing practitioners and grounded in the IAB Digital Media Buying and Planning Certification, CMO-Bench organizes 160 tasks across six work domains and three campaign stages. Tasks place agents in sanitized offline workspaces with post-hoc outcomes sealed out, while evaluation decouples file-delivery gates from 3,352 evidence-anchored binary criteria that credit valid alternatives. Current results expose a sharp execution-judgment chasm: across 13 frontier systems, agents pass file-delivery gates on 99.4% of attempts, yet mean scores span only 0.1272 to 0.2257 against a 0.9913 expert reference mean. Beyond ranking frontier systems, CMO-Bench provides a diagnostic instrument for closing the gap between fluent deliverable generation and commercially sound decision-making.",
+    "url": "https://arxiv.org/abs/2612.22656v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.22551v1",
+    "title": "Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark",
+    "authors": [
+      "Anton Sokolov"
+    ],
+    "published": "2026-12-14",
+    "summary": "An AI agent that works on a task for hours reads far more than it was asked, and compressing that material decides what evidence it can still see. Tokens removed against a task score, the usual evaluation, does not say which evidence was lost or on what material. Each case carries a gold set naming the evidence an answer must rest on; cases range from short documents to long public records of a coding agent at work. We hold every compressor to about the same savings, let agent command-line tools answer in one turn from the compressed material, and score the evidence that survived compression separately from the answer, by a lexical rule and by blind language-model judges, with two human raters reviewing the judges' verdicts on a sample. At the same savings the share of evidence kept ran from none to all of it, and which method kept most depended on where the evidence sat: marker-based filters kept marked logs and code, record-aware preservation kept structured records, no method kept more than about two thirds of the facts spread through prose, and positional truncation kept most of it in long agent records where the decisive names recur. A workload taxonomy with six predictions was frozen before a second batch of runs under two model tiers; analyzed together with the first, the method order reproduced under all four answering configurations on the cases both batches share; one prediction held as written, two held on answer quality but not on retention, one was inconclusive and two did not hold. A model-written summary of the agent records added names the records never contained, and a learned token pruner kept few phrases verbatim yet, by the lexical answer score, let the agent answer almost as well. The protocol, cases, gold sets, frozen predictions and the record of every run are released, so that others can measure their own compressors on their own material in the same terms.",
+    "url": "https://arxiv.org/abs/2612.22551v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.22532v1",
+    "title": "Machine-checked limits of topological qubits",
+    "authors": [
+      "Henry F. Legg"
+    ],
+    "published": "2026-12-14",
+    "summary": "Machine-checkable proofs, in languages such as Lean, have let artificial intelligence begin to change mathematics, because an AI agent can test every step it proposes against the checker. Physics has no such target that can be checked purely in silico, since a physical claim must ultimately agree with reality. However, wherever theoretical physics describes reality even approximately, machine-checkable bounds can be proved within the mathematics of that description. Here, we prove such bounds in Lean from explicit physical premises and evaluate them with highly optimistic measured values, so that we can benchmark a technology against a best-case scenario based on current measurements. As an example, we consider proposed topological qubits based on Majorana zero modes. We find that, even with optimistic inputs, current purported topological devices are far from the more stringent requirements that potentially useful protection imposes on materials, readout, and device stability. In particular, with the fastest quantum dot readout that we found, the splitting of the zero modes estimated for a purported topological qubit exceeds the limit for useful protection without calibration by more than two orders of magnitude. Until these requirements are met, any topological qubit will require calibration and correction much like conventional qubits. Even if the requirements are met, we prove that the errors of a topological qubit cannot fall below a floor set by readout and quasiparticle poisoning, which topology does not protect and which already limit conventional superconducting qubits. This raises the question of what a topological qubit, if realised, would actually gain compared with the conventional qubits that are already widely utilised in current quantum computers.",
+    "url": "https://arxiv.org/abs/2612.22532v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.22462v1",
+    "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+    "authors": [
+      "Bingxian Wu",
+      "Zhounan Yu",
+      "Jin Bai",
+      "Zhuoxuan Li",
+      "Yidan Zhang",
+      "Tang Liu",
+      "Yukun Yan",
+      "Ling Yao",
+      "Zonghao Guo",
+      "Maosong Sun"
+    ],
+    "published": "2026-12-14",
+    "summary": "Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing pipelines, and interdisciplinary analysis into long-horizon workflows with interdependent stages. Spatiotemporal misalignments, preprocessing errors, and physical inconsistencies can propagate through these workflows and undermine scientific conclusions. Yet existing benchmarks provide limited evidence of whether AI agents can maintain scientific validity throughout realistic EO investigations. We introduce EarthArena, a benchmark comprising 129 executable tasks derived from 36 peer-reviewed publications across diverse EO domains. Each case organizes interdependent tasks around a scientific question, with reference results and human-reviewed rubrics for evaluating answers, intermediate artifacts, and execution evidence. Scientific feedback supports revision after an unsuccessful initial submission, with at most two submissions per task. Across six models and three agent harnesses, the best-performing configuration achieves a case-averaged Rubric score of 43.92, indicating substantial room for improvement. Further analyses suggest that visual access can support geospatial data interpretation and result verification, while performance varies with context management, scientific feedback, and domain tool availability. Model rankings also shift across harnesses, underscoring the importance of evaluating the complete agent system. Together, these findings highlight the need for stronger visual understanding and harnesses tailored to scientific workflows to advance AI agents in Earth observation.",
+    "url": "https://arxiv.org/abs/2612.22462v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.22353v1",
+    "title": "Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations",
+    "authors": [
+      "Dan Mitrea",
+      "Tudor Cioara",
+      "Liana Toderean"
+    ],
+    "published": "2026-12-14",
+    "summary": "The coordination of distributed grid-forming inverters is challenging because independently owned resources must achieve system-level stability and power-sharing objectives using decentralized and potentially malicious information about local capabilities and operating conditions. In this paper, we address this problem by introducing a decentralized coordination mechanism that combines AI agents, blockchain-based smart contracts, and physics-informed validation. Each AI agent, representing a specific grid-forming inverter, declares the inverter's expected power contribution for each coordination epoch, while smart contracts enforce the coordination rules and maintain an immutable record of declared and observed behaviour. A physics-based detection mechanism, combining cumulative-sum change detection with feeder-level physical constraints, identifies deviations between the agent's declarations and the associated inverter's physical behaviour without interfering with real-time stability dynamics. The AI agents are linked to their corresponding physical inverters through an ERC-8004-based identity and reputation layer offering a verifiable on-chain identity and enabling accountability and adaptive reduction of the inverter's contribution when misbehaviour is detected. Evaluation results using the PTProsumer dataset show that coordination reduces the mean absolute frequency deviation from 133 to 47 mHz under honest operation. When two of four malicious agents collaborate, detection reduces the deviation from 223 to 80 mHz, while incorporating declared uncertainty reduces false penalties from 18 to 6 per day. Experiments with up to 100 inverters demonstrate manageable computational and blockchain overhead.",
+    "url": "https://arxiv.org/abs/2612.22353v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.22136v1",
+    "title": "Wireless Communication Researchers in the Era of AI Agents: An Analysis of Online Survey Results",
+    "authors": [
+      "Boyu Ning",
+      "Anass Sedrati",
+      "Emil Björnson"
+    ],
+    "published": "2026-12-14",
+    "summary": "Artificial intelligence (AI) agents increasingly support scientific work, raising questions about the changing role of researchers. We investigate these questions through an anonymous online survey of 310 respondents from a communications-oriented community, most of whom work in wireless and mobile communications. The questionnaire measures the combined use of conversational assistants and agents. The analysis covers all nine items, including reported uses, perceived benefits, concerns, and researcher roles. We use aggregate response counts to establish where frequent use, learning, and concerns necessarily coexist. The findings distinguish widespread use from perceived value and show that routine assistance can coexist with reservations about reliability and independent research skills. Identifying meaningful research directions is the leading perceived researcher role. Building on these observations, we discuss challenges in verification, expertise development, scientific value, and accountability, and propose practices for addressing them. The study offers a descriptive view of a self-selected sample and motivates further evaluation of scientific quality, verification effort, and unaided competence.",
+    "url": "https://arxiv.org/abs/2612.22136v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.22068v1",
+    "title": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
+    "authors": [
+      "Jincen Luo",
+      "Rui Gao",
+      "Hao Liang",
+      "Wentao Zhang"
+    ],
+    "published": "2026-12-14",
+    "summary": "Existing financial LLM benchmarks mainly test reasoning over financial reports and tables or translating specified strategies into executable code. These tasks assess financial understanding and reliable execution, leaving open whether agents can independently construct financial research and produce a pipeline that generalizes beyond development data. We introduce QuantModelBench to test whether agents can develop procedures that generalize to future market periods across two established alpha-modeling tasks: factor timing and multifactor stock selection. For each case, an agent explores alternatives and submits code via a common prediction interface. We then freeze the code and evaluate it over 12 monthly out-of-sample forecasts. We evaluate five agent-model systems over 5,325 trials spanning 213 cases, assessing predictive accuracy, portfolio performance, and research-process quality. All five trail the 12-month return t-statistic rule in factor timing and the rank-based multilayer perceptron in stock selection. Audits in research process further reveal frequent omissions from LLM in reproducibility and execution-constraint checks. These findings show that current LLM agents can produce executable financial programs yet have substantial room to improve in quantitative modeling and research discipline.",
+    "url": "https://arxiv.org/abs/2612.22068v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.18956v1",
     "title": "Containing Rogue AI Swarms with Defender Agents",
     "authors": [
@@ -688,187 +836,6 @@
     "published": "2026-12-08",
     "summary": "We introduce FrontierEcon to evaluate whether AI agents can carry out empirical economics studies and support their conclusions with evidence. Economists and AI researchers built the benchmark from 30 studies published or released online in 2026 in five leading economics journals. Agents use a research brief and documented study data to fill in an Epistemic Research Tree (ERT). We evaluate eight systems across 1,603 primary checkpoints. With equal weight per study, GPT-6.2 Astra with Codex leads with 80.7% Substantive Rigor and 18.7% Top-5 Mastery. It reaches Top-5 Mastery on 16 of 223 diagnostic checkpoints (7.2%). Most systems struggle to derive conditional bounds when the data are incomplete. In some audited submissions, agents report diagnostics that weaken a causal interpretation and then present the baseline estimate as an unqualified effect.",
     "url": "https://arxiv.org/abs/2612.12909v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.11607v1",
-    "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
-    "authors": [
-      "Xavier Bellekens"
-    ],
-    "published": "2026-12-07",
-    "summary": "The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model, was a remarkable development which, in the second half of 2026, moved from research prototypes to the routine tooling of cyber-criminals and state-linked actors alike. This shift generated a body of reporting which is extremely dispersed and is published by vendors, laboratories, agencies and scanning projects, each utilising its own vocabulary, fingerprints and counting rules. This paper analyses the rise of agentic offensive frameworks and highlights the range of events reported globally, from the first academic field observation of an attacking AI agent (October 2024) to the agency alerts of late November 2026. To this end, we propose a novel timeline of 51 reported events, where each event is categorised by framework and by the type of observation it relies upon. The analysis shows how, following what appeared to be a large gap between a framework being named in public and its appearance in governmental alerts (approximately one year), this interval reduced to approximately five weeks. The analysis further reveals that published counts of exposed consoles for a single framework differ by a factor of eight, as sources disagree on fingerprints, time windows and the inclusion of honeypot consoles, and that whilst reports examining operator infrastructure agree that agents operate at machine tempo with little human direction, the few reports which test the results claimed by the agents find many of them to be unfounded. The analysis proceeds to utilise one framework as a case study to demonstrate the path from the first public report to an agency alert. Finally, we reflect on the impact on defenders and on the cyber-security workforce, and outline the measurements which are still lacking. The timeline is released as an open dataset.",
-    "url": "https://arxiv.org/abs/2612.11607v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.11587v1",
-    "title": "The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Language-Model Agents Where It Pays",
-    "authors": [
-      "Kevin Vallier",
-      "Alejandro Bernardin",
-      "Kaveh Pourvand",
-      "Eduardo Fuentes",
-      "Tomas Perez-Acle"
-    ],
-    "published": "2026-12-07",
-    "summary": "Our hopes of aligning AI agents with human goals increasingly depend on how their interactions with one another are organized. Yet the organization of AI-to-AI networks will be too complex to design directly. Any viable solution to the alignment problem would have to rely to a very significant extent on social evolution. This paper represents an early step in this endeavor. We placed groups of AI agents in a limited selection environment where we chose the performance benchmark. Within those groups, a division of labor spread where it improved performance. Every group consisted of identical copies of one language model, and they began by voting on answers to each puzzle. We also wrote certain roles: proposers, judges, and devil's advocates. We deployed an evolutionary algorithm that kept the groups that solved the most puzzles and copied them with small random changes to their rules. Selection operated only on the organization of the groups rather than the individual AI agents themselves. The groups divided their labor much like humans in the pin factory that Adam Smith depicted in The Wealth of Nations. On easy puzzles, voting persisted. On puzzles of middling difficulty, which a single agent often struggles to answer correctly, a division of labor spread because it improved performance. On trap puzzles, where the majority is often wrong, most groups came to include a devil's advocate. When our algorithm chose which groups to copy at random rather than by performance, most groups continued to vote regardless of puzzle difficulty. Our evidence comes chiefly from one model, GPT-6 Luna. Dividing labor did not produce gains across all the models we tested. Even so, our results suggest that selection among groups of AI agents can favor predefined specialized roles, including the devil's advocate role. This could have serious consequences for productivity, innovation, and alignment.",
-    "url": "https://arxiv.org/abs/2612.11587v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.11555v1",
-    "title": "It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication",
-    "authors": [
-      "Portia Wang",
-      "Dan Marshall",
-      "Amy Karlson",
-      "Ghada El Kawas",
-      "Alaysia Brown",
-      "Edward Cutrell",
-      "Denae Ford"
-    ],
-    "published": "2026-12-07",
-    "summary": "AI agents are increasingly able to emulate individuals, offering new ways to communicate with others and reflect on oneself. Realizing this vision hinges on understanding how people perceive mimetic agents built to represent them: whether they feel accurately represented, sense the agent as an extension of themselves, and are willing to be represented by it. In this work, we explored how users come to perceive their mimetic agents through auditing hypothetical social responses generated by their agents. We conducted a within-subjects study (N=34) in which participants curated mimetic agents built from their workplace data, either by editing the agent profile or providing feedback on agent-generated messages. Both approaches increased perceived speech accuracy, while curation through message-level feedback yielded higher alignment than profile editing and was rated easier to use. Relative to pre-curation, acceptance increased significantly less than perceived speech accuracy under either approach, suggesting that making an agent sound like oneself is distinct from being willing to be represented by it. Situation type also mattered: participants were least comfortable delegating conflict and self-advocacy situations. We also report an exploratory questionnaire on mimetic agent perception and outline implications for building agents that users can recognize as representations of themselves.",
-    "url": "https://arxiv.org/abs/2612.11555v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.11203v1",
-    "title": "Terminal-Bench-Science: A Task-Level Analysis",
-    "authors": [
-      "Jiahao Zhao",
-      "Fengwei Teng",
-      "Haoran Zhang",
-      "Jinyi Bai",
-      "Chenwei He",
-      "Quan Shi",
-      "Qipeng Wang",
-      "Chunxuan Xia",
-      "Shaoxuan Xu",
-      "Jun Xu",
-      "Zhongxiang Sun"
-    ],
-    "published": "2026-12-07",
-    "summary": "AI agents could help researchers design more effective studies and accelerate scientific discovery. Terminal-Bench-Science 0.1 (TBS) provides a common benchmark grounded in research across five disciplines. Its combination of domain expertise and long-horizon reasoning creates an asymmetry for AI researchers seeking to establish the limits of agent capabilities. With limited scientific domain knowledge, they struggle both to identify the knowledge and core capabilities each task requires and to judge whether an agent's reasoning is sound and where it stalls over a long trajectory. For each task, we explain the domain knowledge behind its design and identify which data properties, constraints, or feedback make a particular step difficult and why, so researchers can see what the task tests. We then trace how experts and frontier models use evidence, make judgments, and choose their next steps, comparing the decisions encoded in expert reference solutions with model behavior at the same steps to establish the limits of model capabilities and pinpoint where models fail. Full task analyses and updates are available at https://bubble65.github.io/Terminal-Bench-Science-Analysis/.",
-    "url": "https://arxiv.org/abs/2612.11203v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.11150v1",
-    "title": "Agentic Demand Curves: When Large Language Models Become Consumers",
-    "authors": [
-      "Manon Reusens",
-      "Sofie Goethals",
-      "Nathalie Dens",
-      "David Martens"
-    ],
-    "published": "2026-12-07",
-    "summary": "As AI agents increasingly make purchasing decisions on behalf of consumers, demand is no longer generated solely by humans. When consumer choices are delegated to Large Language Models (LLMs), a new class of economic decision-makers enters the market, potentially altering demand patterns and market outcomes. Using a pricing study of 40 products from the Twin-2k-500 dataset, we replace 2,058 human respondents with agents and compare aggregate and product-level demand curves. While prior work primarily focuses on human-agent alignment or individual agent decisions, a systematic analysis of how consumer markets change under human-to-agent substitution is missing. Hence, we analyze demand formation in agentic markets and the role of heterogeneity in shaping demand. To characterize product-specific demand, we develop a taxonomy classifying demand curves as price-invariant, non-monotonic, or monotonic. We find that agentic demand differs systematically from human demand, exhibiting higher buy rates and more economically irrational behavior, characterized by larger violations of downward-sloping demand. After analyzing heterogeneous factors such as prompt variations and model choices individually, we simulate a heterogeneous agentic market where agents are deployed with combinations of these characteristics. Finally, we discuss the potential effect of agentic consumers on markets and the implications for marketers, consumers, and policymakers.",
-    "url": "https://arxiv.org/abs/2612.11150v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.10785v1",
-    "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
-    "authors": [
-      "Munan Ning",
-      "Yuwei Niu",
-      "Hao Li",
-      "Jiayu Yao",
-      "Kunpeng Ning",
-      "Meng Cao",
-      "Yuyang Liu",
-      "Yonghong Tian",
-      "Li Yuan"
-    ],
-    "published": "2026-12-07",
-    "summary": "Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods. Recursive self-improvement (RSI) extends this capability from improving scientific solutions to improving the programs that produce them, including the self-improver itself. However, how well current models can do this in science remains unclear: existing benchmarks either fix the agent design or study RSI in machine learning and robotics. We introduce RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains. Agents start with limited data, request more labels or experiments along the way, and revise their research programs under a shared budget. We evaluate three levels, with a Meta Agent as the self-improver: improving the research program under a fixed Meta Agent (L3), letting the Meta Agent modify itself (L4), and transferring evolved agents to new tasks (L5). Across seven LLMs (three proprietary and four open-weight), frontier proprietary models lead overall: Gemini-4-Argon tops L3 and L4 (86% L3 win share versus at most 52% for open-weight models), while Qwen4-Max leads in medicine and at L5. Trajectory analysis shows that Gemini-4-Argon acquires labels in stages and builds new scientific representations, whereas Deepseek-4.1-Flash keeps refining its current method. Yet no model reliably improves how it does research: self-modification (L4) brings no net gain over L3 for strong or weak models, and transfer (L5) improves only 22 of 42 downstream comparisons, one of six for Gemini-4-Argon. Performing research well and improving how one performs research are thus distinct capabilities, and RSI4S-Bench measures both. Code and benchmark are available at https://github.com/PKU-YuanGroup/RSI4S.",
-    "url": "https://arxiv.org/abs/2612.10785v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.10717v1",
-    "title": "Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance",
-    "authors": [
-      "Jiajun Zhu",
-      "Tianzhen Wang",
-      "Bin Wu",
-      "Yin Li",
-      "Yanbei Pang",
-      "Yuling Cai",
-      "Xueqiang Wu",
-      "Longjiu Chen",
-      "Fangyuan Zhou",
-      "Wenchao Zhou",
-      "Xinjun Yang"
-    ],
-    "published": "2026-12-07",
-    "summary": "AI agents increasingly query and modify enterprise databases, requiring access governance across context retrieval, SQL verification, and execution. Existing tools enforce permissions or block unsafe requests, but rarely guide an agent's next step, recheck policies after confirmation or approval, or report runtime restrictions in a structured form. We present an extension to Alibaba Cloud Data Management Service (DMS) that governs database access across four stages: agent authentication, safe generation, the SQL verification cycle, and safe execution. DMS authenticates the agent, resolves the permissions of the user bound to the request, and exposes only authorized schema metadata, business knowledge from DataWiki, and applicable policy hints for SQL generation. For each SQL operation, DMS checks syntax, execution plans, permissions, and governance rules. It returns one of four actions: Allow permits execution, Ask requests agent confirmation, Approve routes the operation to a designated approver, and Deny rejects it. Structured Governance Signals identify triggered rules and recommended actions so the agent can confirm intent, await approval, request privileges, or revise and resubmit SQL. DMS rechecks permissions and rules after confirmation or approval. During execution, it enforces resource limits, masks sensitive results, and reports these changes through Governance Signals. DMS governs more than 12,000 registered agents within Alibaba Group. Across 3,000 production records and 3,000 controlled test statements, it classifies immediate execution eligibility with 99.62% accuracy, versus 95.28% for ProxySQL, the strongest baseline. DataWiki reduces mean discovery calls by 52.4%, and read-only throughput reaches 92.87% of direct MySQL at 128 threads.",
-    "url": "https://arxiv.org/abs/2612.10717v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.10710v1",
-    "title": "Assessment of Pre-Service Teachers in Higher Education: Process-Product Evidence Under Generative AI",
-    "authors": [
-      "Sihan Sun",
-      "Shurui Bai"
-    ],
-    "published": "2026-12-07",
-    "summary": "Generative AI can help pre-service teachers (PSTs) produce polished lesson plans without making their planning competence visible. This pilot case study examined whether instructor-scored final lesson plans were corroborated by process evidence in a postgraduate course. All 60 PSTs submitted final plans. We developed an AI agent that scaffolded problem solving and evaluated plans through guidance rather than complete outputs. Agent use was voluntary and generated worksheets, chatlogs, and reflections as process evidence. Four same-topic cases were compared. Process-product-provenance analysis showed that similar or high scores rested on markedly different levels of reasoning and traceability. The findings suggest that PST assessment in GenAI contexts should include compact, accountable process evidence to support defensible scoring and deliberate professional learning.",
-    "url": "https://arxiv.org/abs/2612.10710v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.10624v1",
-    "title": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
-    "authors": [
-      "Xiaohai Xu"
-    ],
-    "published": "2026-12-07",
-    "summary": "DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly auditable on-chain event with a documented root cause. We present TxRCA-Bench, a benchmark of 70 real-world EVM exploit transactions spanning eight vulnerability categories on Ethereum and BSC. We evaluate seven frontier AI agent configurations on autonomous on-chain root cause analysis, covering GPT-5 High, GPT-5.3-Codex, GPT-5.4 (High/XHigh), Claude Sonnet 4.6, and Claude Opus 4.6 (High/Max). Each agent receives only a transaction hash and can query blockchain APIs, with no access to web search or off-chain context. Two independent LLM judges score all 490 runs (inter-judge $κ= 0.58$). Both rank Claude Opus 4.6 Max first and GPT-5 High last, despite differences of 15 to 29 percentage points in absolute success rates. With success defined as a score of at least 5 out of 7, Opus 4.6 Max succeeds on 72.9% of cases under the Opus judge and 48.6% under the stricter GPT-5.4 judge. GPT-5 High reaches 35.7%. Raising the reasoning effort of Opus 4.6 from High to Max increases its success rate by 8.6 percentage points. Failure analysis attributes 67% of errors to confusion at the boundaries between vulnerability categories. High-profile cases score no higher than low-profile ones, providing evidence against memorization-driven score inflation.",
-    "url": "https://arxiv.org/abs/2612.10624v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.10511v1",
-    "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
-    "authors": [
-      "Han Wu",
-      "Lu Zhang",
-      "Jihao Gu",
-      "Xiaoxu He",
-      "Yichen Wang",
-      "Hanbo Song",
-      "Zheyou Ai",
-      "Wayne Cao",
-      "Lingxiao Han",
-      "Yihua Huo",
-      "Li Jiang",
-      "Jiawei Li",
-      "Keman Li",
-      "Elliot Liu",
-      "Gloria Liu",
-      "Shucen Liu",
-      "Zixun Liu",
-      "Mingwei Lyu",
-      "Zheng Tan",
-      "Siyu Wang",
-      "Beacon Wu",
-      "Billy Yang",
-      "Ivan Yang",
-      "Jingyi Yu",
-      "Jing Zhang",
-      "Yinuo Zhang",
-      "Guanghui Zheng",
-      "Zoey Zhou",
-      "Pengyu Zhao",
-      "Yeyi Yun"
-    ],
-    "published": "2026-12-07",
-    "summary": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core institutional assignments -- naturally yields deeply unsaturated evaluations. We introduce Finance Last Exam, a benchmark of 28 long-horizon tasks (1,346 atomic checks, including 89 hard red-line gates) across five verticals -- PE & Fundamental Research (7), Investment Banking (3), Asset Management & Risk (6), Strategy Consulting & Commercial Due Diligence (6), and Insurance & Actuarial (6) -- spanning seven global and China markets. Co-created via value-chain decomposition and ~40 Task-World-Rubric interviews with senior practitioners from leading buy-side mega-funds, bulge-bracket banks, top-tier strategy consultancies, asset managers, and global insurers, each task pairs a terse Brief dispatch with a Detailed playbook over realistic offline data rooms (1-587 files), tagging checks across five capability dimensions and Mechanical vs. Judgment mode. Across eight frontier models graded by a blind three-family sandbox jury (< 0.5 pp net bias; zero false kills across 3 gold packages / 14 gates), hard gates cut Brief scores by 19.8-24.8 points (49.8 to 27.6; 0/8 >= 40/100), Detailed playbooks add +12.2 to +23.8 points, and full 28-task attribution exposes a +10.5 pp Brief scissors gap separating Mechanical (59.3%) from Judgment (48.8%) execution. We welcome contributions and collaboration from financial practitioners to expand the benchmark to additional verticals and core workflows; project overview and live leaderboard: https://financelastexam.ai/.",
-    "url": "https://arxiv.org/abs/2612.10511v1",
     "source": "arXiv"
   }
 ]
