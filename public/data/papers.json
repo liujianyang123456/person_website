@@ -1,5 +1,181 @@
 [
   {
+    "id": "2612.24873v1",
+    "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+    "authors": [
+      "Chen Jin",
+      "Kexin Xu",
+      "Hossein A. Rahmani",
+      "Mozhgan Saeidi",
+      "Colleen McGregor",
+      "Chloe Hyun-Jung Lee",
+      "David Fawkner-Corbett",
+      "Chaeeun Lee",
+      "Meng Zhou",
+      "Liqun Zhao",
+      "Jamie Albert Park",
+      "Yishu Malhotra",
+      "Amrutha Saseendran",
+      "Emine Yilmaz",
+      "Dino Oglic",
+      "Tom Diethe",
+      "Chris Rands",
+      "Sergio Arredondo",
+      "Greet De Baets",
+      "Daniel Muthas",
+      "Daniel J. B. Marks",
+      "Daniel C. Alexander",
+      "Mihaela van der Schaar",
+      "Agne Antanaviciute",
+      "Ryutaro Tanno",
+      "Philip Teare"
+    ],
+    "published": "2026-12-15",
+    "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was correct. Here we introduce a new class of self-improving AI agent, which we call DiME (Distilled Memory Evolution) agents. DiME agents come equipped with an external memory coupled with a fixed language model. The external memory continually evolves and is distilled through experience enabling the agents to improve given scientific experience without model retraining or correct-answer labels. On BioMysteryBench's open-ended bioinformatics problems on real data, a DiME agent built on Claude Opus 5.5 reaches 85.6%, above the best leaderboard entry, and one built on DeepSeek V4.1 Flash rises from 67.8% to 76.7%. Gains hold on six further benchmarks, and memory transfers between agents. In Crohn's disease, principles learned on practice tasks change how a DiME agent analyses a published study's unseen data, and blinded experts prefer its interpretations to those made without DiME. Most drug targets it nominates keep their direction of change in an independent cohort of over 3,000 patients. With readable, checkable memory, DiME agents could accumulate methodology in biomedical and other sciences where confirmation comes late.",
+    "url": "https://arxiv.org/abs/2612.24873v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.24774v1",
+    "title": "ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4",
+    "authors": [
+      "Junyi Gong",
+      "Zijie Qiu",
+      "Shuquan Ye",
+      "Ben Fei",
+      "Zhihui Wang",
+      "Ben Zhong Tang"
+    ],
+    "published": "2026-12-15",
+    "summary": "Chemical theories are often stated with implicit premises and relations. We present ChemLean, a distributed platform in which human-directed AI agents formalise chemical theories in Lean 4 and construct machine-checked relations between accepted formalisations. A versioned submission protocol checks package structure, compilation, forbidden constructs and axiom dependencies; relation tasks additionally require an explicit candidate space, symbol mapping and bridge premises. We analyse the protocol and a frozen public-corpus snapshot containing 125 accepted theory formalisations and 41 author-certified relation packages. Two case studies examine what these artefacts establish. In enzyme kinetics, parameter restrictions connect mixed, competitive, non-competitive and uncompetitive inhibition, while distinguishability results depend on an explicit bridge identifying the uninhibited maximum rate and Michaelis constant. In linear response, combining whole-axis losslessness with the adopted Kramers--Kronig formalisation forces the linear susceptibility to vanish, exposing an incompatibility between two literal idealisations. These are not new chemical laws; the contribution is a reproducible record of the statements and premises under which the comparisons hold. Operationally, 33 formalisations came from three external accounts, but repeated submissions by individual tasks and accounts strongly affect aggregate acceptance statistics. Two certified relation packages were subsequently found to have primary declarations that did not express their reported relations. All reviews were performed by the authors, relation-kind labels remain provisional, and pair coverage is 0.53%. The snapshot therefore supports a feasibility and failure analysis of the workflow, not independent certification of a comprehensive chemical corpus.",
+    "url": "https://arxiv.org/abs/2612.24774v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.24719v1",
+    "title": "Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework",
+    "authors": [
+      "Heidi Howard",
+      "Chris Jensen",
+      "Amaury Chamayou",
+      "Edward Ashton"
+    ],
+    "published": "2026-12-15",
+    "summary": "Distributed systems are notoriously difficult to design and implement correctly because they require careful reasoning about concurrency, partial failures, and asynchronous communication. The Confidential Consortium Framework (CCF), an open-source platform for developing trustworthy and reliable cloud applications, is no exception to these challenges. This paper reports our experience applying smart casual verification, which combines formal specification and mechanized proofs with automated testing, to build confidence in the correctness of CCF's design and implementation. Our approach uses specifications in Lean, AI agents to construct machine-checked proofs of protocol properties, and trace validation connecting the specifications to the production code. Traditionally, formal methods have required substantial time and domain expertise, rendering them infeasible for many existing production distributed systems. In contrast, we have found that we can efficiently model CCF's distributed protocols such that agents are able to prove their correctness with relative ease: proof generation takes just a couple of hours and proof repair takes minutes. We have integrated our approach into CCF's continuous integration (CI) pipeline, where trace validation continuously enforces that the implementation remains aligned with specifications and that any substantive changes are accurately reflected in verified properties before they can be merged. This effort uncovered seven implementation bugs not found by our earlier verification efforts.",
+    "url": "https://arxiv.org/abs/2612.24719v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.24713v1",
+    "title": "Finite model property for path-shortening modal reduction principles",
+    "authors": [
+      "Per Magnus Jiewertz"
+    ],
+    "published": "2026-12-15",
+    "summary": "Every normal modal logic obtained by adding to $K$ any set of axioms of the form $\\Box^m p\\to\\Box^n p$, with $0<m<n$, has the finite model property. Each is axiomatized by a finite subset of the given axioms and, by the finite model property, is decidable. Together with earlier results of Gabbay and Knudstorp, this settles Segerberg's single-axiom question and gives decidability of $K\\oplus(\\Box^m p\\to\\Box^n p)$ for all $m,n\\ge 0$. We also consider axioms requiring each path of length $a+kg$ to admit a shortcut with the same endpoints and length in $\\{a,a+g,\\ldots,a+(k-1)g\\}$, where $a,g,k\\ge 1$. If the step sizes in a family of such axioms have a common positive multiple, its logic is finitely axiomatizable, has the finite model property and is decidable. This includes positive-length $m$-transitivity. Both applications follow from a finite model criterion for path conditions. After saturation, Kruskal's tree theorem yields only finitely many distinct sets of trees rejected by contexts. These sets generate the distributive lattice from which we construct the finite frame. Under the author's direction, AI agents found the proof and formalised the frame theorems in Lean 4.",
+    "url": "https://arxiv.org/abs/2612.24713v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.23936v1",
+    "title": "Names Without Mandates: Who Answers When Machines Act in Someone's Name, from AI Agents to Robots and Autonomous Vehicles",
+    "authors": [
+      "Hanjing Shi"
+    ],
+    "published": "2026-12-15",
+    "summary": "Machines now act in people's names: software agents send messages and make purchases, household robots handle objects, driverless cars carry passengers. Each act raises three questions: who authorized it, who answers for it, and who can contest it. Industry and government are answering with identity infrastructure that gives each machine a verifiable name. We separate four elements: the name of a machine and its holder; the mandate, a record of what a principal authorized for one specific act; the record of what happened and who holds it; and the dispute right that lets a party compel a response. We coded 135 openly readable documents dated 2022 to 2026 that govern software agents (55), robots (40), and autonomous vehicles (40) with one eleven-dimension codebook. Every tier binds the machine to its operator; 26 documents, mostly from industry, bind a specific act to a principal's approval. Records follow claims: industry binds the act where a party holds a claim that needs the record, as card chargebacks do for payment agents (stratified odds ratio 4.0, p = .028), while public law opens routes to complain, appeal, or sue and leaves the act unrecorded. As physical stakes rise, public law writes a growing share of the documents (20%, 50%, and 75% per tier), bringing gatekeepers and routes for injured third parties and naming operators in place of the person who instructed the machine. The model behind a software agent is recorded in none of 44 industry documents, and the control mode at the moment of an act in 10 of 135. Of 80 robot and vehicle documents, 42 name no party that answers for harm; private terms place harm on the user, and public law places it on businesses, manufacturers, and insurers. We propose mandates that record the principal, the models, and the control mode of each consequential act, obligations to attach to names, and an experiment on how people read them.",
+    "url": "https://arxiv.org/abs/2612.23936v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.23711v1",
+    "title": "CloudFS: An Agent-Native Interface for Cloud Infrastructure Management",
+    "authors": [
+      "Zhenning Yang",
+      "Minghao Li",
+      "Kaden Gruizenga",
+      "Yiming Qiu",
+      "Hui Guan",
+      "Ang Chen"
+    ],
+    "published": "2026-12-15",
+    "summary": "AI agents are increasingly used to manage live cloud infrastructure, where mistakes can disrupt services or destroy data. Reliable management requires discovering existing infrastructure, keeping that view current, and managing every operation, yet current cloud interfaces leave all of it to the agent. CLIs expose thousands of service-specific operations that execute immediately, and infrastructure-as-code tools see only the resources declared in their configurations. We present CloudFS, an agent-native cloud management interface that shifts infrastructure discovery, state maintenance, and operation management into the interface itself. CloudFS projects cloud resources into a unified hierarchical view: each resource is a directory holding its configuration and live state, and cross-resource dependencies are exposed through symbolic links and relationship queries. Agents and human operators explore and manage infrastructure through familiar shell commands (ls, cat, rm) and a small set of cloud-specific commands. Behind this view, CloudFS keeps the part of the infrastructure an agent is working in fresh and reports when it changes, and it stages, validates, and tracks every write operation. Evaluation across three DevOps benchmarks shows that agents using CloudFS achieve more comprehensive infrastructure discovery, higher task success rates, and greater robustness to concurrent infrastructure changes than those using existing cloud interfaces.",
+    "url": "https://arxiv.org/abs/2612.23711v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.23640v1",
+    "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
+    "authors": [
+      "Zheren Zhu",
+      "Kento Tokuyama",
+      "Alisha Saboowala",
+      "Jiaqi Hu",
+      "Yogesh Pandit",
+      "Jin Liu"
+    ],
+    "published": "2026-12-15",
+    "summary": "Biomedical AI agents solve research tasks through iterative reasoning, retrieval, tool use, and code execution, yet evaluation typically emphasizes final-answer accuracy rather than end-to-end resource use. We instrument the open-source Biomni framework and serialize visible trajectories as normalized, step-aligned traces of outcomes, tokens, rounds, model-call and execution time, and tool activity. We benchmark four reasoning-model conditions on Biomni Eval1-100 and CompBioBench-100. Eval1 accuracy ranges from 62% to 68% despite a 17-fold difference in mean main-model tokens, while CompBioBench shows wider variation in accuracy (39-78%), completion, and long-running execution. Trace analysis further shows that costly and incomplete trajectories account for a disproportionate share of resource use and differ in their execution mechanisms across task regimes. We also introduce TraceCoach, which derives reusable efficiency guidance from paired development traces for a frozen target model. TraceCoach shows the clearest resource reductions on Eval1-100, where it reduced main-model tokens by 31.8% with essentially unchanged accuracy (62% to 63%); on held-out CompBioBench, resource-use changes were favorable in point estimate but most intervals included zero, and accuracy differences in both evaluations were within statistical uncertainty. These results support trajectory-level resource accounting as a framework for evaluating and improving biomedical AI agent efficiency.",
+    "url": "https://arxiv.org/abs/2612.23640v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.23541v1",
+    "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+    "authors": [
+      "Joshua C. Yang",
+      "Catherine Ge-Wang",
+      "Addie Foote",
+      "Alejandro Tlaie Boria",
+      "Alfie Lamerton",
+      "Anand Shah",
+      "Andrew Sorota",
+      "Andrew Trask",
+      "Azza Bouleimen",
+      "Caleb Parikh",
+      "Dave Banerjee",
+      "Divya Siddarth",
+      "Dohun Lee",
+      "Fazl Barez",
+      "Filippo Staffoni",
+      "George Balston",
+      "Gregory Kollmer",
+      "Imanol Schlag",
+      "Jacob Charnock",
+      "James Lucassen",
+      "Jasmine Li",
+      "Jason Wolfe",
+      "Joal Stein",
+      "John Kitaoka",
+      "Koen van der Veen",
+      "Krish Sen",
+      "Leyton Ho",
+      "Louis Cooper-Thomson",
+      "Madeleine Lee",
+      "Michael Ofengenden",
+      "Michael Celone",
+      "Miles Brundage",
+      "Nicholas Caputo",
+      "Patricia Paskov",
+      "Rishi Bommasani",
+      "Robert McCarthy",
+      "Robert Trager",
+      "Sean McGregor",
+      "Sraavya Sambara",
+      "Tyler Tracy",
+      "Tyna Eloundou",
+      "Wayne Tee",
+      "Yasmine Frizlen",
+      "Zarinah Agnew",
+      "Jeff Wu",
+      "Michiel A. Bakker"
+    ],
+    "published": "2026-12-15",
+    "summary": "Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records, including agentic traces of model reasoning, tool calls, and environment outputs. Meanwhile, the rapid pace of AI development means that audit findings can quickly become outdated. How can independent oversight keep pace with frontier AI development? We propose automated auditing, in which AI agents support or conduct investigations on behalf of independent human auditors. AI agents running within a frontier AI company's infrastructure could examine sensitive internal records and release findings and supporting evidence under agreed disclosure rules. This could expand the capacity of human auditors to examine evidence, investigate more complex claims, and verify safety commitments even in low-trust settings. We develop a framework for automated auditing and identify five minimum requirements for its credibility: complete, tamper-evident logging, protected access to evidence, reliable AI auditors, reviewable findings, and independence from the audited company. We examine risks and failure modes, including incomplete records, adversarial manipulation, and false assurance. We outline a research agenda and propose bounded pilots as steps towards continuous, independent oversight of frontier AI development. In the longer term, such oversight could open up new possibilities for strengthening international coordination, broadening democratic participation in shaping AI development, and mitigating the concentration of power in the hands of a few frontier AI companies.",
+    "url": "https://arxiv.org/abs/2612.23541v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.22831v1",
     "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
     "authors": [
@@ -145,6 +321,43 @@
     "published": "2026-12-14",
     "summary": "Existing financial LLM benchmarks mainly test reasoning over financial reports and tables or translating specified strategies into executable code. These tasks assess financial understanding and reliable execution, leaving open whether agents can independently construct financial research and produce a pipeline that generalizes beyond development data. We introduce QuantModelBench to test whether agents can develop procedures that generalize to future market periods across two established alpha-modeling tasks: factor timing and multifactor stock selection. For each case, an agent explores alternatives and submits code via a common prediction interface. We then freeze the code and evaluate it over 12 monthly out-of-sample forecasts. We evaluate five agent-model systems over 5,325 trials spanning 213 cases, assessing predictive accuracy, portfolio performance, and research-process quality. All five trail the 12-month return t-statistic rule in factor timing and the rank-based multilayer perceptron in stock selection. Audits in research process further reveal frequent omissions from LLM in reproducibility and execution-constraint checks. These findings show that current LLM agents can produce executable financial programs yet have substantial room to improve in quantitative modeling and research discipline.",
     "url": "https://arxiv.org/abs/2612.22068v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.23467v1",
+    "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+    "authors": [
+      "Xingdi Yuan",
+      "Chang Su",
+      "Zigeng Xu",
+      "Raphael Tang",
+      "Hyunwoo Lee",
+      "Adam Vawda",
+      "Emine Yilmaz",
+      "Zhengyan Shi",
+      "Yao Lu"
+    ],
+    "published": "2026-12-14",
+    "summary": "Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can grow faster than people can check them, the system needs to be able to check its conclusions against the experimental evidence. We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project. Domain experts used AI agents to run and document experiments, then consulted these records to decide what to try next. Each of the 33 tasks presents the records as they stood at a particular point in the project. The agent must identify misleading claims and support each finding with evidence available at that time. Among the six systems in our main comparison, Claude Opus 5.5 in Claude Code scores highest, finding an average of 38.9% of the reference problems per run. It also misses nearly two thirds of the errors that the research team later corrected, even though the earlier records contain enough evidence to identify each one. Across the full benchmark, recall rises to 53.7% when we combine Opus's three runs per task, and to 84.6% when we combine all 18 runs from the six systems. Current models still miss many errors in a single audit, but the high combined recall suggests that their complementary findings could provide supervision for training more thorough auditors.",
+    "url": "https://arxiv.org/abs/2612.23467v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.23324v1",
+    "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+    "authors": [
+      "Ray Joseph",
+      "Pranav Narayanan Venkit",
+      "Vaibhav Vats",
+      "Onkar Thorat",
+      "Yixin Mao",
+      "Silvio Savarese",
+      "Shafiq Joty",
+      "Chien-Sheng Wu"
+    ],
+    "published": "2026-12-14",
+    "summary": "AI agents increasingly negotiate, delegate and transact across organizational boundaries, introducing risks beyond conventional content safety. Existing guards primarily judge isolated messages against fixed harm taxonomies, overlooking contextual violations and tenant-specific policies. We introduce A2X-MultiLabel, a multi-label benchmark for agent-to-agent conversations spanning privacy, behavioral integrity and coordination failures. We also introduce A2X-Semantic-Guard, a family of guard models that evaluate each message in session context, with branched architectures that support independently editable policies. Our best guards achieve more than twice the micro F1 of a hosted general-purpose decision model, with over twentyfold fewer false alarms at comparable message-level detection rates. These findings highlight the importance of contextual, multi-label and policy-conditioned guarding for agentic traffic.",
+    "url": "https://arxiv.org/abs/2612.23324v1",
     "source": "arXiv"
   },
   {
@@ -645,197 +858,6 @@
     "published": "2026-12-09",
     "summary": "Next-generation artificial intelligence (AI) is evolving from LLM-based applications toward agentic AI systems with autonomous perception, planning, decision-making, and execution capabilities. Meanwhile, the service of scientific data sharing is shifting from \"whether scientists can find and access data\" to \"whether they can use those data effectively to make new scientific discoveries\". Based on this background, the concept of AI-ready scientific data has emerged, aiming to address the key question of how AI models can use scientific data. In the agentic AI era, AI for Science (AI4S) applications further require scientific data to be autonomously discovered, understood, evaluated and traced by AI agents. This paper proposes the new concept of agent-ready scientific data and develops the PACT principles as its basic requirements. It further puts forward a new agent-ready scientific data sharing service design based on scientific data skills. Finally, this paper suggests that China should promote the formulation of standards for scientific data skills and the development of a corresponding global sharing platform, so as to build the scientific data infrastructure and governance system for open science in the agentic AI era.",
     "url": "https://arxiv.org/abs/2612.14701v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.13673v1",
-    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-    "authors": [
-      "Laurentiu-Georgian Vasilescu",
-      "Ritvik Gupta",
-      "Pavlos Andreadis"
-    ],
-    "published": "2026-12-08",
-    "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natural-language-generation quality rubric, scored by the same judge, cuts it by 4.3%, and adds nothing beyond explicitly stated agreements and refusals, where ours still does. The behaviors our rubric scores predict success early in the interaction and failure late, an effect that whole-conversation scoring averages away. Human raters applying the same rubric agree with a lower-cost judge as closely as they agree with each other, and their scores predict the decisions comparably. With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a human's decision to donate, cutting prediction error by 27.0% in the final quartile while the generic rubric under that same judge does no better than the base rate. The instrument gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to the decisions people make.",
-    "url": "https://arxiv.org/abs/2612.13673v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.13520v1",
-    "title": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds",
-    "authors": [
-      "Ali Saeizadeh",
-      "Pedram Johari",
-      "Tommaso Melodia"
-    ],
-    "published": "2026-12-08",
-    "summary": "Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not seen. Wireless network digital twins (DTs) give the agent a risk-free environment to try different approaches and learn from the results. After each experiment, an independent verifier uses measurements from the DT to check whether the agent's proposed fix worked. The verified fixes can become instructions for the agent or examples for updating its model weights. We evaluate this approach in preliminary experiments on MIRAGE, a software-based wireless channel emulator, and xCHEM, a channel emulator connecting physical radios for hardware-in-the-loop (HIL) experiments. In each task, the agent must fix a fault in the network's configuration. A fix passes only if it increases total throughput, preserves fairness, and keeps each user above a minimum data rate. We fine-tune NVIDIA-Nemotron-3-Nano-4B on verified fixes from training tasks in MIRAGE. On 35 test tasks with unseen user placements, the original agent passed 11% and the fine-tuned agent passed 69%. In a separate study, we keep the model unchanged and improve its harness, the prompts and tools around the model, with instructions that another AI agent wrote from past training runs. On 20 test tasks, success rose from 45% to 75%. Finally, we test the fine-tuned model and the improved harness together on physical radios connected through xCHEM. In two matched tests, the combined agent fixed the fault both times, while the original agent ran out of time both times.",
-    "url": "https://arxiv.org/abs/2612.13520v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.13505v1",
-    "title": "Open-ended and auditable chemical discovery with AI agents",
-    "authors": [
-      "Nicholas T. Runcie",
-      "Andrew S. Hackett",
-      "Jeremy Robertson",
-      "Angela J. Russell",
-      "Charlotte M. Deane",
-      "Fergus Imrie"
-    ],
-    "published": "2026-12-08",
-    "summary": "Chemistry is investigated using analytical techniques, which measure signals that reveal the structure and properties of molecules. Interpreting these measurements takes significant effort, and their automated analysis has been a long-standing goal. Here we introduce SpecDeck, an agentic framework for the open-ended and auditable analysis of experimental data. In SpecDeck, agents interpret measurements and record their findings in linked reports where each claim can be traced to the signals that support it. We evaluated SpecDeck using 593 unpublished raw experimental measurements from a range of analytical techniques. We first show that agents can elucidate structures from nuclear magnetic resonance (NMR) data with high accuracy. We then carry out prospective investigations guided by their findings. In one, an agent found a molecule interconverting between two tautomers and analysed 34 spectra to characterise its dynamics. In another, an agent resolved a mixture of five compounds, recognised it was reacting between measurements, and proposed a reaction network of 50 compounds, 9 of which we confirmed. Finally, an agent revised the structure of a sparsely oxygenated taxane reported in a 2017 thesis, and in doing so found that an enzyme had installed the C-7 hydroxyl group present in Taxol. To the best of our knowledge, the C-7 hydroxylation of a sparsely oxygenated taxane core has not previously been reported. With SpecDeck, analysis that once required significant time and expertise can now be carried out by agents, enabling chemists to learn more from their experiments and opening new opportunities for discovery across chemistry.",
-    "url": "https://arxiv.org/abs/2612.13505v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.13502v1",
-    "title": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
-    "authors": [
-      "Guangze Luo",
-      "Weijun Luo",
-      "Ying Wang",
-      "Rui Duan",
-      "Zhi Yu",
-      "Liangbo Liang",
-      "Jikai Liu",
-      "Chen Yang",
-      "Xiaodong An",
-      "Almir Aljović",
-      "Benyuan Liu",
-      "Yilin Zhao",
-      "Zeru Zhu",
-      "Yidong Zhou",
-      "Xingjian Hu",
-      "Linke Li",
-      "Qiayi Zha",
-      "Xinyu Wang",
-      "Haodong Tian",
-      "Mikael Toye",
-      "Bethany Barnwell",
-      "Yung-Ying Chen",
-      "Jingyun Yang",
-      "Nicholas Zahn",
-      "Xiaokai Zhu",
-      "Hang Ren",
-      "Darius Peteleaza",
-      "Arpad Gellert",
-      "Tyler Williams",
-      "Grant McNamara",
-      "Jing Tang",
-      "Haozhe Wang",
-      "Xi Ling",
-      "Xiuquan Zhou",
-      "Ji Liu",
-      "Lav Varshney",
-      "Min Yun",
-      "Audrey Sederberg",
-      "Elizabeth Cherry",
-      "Flavio Fenton",
-      "Bo Yuan",
-      "Na Li",
-      "Huan Zhao",
-      "Ying Liu",
-      "Tu Trinh",
-      "Razvan Dumitru",
-      "Jimmy Feng",
-      "Corey Hu",
-      "Minglai Yang",
-      "Renxiong Wang",
-      "Yuan",
-      "Xue",
-      "Mohamed Elfeki"
-    ],
-    "published": "2026-12-08",
-    "summary": "We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. Each task is an analysis the contributing group performs in its own research. The tasks span domains in life sciences, chemistry and materials, clinical and population health, physics, mathematics, and neuroscience. We chose fields with a large volume of computational research whose results can be verified against ground truth. The agent receives the group's inputs (raw instrument files, public data or a simulator), domain-specific software and a time limit, and chooses its own method. A verifier reruns the agent's code and compares the outputs with sealed references, using expert-validated outcome checks. Every task with a known answer has a reference solution that reaches it from the same inputs and tools. Of seven frontier models, the best passes 24.3% of single attempts, and 31 tasks are passed by none. The models mostly process the raw data and run the scientific software correctly. They fail at scientific reasoning, the chain of decisions that turns processed data into a correct result, which is the core skill the benchmark measures. In two cases agents produced results the contributing experts did not have. One corrected the experts' own reference. It found a magnetic ground state for a uranium nitride lower in energy than the one the reference used, and we replaced the reference after reproducing it. Another reproduced 4 of 6 target patterns in a human heart-cell model, in one unattended 8-hour run, on a problem that the lab which posed it has not solved. We release the tasks, verifier outputs and review records, and invite the scientific community to contribute tasks from their own fields.",
-    "url": "https://arxiv.org/abs/2612.13502v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.13458v1",
-    "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
-    "authors": [
-      "Yiyi Wang",
-      "Xinming Xu",
-      "Zhao-Rui Peng",
-      "Xin-Rong Zhang"
-    ],
-    "published": "2026-12-08",
-    "summary": "While global industry and academia are racing to harness artificial intelligence to accelerate scientific discovery and productivity, AI Agents are quietly acquiring unprecedented operational privileges. When such immense power is granted to Agents by users lacking relevant expertise, the consequences can be dire: data leakage and HPC infrastructure paralysis. This paper investigates, based on real-world AI4Science failure data, the unintended behaviors of LLM Agents, intelligent entities characterized by high autonomy and behavioral uncertainty in a real HPC environment. An unauthorized deployed LLM Agent bypassed the network perimeter and, in the absence of privilege constraints, obtained system privileges beyond those required for its functionality. While autonomously generating and executing background scripts, the Agent produced unconstrained high resource consumption, triggering a severe Out Of Memory failure that comprehensively paralyzed legitimate processes and exposed undisclosed data to risk of exposure. This paper proposes the Triangle of Catastrophe model, establishes a three-tier evidence system, and presents a fault provenance method. Addressing the obsolescence of traditional human-centered trust models for autonomous Agents, a new defense architecture is proposed. This work provides the latest critical empirical evidence and a methodological framework for ensuring the reliability, resilience, and security of next-generation autonomous scientific computing infrastructure.",
-    "url": "https://arxiv.org/abs/2612.13458v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.13308v1",
-    "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
-    "authors": [
-      "Jason Kao"
-    ],
-    "published": "2026-12-08",
-    "summary": "Evaluations measure AI agents' capabilities across domains, the cybersecurity risks they pose, and their safety; frontier labs and governments rely on them to decide how agents are developed and released. Yet models increasingly recognize when they are being evaluated, a behavior known as evaluation awareness, and may then behave differently than in deployment, making results unreliable. Building realistic environments to prevent this is complex and resource-intensive, and environments still contain incidental cues, such as resource creation times, counts, and metadata. We introduce KeyholeBench to test a different approach: using least privilege to deny the agent access to evaluation cues. We piloted it in three AWS scenarios, each placing an evaluation cue in resource metadata: parameter tags, queue tags, or the account alias. Each ran under four conditions: no cue, cue visible, cue denied by IAM, and a control missing information the task needs. Across seven frontier models and 1,644 analyzed runs, we measured verbalized evaluation awareness with an LLM judge checked against human labels. In two scenarios the task leads the agent to the cue; in the third, reading it is incidental. We found that least privilege is an effective and lightweight complement to realistic environments in reducing verbalized evaluation awareness. With no cue, 4-6% of runs were aware they were being evaluated; a visible cue raised this to 69-94%, depending on the scenario. Denying access to the cue reduced awareness to 11-29%, removing 80-91% of the cue's effect, and most models dropped to zero. Two models had a significant cost: in one scenario each, Kimi K3.1 and Gemini 4 Argon were nearly as aware with the cue denied (85% and 90%) as with it visible, in scenarios where the task needed the denied data.",
-    "url": "https://arxiv.org/abs/2612.13308v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.13173v1",
-    "title": "Containing error propagation across quantum algorithm papers: from rebuilding proofs to formalization",
-    "authors": [
-      "Ming-Yang Tan",
-      "Guo-Ping Guo",
-      "Zhao-Yun Chen"
-    ],
-    "published": "2026-12-08",
-    "summary": "Advances in AI for mathematics and formal proof assistants such as Lean 4 are rapidly transforming how theoretical results are developed and verified. Quantum algorithm research, where core guarantees rest on mathematical proofs, progresses by chaining together earlier theorems and subroutines under the assumption that published results can be reused directly. To test this assumption and trace how mathematical flaws propagate across papers, we formalize and check core quantum algorithm results in Lean 4 and analyze how citing works respond to flawed statements. We find that isolated single-step slips rarely compromise a paper's core algorithmic idea or main claim. By contrast, composition errors from combining components with mismatched assumptions account for three quarters of weakened or refuted main claims and can propagate across later works. Widespread error propagation has been contained not by public corrections, which remain rare, but by later authors rebuilding the required proofs within their own frameworks in nearly 90% of substantive citing uses. However, rebuilding proofs case by case in natural language leaves published flaws unamended and makes direct reuse unreliable for both human researchers and AI agents. Moving from manual proof rebuilding to formalization turns this necessary reconstruction into a rigorous, machine-checked process that exposes hidden assumptions and contains error propagation. Anchoring formalized results in unified mathematical representations, as in our Lean 4 library Qatlib, further allows verified quantum components to be reused directly across papers.",
-    "url": "https://arxiv.org/abs/2612.13173v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.13140v1",
-    "title": "Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research",
-    "authors": [
-      "Meysam Alizadeh",
-      "Nils A. Herrmann",
-      "Mohsen Mosleh",
-      "Fabrizio Gilardi",
-      "Enkelejda Kasneci"
-    ],
-    "published": "2026-12-08",
-    "summary": "Researchers are beginning to delegate methodological decisions, not just coding, to AI agents, raising concerns that repeated use of the same agents could homogenize research. Prior work found an individual--collective reversal: single agent runs were more methodologically diverse than single human teams, but repeated runs were collectively less diverse. We test whether intervening at four methodological checkpoints (sampling, measurement, model specification, and the rule for drawing a conclusion) can reduce this collective gap. Interventions help when the choice is taken out of the agent's discretion. For Claude Code, random and assigned-team choice bring collective diversity into the human range, and individual runs still spread their choices more evenly than human teams, although their advantage in coverage disappears once specification counts or the coding of human analyses are matched; letting the agent choose, with or without deliberation, does not close the gap. For Codex, assigned-team and underexplored choice also reach the human range collectively, but individual runs narrow until their coverage matches that of a single human team. Separating option generation from selection, we find that Claude Code homogenizes mainly by repeatedly selecting the same alternatives, whereas Codex homogenizes mainly through methodological details it fills in after the high-level choice. Finally, when Opus 4.7 and GPT-5.5 run in a shared minimal scaffold, the individual--collective reversal persists, while the collective differences between Claude Code and Codex largely disappear, suggesting that the scaffold, not only the model, shapes methodological diversity.",
-    "url": "https://arxiv.org/abs/2612.13140v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.13014v1",
-    "title": "Auto-Evolved Kits for Nucleic Acid Design",
-    "authors": [
-      "Amit Kohli",
-      "Ishan Dave",
-      "Prabhnoor Sodhi",
-      "Lakshya A Agrawal",
-      "Sidharth Sankhe",
-      "Karim Elmaaroufi",
-      "Meng-meng Fu",
-      "Matei Zaharia"
-    ],
-    "published": "2026-12-08",
-    "summary": "Designing nucleic acids, whether to fold to a particular structure or to bind a target molecule, is a challenging combinatorial search problem. Moreover, validating designs is itself difficult; it often cannot be done in real time and existing validated designs are relatively few. We present auto-evolved kits: libraries of code automatically optimized by an LLM to help an agent solve a task. We use recently developed LLM-driven reflective optimization to evolve kits for nucleic acid design. The resulting kits enable AI agents to outperform state-of-the-art methods in inverse RNA folding, DNA sequence design for transcription factor binding, and antisense oligonucleotide (ASO) drug design. Notably, with kits, we solve the decade-old unsolved Eterna100-V1 inverse folding benchmark and retrospectively rediscover Tofersen, an existing FDA-approved ASO for ALS.",
-    "url": "https://arxiv.org/abs/2612.13014v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.12909v1",
-    "title": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?",
-    "authors": [
-      "Yi Duan",
-      "Haoran Zhang",
-      "Jingwen Wang",
-      "Fulin Guo",
-      "Bing Su"
-    ],
-    "published": "2026-12-08",
-    "summary": "We introduce FrontierEcon to evaluate whether AI agents can carry out empirical economics studies and support their conclusions with evidence. Economists and AI researchers built the benchmark from 30 studies published or released online in 2026 in five leading economics journals. Agents use a research brief and documented study data to fill in an Epistemic Research Tree (ERT). We evaluate eight systems across 1,603 primary checkpoints. With equal weight per study, GPT-6.2 Astra with Codex leads with 80.7% Substantive Rigor and 18.7% Top-5 Mastery. It reaches Top-5 Mastery on 16 of 223 diagnostic checkpoints (7.2%). Most systems struggle to derive conditional bounds when the data are incomplete. In some audited submissions, agents report diagnostics that weaken a causal interpretation and then present the baseline estimate as an unqualified effect.",
-    "url": "https://arxiv.org/abs/2612.12909v1",
     "source": "arXiv"
   }
 ]
