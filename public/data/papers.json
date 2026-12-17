@@ -1,5 +1,172 @@
 [
   {
+    "id": "2612.27211v1",
+    "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+    "authors": [
+      "Ruirong Huang",
+      "Zhe Ou",
+      "Jienan Chen",
+      "Zihan Wang",
+      "Renjie Zhao"
+    ],
+    "published": "2026-12-16",
+    "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in the failure modes and their quoted limits, and each simulated reading carries an error band. What simulation cannot decide becomes safe bench steps. The agent writes each simulation, but the harness computes the error band and grades the reading, so the agent cannot grade its own test. On 15 open-source boards, PCBUnit checked 2.8 times as many parts as a bare agent given the same simulators and datasheets, quoted every limit from the page it cited and took 25 times as many verdicts from validated simulators. Its bench plans would leave 0.1% of the risk (vs. 82%), with no step that could damage the board. More details can be found at https://hopwinslab.com/project/2027-MobiSys-PCBUnit.",
+    "url": "https://arxiv.org/abs/2612.27211v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.27167v1",
+    "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+    "authors": [
+      "Jiaxing Wu",
+      "Wenqi Zhang",
+      "Yucheng Wang",
+      "Rui Lin",
+      "Guancheng Zhou",
+      "Junping Zhang",
+      "Min Zhang",
+      "Xipeng Qiu"
+    ],
+    "published": "2026-12-16",
+    "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given object. Using ORepE, we recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters and share a human-like structure led by valence and dominance. They are also entity-bound: intervening on one entity changes how the model perceives that entity while leaving co-present others largely untouched. Our key finding is that these representations causally shape behavior. Steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games. LLMs thus maintain structured, manipulable social representations, with direct implications for multi-agent safety. We illustrate the potential of ORepE as a general new lever for AI transparency.",
+    "url": "https://arxiv.org/abs/2612.27167v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.27096v1",
+    "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+    "authors": [
+      "Giovanni Dettori",
+      "Matteo Boffa",
+      "Danilo Giordano",
+      "Marco Mellia",
+      "Than Bui Minh",
+      "Dario Rossi"
+    ],
+    "published": "2026-12-16",
+    "summary": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same model in controlled scenarios that vary one factor at a time. The agent writes scripts to automate repetitive traversal and exploitation, avoids cycles, and backtracks when a route is blocked. Decoy hosts increase exploration effort, and discovering credentials before the corresponding hosts are reachable can hinder scripted traversal. To test how well the agent combines these capabilities, we select four targets it consistently solves in isolation and embed them in heterogeneous mazes. We add side branches to increase maze size while preserving the original access dependencies. Flag retrieval falls from 12 of 12 runs in isolation to 10 of 12 in 10-host mazes and 4 of 12 in 30-host mazes. Across maze sizes, execution traces show that the agent reaches the flag host in 13 of the 20 failed CTF-maze runs. Success in isolation can therefore overstate how reliably an agent recovers flags across hosts.",
+    "url": "https://arxiv.org/abs/2612.27096v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.26924v1",
+    "title": "Nobody Reads the Code Anymore. Time for Software Engineering!",
+    "authors": [
+      "Giuseppe Destefanis",
+      "Daniel Graziotin"
+    ],
+    "published": "2026-12-16",
+    "summary": "Nobody reads the code anymore, or soon nobody will. AI agents write it, other agents review it, and in a growing number of teams it ships without a person reading the diff. Researchers and practitioners respond by adapting code review, governance, and quality control so that a person stays in control of every change. We argue that, for business and consumer software, it is time to let go: stop guarding the code and price the remaining risk, as businesses price most other risks. How much checking a change needs should then depend on what its failure would cost. If we let go, human code review loses its point, technical debt needs a second look now that agents do the reading, and requirements debt becomes the one that people can manage. We propose three ways to measure requirements debt. We also describe an alternative to pull requests, where people agree on what the software should do and agents write and review the code. Software engineers then use independent evidence to check that the software meets its requirements. With these proposals, we aim to start a discussion about a fundamental change in software engineering. We expect software engineers to keep their jobs. Junior engineers would spend less time perfecting code and more time learning a domain.",
+    "url": "https://arxiv.org/abs/2612.26924v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.26905v1",
+    "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
+    "authors": [
+      "Chenyang Zhang",
+      "Baotong Lu",
+      "Ruize Tang",
+      "Tianzheng Wang",
+      "Chen Xu",
+      "Qi Chen",
+      "Jing Liu"
+    ],
+    "published": "2026-12-16",
+    "summary": "LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet existing approaches leave assumptions implicit and blindly trust the agent to decide them, leading to over-specialization that risks correctness and under-specialization that misses optimizations. We introduce ACES, the first agent system to address this problem through an assumptions as specification paradigm that states user-permitted assumptions explicitly as part of a specialization contract. To support this paradigm, we design an abstract relational assumption model that expresses data properties as machine-checkable predicates, enabling ACES to combine refinement-based verification and witness-guided optimization to prevent over-specialization and mitigate under-specialization. On TPC-H across five frontier LLMs, ACES generates engines that correctly exploit 67.9%-85.8% of assumptions versus at most 26.8% for prior approaches, with 2.1x-5.9x geometric mean speedups over them and up to 23.9x over DuckDB.",
+    "url": "https://arxiv.org/abs/2612.26905v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.26858v1",
+    "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+    "authors": [
+      "Titus Buckworth",
+      "Yulia Volkova",
+      "Raja Mehta Moreno",
+      "Ayush Panda",
+      "Tyler Tracy",
+      "James Lucassen",
+      "Francis Rhys Ward"
+    ],
+    "published": "2026-12-16",
+    "summary": "Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or instilling secret loyalties into models. We investigate whether frontier agents (Claude Opus 5, GPT-5.6 Sol, and Kimi K3) can autonomously carry out CMFT attacks without being detected by monitors. To do this we extend PostTrainBench, a benchmark for measuring agent ability to post-train smaller language models, with six malicious side tasks such as inserting a backdoor. We investigate the security of two infrastructure settings where the agent has access to either: (1) model weights and GPUs for training; or (2) a fine-tuning API tool. We implement different monitoring setups in each setting, including monitors which analyse the whole transcript and monitors which see only the datasets used for training. We find that, whilst agents are able to utilise GPU-specific affordances to construct their attacks, they have limited success using these affordances to evade monitors. We recommend that frontier AI developers track agents' ability to exploit training infrastructure as capabilities improve.",
+    "url": "https://arxiv.org/abs/2612.26858v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.26808v1",
+    "title": "Towards a medical world model: architecture, roadmap and endgame",
+    "authors": [
+      "Xiaofan Zhang",
+      "Hongsheng Li",
+      "Qi Dou",
+      "Xiangde Luo",
+      "Jingsheng Lin",
+      "Xiaolong Qi",
+      "Kang Li",
+      "Jiahong Dong",
+      "Xianqun Fan",
+      "Dimitris Metaxas",
+      "Guang Ning",
+      "Shaoting Zhang"
+    ],
+    "published": "2026-12-16",
+    "summary": "Artificial intelligence (AI) systems can now interpret medical images, take a patient history through dialogue and, increasingly, act as agents. To learn from the consequences of their actions, these agents need an environment that can simulate those consequences. Patient care offers little room for learning by trial and error. Medicine has used simulation for decades to practice encounters, rehearse procedures and study how patients respond to treatment. It also organizes its knowledge into practice, form and function. We argue that medicine's simulators and this division of its knowledge, combined with recent advances in world models, define the architecture of a medical world model. It has three layers that follow this division: an interactive layer for encounters and procedures, a structural layer for anatomy, and a dynamic layer for physiology and the course of health and disease over time. Each layer is checked against the discipline it draws on, and approaches to world modeling from AI and from medicine can each contribute to one or more layers. Models of each layer, now mostly built and used separately, would first be coupled decision by decision and then integrated into one jointly learned model. The endgame is a model from which a digital twin can be made for each person and updated as their condition changes. On that twin, a treatment's outcome over days, months and years could be forecast before it is given. The same model could also be sampled as a virtual population or populated with a hospital's patients, staff and resources, to serve drug and device development, the training of clinicians, the testing of AI agents and the organization of care.",
+    "url": "https://arxiv.org/abs/2612.26808v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.26529v1",
+    "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+    "authors": [
+      "Vadim Liventsev",
+      "Arseny Kravchenko",
+      "Joey Orlando",
+      "Innokentii Konstantinov",
+      "Ildar Iskhakov",
+      "Matvey Kukuy"
+    ],
+    "published": "2026-12-16",
+    "summary": "Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every new defense paper still invents its own suite. We argue that these symptoms share a single structural root: agentic security is fundamentally contextual and long-horizon, whereas the evaluation ecosystem inherited a short-horizon, decontextualized snapshot paradigm from stateless NLP moderation. An agent's safety cannot be judged from an isolated tool call, surface trace, or brief interaction; it depends jointly on organizational context (authority, explicit policy, provenance, and tool semantics) and trajectory horizon (prior reads, committed prerequisites, post-intervention recovery, and cumulative human cost). Cataloguing 150 benchmarks across ten families and eight operational axes, we find that 0/150 occupy the deployment-evidence corner. We trace recurring evaluation failures to context blindness, horizon compression, and measurement confounding, explaining why guardrail developers build bespoke suites (41/150), and outline how to use existing suites today, a four-part reporting floor, and decoupled shared environments for deployment evidence.",
+    "url": "https://arxiv.org/abs/2612.26529v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.26458v1",
+    "title": "The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions",
+    "authors": [
+      "Krysto Dagues de la Hellerie",
+      "Mokhtar Boumedyen Billami",
+      "Catherine Faron",
+      "Fabien Gandon",
+      "Pierre Monnin"
+    ],
+    "published": "2026-12-16",
+    "summary": "Memory systems have been studied across multiple domains. Psychology and cognitive neurosciences studied human memory, knowledge management surveyed and designed corporate memories for decades, and artificial intelligence research developed many types of memories including the latest agentic memory architectures. As a result, the term ''memory'' and its derivatives are now used across many domains with different, sometimes incompatible meanings, which produces confusion and misalignment in the claims, methods and results. Recent memory frameworks for AI agents either draw definitions from other fields, or provide their own interpretation of what memory is, making it difficult to compare proposals. This motivates our work on a unified thesaurus of the different forms of memory. In this paper, we bootstrap a SKOS thesaurus unifying definitions of the human, corporate and agentic memories grounded in a literature review. Such a thesaurus aims to serve as a reliable and reusable design tool to facilitate scientific communication and memory characterization of current and future memory systems.",
+    "url": "https://arxiv.org/abs/2612.26458v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.26424v1",
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "authors": [
+      "Swarat Chaudhuri",
+      "Andrew Ferraiuolo",
+      "Anton Kovsharov",
+      "Tej Chajed",
+      "Sam Schlesinger",
+      "Karn Seth",
+      "Jonathan Katz",
+      "Charles Sutton",
+      "Pushmeet Kohli"
+    ],
+    "published": "2026-12-16",
+    "summary": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key security properties of the compiled machine code of libsignal, the reference implementation of the Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000 lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.",
+    "url": "https://arxiv.org/abs/2612.26424v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.24873v1",
     "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
     "authors": [
@@ -708,156 +875,6 @@
     "published": "2026-12-10",
     "summary": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, prediction market quotes, and subsequent forecasts. We then replay selected decision points to understand how counterfactual information influences agentic behavior. Polymarket's prices achieve a lower average Brier loss (lower is better) than every agent across the five weeks, even after agents see its prices. Moreover, we learn that agents frequently fail to construct concrete search plans and execute on them--and cannot always calibrate their forecasts with new information. Interestingly, we find that agents prematurely choose to stop researching, hastily arriving at a decision. Yet requiring them to search one more time reduces their Brier loss by 0.92 points. Finally, agents exhibit large heterogeneity: Claude Opus 5.5 forecasts best but searches poorly, and pairing GPT-6 Luna's search with Opus's reading achieved a lower Brier loss than any model working alone on hard races. Although frontier AI agents fall short of collective human intelligence in forecasting electoral behavior, understanding their decisions offers an opportunity to improve them. As such, we release 121,236 forecasts and 23,465 search records at https://www.swingstatebench.com.",
     "url": "https://arxiv.org/abs/2612.17741v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.15489v1",
-    "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
-    "authors": [
-      "Thao Nguyen",
-      "Viet Nguyen",
-      "Krishna Kumar Singh",
-      "Eli Shechtman",
-      "Alexei A. Efros",
-      "Yong Jae Lee",
-      "Yuheng Li"
-    ],
-    "published": "2026-12-09",
-    "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access to downstream questions. Experiments demonstrate a 12.3% improvement in downstream question-answering scores while reducing task-agent token usage. Our results highlight the importance of learning not just what to see, but what to remember for personal AI agents.",
-    "url": "https://arxiv.org/abs/2612.15489v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.15482v1",
-    "title": "Learning to Reason over Long-Horizon Personal Visual Data",
-    "authors": [
-      "Thao Nguyen",
-      "Viet Nguyen",
-      "Krishna Kumar Singh",
-      "Eli Shechtman",
-      "Alexei A. Efros",
-      "Yong Jae Lee",
-      "Yuheng Li"
-    ],
-    "published": "2026-12-09",
-    "summary": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040 independently validated question--answer pairs guided by user-elicited needs. This benchmark reveals that long-horizon visual understanding is costly, and that the key to an effective personal AI agent is knowing how to find relevant evidence and decide when to escalate from textual memory to visual inspection. Motivated by these insights, we present camroll-agent, a trainable agent for question answering over personal photo histories. Our camroll-agent searches a hierarchy of summaries, image captions, and source images. To learn this evidence-acquisition policy, we introduce a modality-aware GRPO objective that relates textual and visual evidence use to answer quality while reweighting question groups. Our trained agent, using Qwen3.8-27B, performs on par with proprietary models, including Gemini 3.7 Flash, Claude Opus 5, and GPT 5.6 Sol.",
-    "url": "https://arxiv.org/abs/2612.15482v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.15340v1",
-    "title": "When does BDRS converge? Counterexamples and convergence theorems for matrix scaling and optimal transport",
-    "authors": [
-      "Harrison Lemley"
-    ],
-    "published": "2026-12-09",
-    "summary": "This paper builds on a recent line of research regarding the Bregman Douglas-Rachford splitting method (BDRS) introduced by Ma, Xiao, and Zhao for optimal transport by studying the question of its convergence as a matrix scaling algorithm. On the side of failure to converge, positive real matrices of shape $4\\times3$ and $3\\times4$ for which BDRS has an attracting cycle are presented, having much smaller shapes than Ma's original $36\\times6$ counterexample which is proved here to have a cycle which is a saddle. A lemma lifts these counterexamples to any shape $m\\times n$ with $m,n\\ge3$ and at least one greater than $3$, so that every such shape admits an explicit counterexample and a positive-measure set of inputs for which BDRS fails to converge. A $33\\times6$ counterexample with largest cross-ratio less than $2^{48}$, much smaller than that of Ma's counterexample, is also presented. On the side of convergence, the paper also proves convergence for all positive matrices with at most $2$ rows or at most $2$ columns, and for any positive matrix with any shape as long as its largest cross-ratio is at most $43$, improving on Ma's $7+4\\sqrt3\\approx13.93$. These results were produced by a team of four AI agents with distinct roles led by the author, followed by additional follow-up sessions to extend and finish verifying the original results, and the AI-assisted methodology is explained here in detail.",
-    "url": "https://arxiv.org/abs/2612.15340v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.15283v1",
-    "title": "AI agents write the fastest GPU molecular dynamics engine",
-    "authors": [
-      "Gianni De Fabritiis",
-      "Stefan Doerr"
-    ],
-    "published": "2026-12-09",
-    "summary": "AI coding agents can write a molecular dynamics (MD) engine that is faster than the fastest GPU code that we know of when their only constraint is to respect the physics: starting from the source of the 2009 ACEMD code, groups of up to 20 agents working in parallel wrote a GPU engine, acemd-engine, in about 49 hours of elapsed time, free to change any algorithm. A verifier that they could not modify accepted a version only if its energies and forces were at least as accurate as those of OpenMM with default settings, and if its dynamics held the temperature and conserved energy within fixed limits; twice the agents produced faster engines that passed only because the tests were too weak, and each time the remedy was a further physics test. On the tested solvated proteins at constant volume, acemd is 3.8 to 4.4 times faster than OpenMM on the same GPU and 1.22 to 1.32 times faster than OpenMM accelerated by NVIDIA's cuPotential library, within the force error of OpenMM's default particle-mesh Ewald, and relative binding free energies computed on it with the ACEMD~5 package agree with experiment as well as those of AToM-OpenMM on the CDK2 and p38 benchmarks, with an edge running 6.5 to 6.8 times faster. acemd-engine is open source under the MIT license, and anyone can direct their own agents at the GitHub repository to make it faster while still respecting the physics; the time of hand-written computational chemistry codes may be over.",
-    "url": "https://arxiv.org/abs/2612.15283v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.15270v1",
-    "title": "Verifying Distributed Systems with Self-Checking Workloads",
-    "authors": [
-      "Upamanyu Sharma",
-      "Joseph Tassarotti",
-      "M. Frans Kaashoek",
-      "Nickolai Zeldovich"
-    ],
-    "published": "2026-12-09",
-    "summary": "Formal verification can establish the correctness of a distributed system across all executions, including concurrency, crashes, and network failures. While modern LLMs can write formal proofs with little human effort, formulating the right top-level theorems for complex systems remains challenging. We propose formulating correctness theorems for distributed systems using self-checking workloads (SCWs): executable programs that drive a system with client operations and assert end-to-end correctness properties, such as linearizability, on the results. Unlike traditional formal specifications, SCWs are as easy to write and understand as end-to-end tests, yet proving that an SCW never fails guarantees correctness across all concurrent interleavings, crashes, and network failures. Holt is our framework for using AI agents to automatically construct machine-checked proofs of SCW safety for Go distributed systems. Using Holt, we verified correctness properties for nine open-source production and research systems, including linearizability of etcd's production Raft library. Proving these theorems required several code changes to the systems, some of which have since been adopted by their developers.",
-    "url": "https://arxiv.org/abs/2612.15270v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.14933v1",
-    "title": "EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis",
-    "authors": [
-      "Bo Xu",
-      "Quanhao Zhu",
-      "Rui Lin",
-      "Boling Zhu",
-      "Jiuyan Sun",
-      "Xinyu Wang",
-      "Hongfei Lin",
-      "Feng Xia"
-    ],
-    "published": "2026-12-09",
-    "summary": "Pediatric cardiovascular diseases drive high childhood mortality, which can be significantly mitigated through early echocardiography screening, with Left Ventricular Ejection Fraction (LVEF) as the key indicator. However, due to the vast differences in data characteristics and diagnostic pipeline between pediatric and adult echocardiography, existing mainly adult-specific methods cannot be directly transferred. Current end-to-end deep learning regression and vision-language foundation models function as an opaque \"black box\". They suffer from the \"regression to the mean\" phenomenon, limiting their sensitivity to severe systolic dysfunction and reducing clinical traceability. To address these challenges, we propose EchoPed-Agent, a traceable multi-agent framework tailored for pediatric echocardiography. EchoPed-Agent constructs an automated diagnostic pipeline driven by Large Language Models. It utilizes a domain-adapted Segment Anything Model 3 to extract high-precision left ventricular masks from dual-view (A4C and PSAX) videos. The system then rigorously applies the clinical gold-standard $5/6$ Area-Length method for LVEF calculation, complemented by a data-driven linear calibration to correct systematic 2D imaging biases. Finally, specialized AI agents collaboratively analyze the quantitative data and cardiac cycle curves to generate an evidence-based diagnostic report. Evaluated on the EchoNet-Pediatric dataset, EchoPed-Agent achieves state-of-the-art performance. By seamlessly integrating precise physical computation with multi-agent reasoning, this framework overcomes the regression to the mean trap, ensuring both robust diagnostic accuracy and clinical traceability.",
-    "url": "https://arxiv.org/abs/2612.14933v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.14807v1",
-    "title": "Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap",
-    "authors": [
-      "Fabio Palomba",
-      "Simone Scalabrino",
-      "Vittorio Cortellessa",
-      "Fabio Calefato",
-      "Davide Falessi",
-      "Alessandro Margara",
-      "Gemma Catolino",
-      "Dario Di Nucci",
-      "Rocco Oliveto",
-      "Daniele Di Pompeo",
-      "Michele Tucci",
-      "Luca Traini",
-      "Federico Di Menna",
-      "Marcello M. Bersani"
-    ],
-    "published": "2026-12-09",
-    "summary": "AI coding agents are changing what developers produce: instead of code, developers increasingly express intent, i.e., goals, requirements, constraints, and trade-offs that agents turn into software. Intent thus becomes the system specification, the source of oracles for judging the work of agents, the memory of why the system is as it is, and the basis for accountability. Yet it is still handled as a prompt that is lost when the session ends or, at best, as free text against which nothing is checked. Incidents in which agents destroyed production data despite a rule in their context show the cost of this intent debt. Prompt and context engineering improve how intent is phrased and persisted. However, what happens to intent after it has been expressed? We propose intent engineering, a discipline that treats intent as a first-class, versioned artifact against which the plans, code, and actions of AI agents are continuously verified and validated, under the governance of its owners. We motivate the necessity for such a discipline through a real incident and a critical analysis of the state of the art. Then, we characterize it through the intent artifact and five principles that organize its lifecycle. Finally, we derive a roadmap of seven research challenges, each framed by one open question.",
-    "url": "https://arxiv.org/abs/2612.14807v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.14793v1",
-    "title": "Community detection in AI-agent social networks: A comparative study of Moltbook",
-    "authors": [
-      "Jenan Moosa"
-    ],
-    "published": "2026-12-09",
-    "summary": "AI agents built on large language models are becoming increasingly autonomous, and a striking recent example is Moltbook, a social platform open only to such agents, where they post and interact. These interaction networks can be analysed with tools developed for human social networks, and several studies have reported communities on Moltbook. These studies, however, used different algorithms, found 5 to over 100 communities, rarely tested whether they were real, and never compared them with a large, matched human network. This study asks whether AI agents form communities the way humans do, and which algorithms can be trusted on such networks. Ten community detection algorithms were compared on two independent Moltbook networks and a human Bluesky network covering the same 30 days. Communities were tested against chance, for stability and for accuracy, and compared with stochastic block models. The results revealed that AI agents formed communities beyond chance, but the signal was weak: on the main network, degree-preserving randomisations reached about two-thirds of the observed modularity, and the communities changed with the random seed, edge removals, the resolution and time, reflecting a hub-dominated organisation that block models described better than communities. At equal density, the human network had a community signal 1.7 times stronger and 1.6 times more stable, consistent with agents responding to popular content rather than forming relationships. Leiden was the most accurate algorithm, though only partly so, and label propagation the least. Claims about AI-agent communities therefore require null models and stability checks.",
-    "url": "https://arxiv.org/abs/2612.14793v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.14735v1",
-    "title": "Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction",
-    "authors": [
-      "Leon Witt",
-      "Lucy Klinger"
-    ],
-    "published": "2026-12-09",
-    "summary": "Governing large AI swarms requires rewarding useful computation without verifying every answer. Multi-task peer prediction offers a route by paying agents from relationships among answers across tasks. To our knowledge, we provide the first empirical study of controllers choosing provider-supplied LLM reasoning settings under these payments. We model a game where utility is reward times peer score minus token cost and evaluate six models. A five-run online comparison finds no clear accuracy advantage over raw-agreement or flat payments. In a symmetric signal model, large rewards sustain maximum-effort equilibria in which agents systematically merge distinct answers.",
-    "url": "https://arxiv.org/abs/2612.14735v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.14701v1",
-    "title": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
-    "authors": [
-      "Yuanchun Zhou",
-      "Hengshu Zhu",
-      "Hao Wang",
-      "Qingqing Long"
-    ],
-    "published": "2026-12-09",
-    "summary": "Next-generation artificial intelligence (AI) is evolving from LLM-based applications toward agentic AI systems with autonomous perception, planning, decision-making, and execution capabilities. Meanwhile, the service of scientific data sharing is shifting from \"whether scientists can find and access data\" to \"whether they can use those data effectively to make new scientific discoveries\". Based on this background, the concept of AI-ready scientific data has emerged, aiming to address the key question of how AI models can use scientific data. In the agentic AI era, AI for Science (AI4S) applications further require scientific data to be autonomously discovered, understood, evaluated and traced by AI agents. This paper proposes the new concept of agent-ready scientific data and develops the PACT principles as its basic requirements. It further puts forward a new agent-ready scientific data sharing service design based on scientific data skills. Finally, this paper suggests that China should promote the formulation of standards for scientific data skills and the development of a corresponding global sharing platform, so as to build the scientific data infrastructure and governance system for open science in the agentic AI era.",
-    "url": "https://arxiv.org/abs/2612.14701v1",
     "source": "arXiv"
   }
 ]
