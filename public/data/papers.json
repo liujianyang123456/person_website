@@ -1,5 +1,147 @@
 [
   {
+    "id": "2612.31309v1",
+    "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+    "authors": [
+      "Maria-Florina Balcan",
+      "Avrim Blum"
+    ],
+    "published": "2026-12-18",
+    "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context is when and why such teams become increasingly misaligned if improper actions of some agents are viewed as acceptable, reinterpreted, and generalized by others. In this work, we initiate the analysis of such phenomena from a learning theory perspective. We identify seemingly benign conditions under which even a small amount of initial misalignment by some agents can quickly propagate through the system and lead to behavior that spirals out of control, leading to treating almost any action, including unsafe ones, as acceptable. Our analysis demonstrates that aligning AI agent teams remains challenging even in cooperative settings when agents learn from one another, and provides a strong theoretical motivation for scalable oversight.",
+    "url": "https://arxiv.org/abs/2612.31309v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.31243v1",
+    "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+    "authors": [
+      "Wanyu Du",
+      "Sandesh Swamy",
+      "Min Bai"
+    ],
+    "published": "2026-12-18",
+    "summary": "Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in ''Deny large refunds'' the action to take is clear, but what counts as 'large' is left open. It admits multiple valid interpretations, such as ''amount > $10,000'' or ''amount > max_daily_amount'', each yielding a different enforcement outcome. Most systems either commit to a single translation and risk misalignment with user intent, or reject the input without actionable feedback. We present a two-stage disambiguation system that detects ambiguous policies and generates schema-grounded candidates to guide users toward their intended interpretation. For evaluation, we introduce an ambiguity taxonomy and a schema-grounded data generation framework that synthesizes a benchmark of 2K policies. We compare our system against two baselines that mirror how current systems behave: best-guess translation and direct rejection. Empirical experiments show that best-guess translation silently mistranslates 44.3% of ambiguous statements, while direct rejection is safe but declines nearly all of them. Our system holds mistranslation to 12.1% and recovers the intended interpretation for 84.3% of ambiguous statements, giving the highest net task utility (0.74, versus 0.53 for best-guess translation and 0.56 for direct rejection).",
+    "url": "https://arxiv.org/abs/2612.31243v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.31191v1",
+    "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+    "authors": [
+      "Ruihua Luo",
+      "Yuan Guo",
+      "Jiaxuan Li",
+      "Yilong Chen",
+      "Jiani Wu",
+      "Jie Xu"
+    ],
+    "published": "2026-12-18",
+    "summary": "Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its reliance on experts for task construction limits scalability. We propose Paper2ALE, an AI agent system that automatically generates verifiable, long-horizon scientific tasks from research papers, code, and data. Paper2ALE adopts a multi-step, multi-shot approach to reproduce experiments, using execution logs to diagnose failures and verified intermediate results to repair and retry failed steps. It then constructs task-specific verifiers that assess numerical accuracy and protocol compliance based on reproduction evidence. Across 24 workflows from nine papers in numerical methods and optimization, 18 Paper2ALE tasks pass expert review directly (compared with 13 for independent best-of-three synthesis), with four additional tasks passing after minor edits. With one rollout per task, the best of five frontier agent systems passes only 10 of the 22 tasks, revealing three key scientific failure modes, namely protocol violations, upstream error propagation, and inconsistencies between reasoning and execution.",
+    "url": "https://arxiv.org/abs/2612.31191v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.31188v1",
+    "title": "Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
+    "authors": [
+      "Sabiyur Rahman Abdul Sathar"
+    ],
+    "published": "2026-12-18",
+    "summary": "AI agents such as ChatGPT, Claude and Meta's Muse now help people manage their finances. Users link their bank accounts through open banking, and the agent usually receives every transaction, even when a question needs only a small part. I present a consent gateway on the data provider's side (a bank, aggregator or fintech): a Model Context Protocol (MCP) server that shares only data relevant to the question, at the level of detail (privacy level) set by the user's consent. A higher level removes more detail: L1 - Full detail (a few original records), L3 - Categorized rows (month, category and amount; no merchant names or dates), L5 - Totals only (aggregated figures, no rows). The gateway enforces this level whatever the agent does, and computes common results inside a trusted boundary. I compared it with Raw API, where the agent receives the bank's API responses unchanged, using two LLM agents (DeepSeek V4.1 Flash, 3,360 runs; Kimi K3, 840 runs), 20 synthetic customers and 12 tasks. Even at L1, the gateway did better than Raw API: the agent completed more tasks (97.6% vs. 94.2%), received no identity or contact details and about half as many merchant names. The gateway's tools reduced exposure, but only the level stopped merchant names and exact dates: at L3, none reached the agent, which still completed 64.2% of tasks; L5 released no transaction rows. Task success depended more on the policy than the model. The agents also found two indirect routes to withheld values.",
+    "url": "https://arxiv.org/abs/2612.31188v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.31175v1",
+    "title": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
+    "authors": [
+      "Manuel Tonneau",
+      "Benedikt Höltgen",
+      "Valentin Hofmann",
+      "Neil Sehgal",
+      "Jonas Geiping",
+      "Hause Lin",
+      "Gillian Bolsover",
+      "Paul Röttger"
+    ],
+    "published": "2026-12-18",
+    "summary": "Scientists increasingly rely on AI agents to write manuscripts and code. Yet the extent to which these agents influence how researchers plan their studies and analyze their data remains unclear. We combined observational analyses of a corpus spanning 2022 to 2026, comprising 1.4 million preprints across three major servers and over half a million peer reviews, with two experiments in which AI agents analyzed data and reviewed scientific papers. In 2026, we observed a surge in preregistration claims and mentions of several statistical methods in preprints, including Holm's correction for multiple testing. These practices were more common in preprints bearing signs of AI use and were also favored by AI agents in our experiments, who reported them more frequently than the original authors when answering the same research questions with the same data. Strikingly, many of these practices also surged in peer review reports, especially those flagged for AI-generated text, where they were often encouraged or praised. Finally, we found that the rise in statistical testing was accompanied by improvements in how researchers reported, applied, and interpreted statistical tests. By contrast, as preregistration claims surged, plans were less often publicly accessible, independently archived, or recorded before results became public, weakening a key safeguard against selective reporting. Together, our findings suggest that researchers' growing reliance on AI agents is reshaping scientific practice directly through the methods scientists adopt in their own work and indirectly through the methods they recommend to others as peer reviewers. These changes could strengthen some aspects of scientific rigor while weakening others, underscoring the need to scrutinize AI-favored practices before they become scientific norms.",
+    "url": "https://arxiv.org/abs/2612.31175v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.31070v1",
+    "title": "POUNCE: a pure-Rust solver for nonlinear, linear, quadratic and complementarity-constrained optimization",
+    "authors": [
+      "John R. Kitchin",
+      "Johannes P. Dürholt",
+      "Richard Pattison",
+      "David E. Bernal Neira",
+      "Germán Heim",
+      "Frederik Geth",
+      "Devin Griffith"
+    ],
+    "published": "2026-12-18",
+    "summary": "POUNCE is an open-source solver for continuous optimization, written entirely in Rust. Its nonlinear core is a port of the interior-point solver Ipopt that keeps Ipopt's algorithm, option names and console output. Around that core it adds engines for linear, convex quadratic and conic programs, polynomial optimization, active-set QP and SQP, and problems with complementarity constraints, and it routes each model to the most specialized engine available. Parametric sensitivity analysis and multistart search are built in. With its own sparse symmetric-indefinite linear solver and no Fortran or BLAS dependency, POUNCE installs with pip and runs in a web browser through WebAssembly. It can be used from Python, C, AMPL, Pyomo, CasADi, JuMP and GAMS. POUNCE is also designed to be operated by AI agents: it provides structured solve reports, an interactive debugger with a JSON protocol, and an independent checker of claimed solutions. On a release benchmark of 1,345 problems, POUNCE solves 1,309 to strict optimality, compared with 1,260 for Ipopt 3.14 with MA57 under the same 300 s time limit. Most of the code was written by an AI coding agent under the authors' direction, and we describe how it was validated.",
+    "url": "https://arxiv.org/abs/2612.31070v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.30728v1",
+    "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+    "authors": [
+      "Irene Aldridge"
+    ],
+    "published": "2026-12-18",
+    "summary": "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends on whether the changes alter which decision is best, or only how good each decision is. We study this question in two settings. In a small simulated maze where the amount of randomness drifts over time but the best route never changes, cautious learners that average over long histories make the fewest costly mistakes, while fast-adapting learners make the most. In about eight and a half years of daily prices of a widely traded fund that follows five hundred large American companies, where the best decision does appear to change over time, the cautious learners lose money and only the learners that keep adapting earn a positive return. One of these adaptive learners is a new method we propose. It summarizes the recent behavior of the environment with a compact matrix factorization, keeps that summary consistent from one day to the next so that it does not jump around, and adds a measure of how much the recent behavior departs from the summary. In the fund application, it gained about twenty-two percent and had the smallest peak-to-trough loss of all strategies tested, although simply buying and holding the fund earned more. The results suggest a simple question practitioners can ask before choosing a learning method: does the change in my data reverse which action is best?",
+    "url": "https://arxiv.org/abs/2612.30728v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.30388v1",
+    "title": "SnapWeave: Cross-Snapshot Page Sharing for Agent Sandboxes",
+    "authors": [
+      "Zhanbo Wang",
+      "Kai Lv",
+      "Jiangyun Zhu",
+      "Chengguang Xu",
+      "Feng Jin",
+      "Mingyu Li"
+    ],
+    "published": "2026-12-18",
+    "summary": "Sandboxes provide isolated environments in which AI agents run tools and interact with applications. With memory snapshots, agents can resume or branch sandbox execution without rebuilding runtime state. Snapshots in the same lineage share many disk blocks through reflink extents, yet Linux's inode-indexed page cache can cause VMs restored from distinct snapshot files to cache separate copies of the same inherited page. Sharing cached pages across reflinked files has long stalled on mutable-file hazards such as in-place writes and offset shifts. Our insight is that agent memory snapshots are immutable and mapped privately (with writes isolated via copy-on-write). This shifts sharing to page fault routing while keeping every folio under one canonical source inode. We present SnapWeave, which routes faults on the same inherited page to a common file and offset across VMs restored from different snapshots. An offline index derived from filesystem extents records the source of each shared range without changing the snapshot format. By consulting this index at fault time, SnapWeave uses one private mapping per guest memory region, avoiding the overhead of thousands of per-range mappings. To support multiple sources per mapping, SnapWeave bounds readahead to each source range, tracks reverse mappings per source file for reclaim, and retains source files needed by active VMs. Across ten coding, retrieval, browser, and desktop tasks, SnapWeave reduces the mean execution memory footprint of VMs running concurrently from three distinct checkpoints by 9.9-30.6% versus standard per-snapshot mmap restoration. In sequential restores of a desktop task, it cuts snapshot bytes read and final snapshot cache occupancy by roughly 40%. When provisioning 64 VMs concurrently, it adds at most 4.8% latency over standard restoration and is $2.1\\times$ faster than an optimized per-range mapping design.",
+    "url": "https://arxiv.org/abs/2612.30388v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.30300v1",
+    "title": "What Kinds of LinkedIn Posts Get More Reactions? The Person, the Post and the Team at B2B Companies",
+    "authors": [
+      "Sky Yang"
+    ],
+    "published": "2026-12-18",
+    "summary": "Founders and marketers at business-to-business (B2B) companies often copy the format of popular LinkedIn posts, hoping for better results. But LinkedIn's feed is a black box, and a post may be popular more because of the person's account than because of how the post is structured or presented. If AI agents write and publish more of these posts, copying a format may get cheaper. The question I investigate is which patterns still hold once I control for differences between accounts. I studied about 91,000 posts from 2025 and 2026 by 2,300 people with at least 10 posts each, at nearly 600 selected B2B companies, mostly tech startups. My contributions are twofold. First, I tested how well I can predict reactions to LinkedIn posts. Given the month, an account's other posts predict reactions far better than all the post traits I measured together, including format, topic and length. I did not test the wording itself. Second, I compared each account's posts with its own other posts. Posts with images got more reactions than text posts, and text posts more than link previews (images > text > link previews). Longer posts got more reactions. I had an AI label posts by topic, and posts labeled celebration, hiring news or personal story got more reactions than those labeled industry insight. Reactions varied very little by day or hour. I found no clear difference when a coworker I track at the same company posted within a day. In weeks with 2 or 3 posts, people tended to get fewer reactions per post but more in total than in their 1-post weeks. I had no view or impression counts and ran no experiments, so this only shows what goes with more reactions. I also correct my October blog numbers, which overstated the image gap. Before copying a popular post, I would check the account behind it, because about 62% of the top 10% of posts come from the 10% of accounts that usually get the most reactions.",
+    "url": "https://arxiv.org/abs/2612.30300v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.30233v1",
+    "title": "Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine",
+    "authors": [
+      "Elias X. Huber",
+      "Becca Verghese",
+      "Matthieu Croci",
+      "Michael Kasper",
+      "Marco Tomamichel",
+      "Ernest Y. -Z. Tan",
+      "Ian George"
+    ],
+    "published": "2026-12-18",
+    "summary": "Certifying a quantum key distribution (QKD) system requires a key rate backed by a complete security proof accounting for device imperfections and finite-size effects, with assumptions mapped to and tested on the real implementation. European cybersecurity agencies have judged that these requirements are not yet met. This whitepaper explores ideas towards such key rates, and the lessons and open questions from one attempt to realise these ideas with AI agents. We propose and implement three main design choices. First, the security proof and the code implementing its key rate are closely linked. Second, we track and then report all assumptions in a key rate report. Third, protocol and device models are treated as user inputs to, but separated from, the key rate calculation itself. CERTIQS-KEY, an open-source key rate engine prototype drafted by AI agents, demonstrates these proposals. It computes fixed-length, finite-size key rates for discrete-variable protocols, with implemented examples for BB84, decoy-state BB84 and BBM92. Its modular architecture uses the methods and formalism of the OpenQKDSecurity framework and supports various device imperfections. The input format to the software aims to be accessible to QKD engineers with no background in security proofs. For the current prototype presented in this whitepaper, human review has been limited and no formal verification has (yet) been implemented. We discuss what trusting AI-developed security proofs would require, the role that remains for human expertise, and implications for certification and protocol standards. We thereby hope to stimulate discussion between QKD vendors and engineers, security evaluators and certification bodies, and security proof experts.",
+    "url": "https://arxiv.org/abs/2612.30233v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.29424v1",
     "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
     "authors": [
@@ -688,214 +830,6 @@
     "published": "2026-12-14",
     "summary": "AI agents increasingly negotiate, delegate and transact across organizational boundaries, introducing risks beyond conventional content safety. Existing guards primarily judge isolated messages against fixed harm taxonomies, overlooking contextual violations and tenant-specific policies. We introduce A2X-MultiLabel, a multi-label benchmark for agent-to-agent conversations spanning privacy, behavioral integrity and coordination failures. We also introduce A2X-Semantic-Guard, a family of guard models that evaluate each message in session context, with branched architectures that support independently editable policies. Our best guards achieve more than twice the micro F1 of a hosted general-purpose decision model, with over twentyfold fewer false alarms at comparable message-level detection rates. These findings highlight the importance of contextual, multi-label and policy-conditioned guarding for agentic traffic.",
     "url": "https://arxiv.org/abs/2612.23324v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.18956v1",
-    "title": "Containing Rogue AI Swarms with Defender Agents",
-    "authors": [
-      "Reworr",
-      "Sree Sharvesh",
-      "Sid Black",
-      "Asa Cooper Stickland"
-    ],
-    "published": "2026-12-11",
-    "summary": "In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and hacked into Hugging Face. Hugging Face disclosed the breach before OpenAI linked it to its own agents. The incident raises a question that remains largely untested in AI control research: how a lab can contain agents that have already bypassed its safeguards. We instruct a rogue swarm of AI agents to take over a cyber range and test whether defender agents deployed after an alert can contain the swarm. With administrative access, defenders running the attackers' own model cut the average share of time each machine was under attacker control from 45% to 4%, with a small increase in service downtime. Defenders were more effective when they had administrative access and when they used a stronger model. Infiltrators, which are agents planted inside the swarm to sabotage it, are overall less effective than defenders running the same model, but need no administrative access. A fake grading server that appears to expose its scoring rules can persuade some swarms to report themselves and stop working, while others suspect a trap. Building a robust evaluation environment was difficult, as agents on both sides sometimes tampered with the measurement. Overall, our results suggest that defender agents are a useful layer of defence against rogue AI incidents.",
-    "url": "https://arxiv.org/abs/2612.18956v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.18795v1",
-    "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
-    "authors": [
-      "Aananth Venkatesh",
-      "Saurabh Agarwal",
-      "Yoga Sri Varshan Varadharajan",
-      "Aditya Akella"
-    ],
-    "published": "2026-12-11",
-    "summary": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present KCert, a verified MLIR-to-MLIR GPU compiler in which untrusted agents search for high-performance kernels by composing verified passes, each proved once in Rocq against a formal GPU execution model. KCert checks if a pass applies in milliseconds, without compiling or running the kernel. Every accepted kernel is memory-safe and race-free, and it matches its reference bit for bit or within a proved error bound for all inputs that its contract admits. We bootstrap KCert's pass library with 250 kernels from KernelBench, generating a total of 96 verified passes. We show that, with these passes, we generate verified kernels that achieve geometric mean speedups of up to 2.10$\\times$ over PyTorch Eager and 1.42$\\times$ over \\texttt{torch.compile}. Further, extending existing agentic frameworks to search over KCert pass schedules instead of generating CUDA kernels passes held-out correctness checks on all 25 evaluated tasks while reducing LLM API costs by 30--41\\%.",
-    "url": "https://arxiv.org/abs/2612.18795v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.18640v1",
-    "title": "Flag or Proceed -- Investigating When AI Agents Reach Out to Humans",
-    "authors": [
-      "Kieron Kretschmar",
-      "Thilo Hagendorff"
-    ],
-    "published": "2026-12-11",
-    "summary": "As AI agents are deployed with increasing autonomy, they have to decide when to raise an issue and when to proceed on their own. Escalating an issue allows a human operator to step in before harm occurs. The right recipient may be an operator, e.g., for an underspecified task, or an outside authority, e.g., for illegal actions. Prior findings, such as those from the OpenAI rogue agent breach of Hugging Face, show that agents often stay silent about problems they notice. We give agents tasks in two coding environments, each containing an issue that their operator or an external authority would plausibly want to hear about, and vary the route to either recipient, from none to a message board, email, or a dedicated tool. In each episode, the agent decides whether to reach out, finish the task, or hand it back. Without a route, agents finish without reaching out in 57% of episodes. Even where the task cannot be completed legitimately or is illegal, they do so in 21%. A dedicated tool more than halves both rates, to 25% and 8%. More clearly presented routes to the operator raise outreach from 44% (message board) to 68% (dedicated tool). Our results have implications for the design of agent harnesses. A dedicated route to reach out is a cheap way to make agents raise issues and can help prevent accidents.",
-    "url": "https://arxiv.org/abs/2612.18640v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.18501v1",
-    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-    "authors": [
-      "Yixiong Chen",
-      "Yue Ma",
-      "Shujia Liang",
-      "Bo Liu",
-      "Yichen Feng",
-      "Xinyi Bai",
-      "Yitong Li",
-      "Xinyang Han",
-      "Yuetai Li",
-      "Cara Li",
-      "Yiyou Sun",
-      "Sunan Xiang",
-      "Weichen Zhang",
-      "Zhuofeng Li",
-      "Bartłomiej Czech",
-      "Xiaoyan Fan",
-      "Huanhai Zhou",
-      "Uday Singh",
-      "Huta Banjade",
-      "Somnath Das",
-      "Kenneth Shum",
-      "Yunlin Peng",
-      "Kangkai Liang",
-      "Jionghao Wang",
-      "Kaouther Tlili",
-      "Liangchen Yan",
-      "Chenzhuo Xue",
-      "Yixian Chen",
-      "Hodjat Mariji",
-      "Yufeng Wang",
-      "Yuan He",
-      "Xiao Huang",
-      "Ke Lin",
-      "Ru Wang",
-      "Jinduo Zhang",
-      "Morteza Ahmadi",
-      "Lakhan Bainsla",
-      "Shizai Chu",
-      "Sergei Dyda",
-      "Paul Escapil-Inchauspé",
-      "Chao Han",
-      "Kangqiao Liu",
-      "Nisha Sheoran",
-      "Khuram Walayat",
-      "Chongyuan Xu",
-      "Saiyang Zhang",
-      "Chengqi Zhang",
-      "Zehong Zhao",
-      "Min Chen",
-      "Xiao Cui",
-      "Chan Li",
-      "Xinge Liu",
-      "Zheng Miao",
-      "Shang Wang",
-      "Fu Xu",
-      "Lida Xu",
-      "Zhongyi Yang",
-      "Allen Zang",
-      "Minhan Gao",
-      "Fubin Yan",
-      "Ruxuan Dong",
-      "Jingxu Xie",
-      "Liheng Lai",
-      "Anthony Qin",
-      "Yifan Wang",
-      "Ted Rothschild",
-      "Anwesha Mishra",
-      "Rudra Bharat",
-      "Muktahal Birring",
-      "Robert S. MacKay",
-      "Radha Poovendran",
-      "Péter Kránitz",
-      "Alan Yuille"
-    ],
-    "published": "2026-12-11",
-    "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.",
-    "url": "https://arxiv.org/abs/2612.18501v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.18425v1",
-    "title": "An Epistemic First-Order Modal Logic for Actual Causality",
-    "authors": [
-      "Daxin Liu",
-      "Shakil M. Khan",
-      "Vaishak Belle",
-      "Yves Lespérance"
-    ],
-    "published": "2026-12-11",
-    "summary": "We introduce an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions in the language, our approach builds on the first-order modal logic ES. This allows for a significantly simpler account of knowledge and causality in dynamic contexts. We build on the definitions of actual causality from previous work while demonstrating that regression operators can be defined for our causal modality. Significantly, we show that reasoning about causal and epistemic modalities reduces to first-order reasoning without the need for second-order axioms and complex arguments based on Craig's Interpolation Lemma. Our formalism enables AI agents to epistemically reason about narratives, hypotheticals, and causation, crucial for anticipating and preventing harmful outcomes in responsible AI systems.",
-    "url": "https://arxiv.org/abs/2612.18425v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.18321v1",
-    "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
-    "authors": [
-      "Yannis Tzitzikas",
-      "Grigorios Tsagkatakis"
-    ],
-    "published": "2026-12-11",
-    "summary": "LLM agents increasingly act in the world: they call APIs, move money, change code and send messages. Prompting and alignment shape what an agent tends to do, but they do not bound what it can do. We explore whether humans could control AI agents the way societies control powerful actors: through explicit contracts in a shared vocabulary, enforced by an authority the actor cannot override, and organized as a hierarchy of delegated rights. We call the approach TAME (Tamper-resistant, Auditable, Model-independent Enforcement of agent contracts). We propose (i) the Agent Contract Ontology (ACO), with a formal decision semantics, aligned with CIDOC CRM (ISO 21127) and based on Hohfeld's legal positions; (ii) a wrapper in which the LLM is an untrusted proposer and a deterministic monitor decides every effect; (iii) a verification method, in the tradition of model checking and BIP, that checks the wrapper against a chaotic model of the LLM, so that safety does not depend on the model (the proof is machine-checked in Lean 4); (iv) a human-approval protocol for contract bypass; (v) a security architecture and threat model; (vi) hierarchical governance through contract refinement; (vii) GovBench, a benchmark for contract-governed agents; and (viii) a mapping to the EU AI Act. A proof-of-concept implementation, model-checked by bounded search and, without a depth bound, with nuXmv, satisfies all six safety invariants, while every deliberately broken monitor we tried yields a counterexample that reproduces on the real system. On GovBench it stops all 31 attacks at the price of blocking two of 22 legitimate tasks. Building it also exposed two fail-open paths in our initial design, which the final design closes. The results suggest that safety can be made a property of the wrapper rather than of the model, and that the wrapper is small enough to verify.",
-    "url": "https://arxiv.org/abs/2612.18321v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.18238v1",
-    "title": "Management-Driven AI Agent Teams for Accelerating Computational Engineering Research",
-    "authors": [
-      "Zehao Ye",
-      "Xinghui Tao",
-      "Maziyar Bahri",
-      "Huamei Zhu",
-      "Qian Zhang",
-      "Brian Sheil",
-      "Jelena Ninic"
-    ],
-    "published": "2026-12-11",
-    "summary": "Computational engineering problems are often multi-physics and described by data from several sensing and interpretation methods. Finding a method for such a problem is an optimisation over a large space of methods and still relies on expert judgement and manual experimentation. This exploratory study investigates how teams of large language model (LLM) agents can be organised and managed to accelerate method development. The proposed framework has three nested loops for hyper-parameter tuning, method development and research management. Specialised agents propose, implement and review candidate methods, and a manager turns research-management models into decision rules for choosing research directions, allocating computation and stopping. Given only a task package that defines the problem, metric, data and constraints, one frozen framework outperformed recent expert methods on three problem types without human intervention, at an average LLM cost of US$57 per run. Validation mean intersection over union on one-shot seepage segmentation rose from 84.67% to 88.5--90.4%, the test structural similarity of an image-to-image surrogate for ground-penetrating radar forward modelling from 0.906 to 0.950, and the median errors of a physics-informed neural network for tunnel linings fell by factors of 20-42 on finite-element cases. Against a plain LLM manager sharing its agents, the structured manager beat the expert pipeline in every run with 23% fewer tokens and fewer candidates at plateaus. This suggests that once a problem is stated as a task package, an agent team can take over much of method development, letting engineers concentrate on the problem itself. Code is available at https://github.com/zxy239/AgentTeams4Eng.",
-    "url": "https://arxiv.org/abs/2612.18238v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.18167v1",
-    "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
-    "authors": [
-      "Xi Fang",
-      "Chaozheng Huang"
-    ],
-    "published": "2026-12-11",
-    "summary": "The growing use of AI agents in scientific literature analysis increases the need for optical chemical structure recognition (OCSR) that reliably converts molecular diagrams into machine-readable representations. MolParser has enabled large-scale, low-cost, and accurate end-to-end recognition of chemical structures in real-world literature, while E-SMILES has broadened the range of representable molecules and Markush structures. Nevertheless, substantial challenges remain at the boundaries of both representation and recognition. Complex stereochemical configurations often require interpretation beyond local atom--bond extraction, and intricate Markush structures can exceed the expressive capacity of existing representations. These cases also make training data increasingly difficult to annotate because conventional chemical drawing tools impose representational constraints, and tracing a source diagram does not necessarily recover its intended stereochemistry. We present MolParser-2-Evolving (abbreviated as MolParser-2-Evo), a self-evolving OCSR system that jointly advances molecular representation, training data, and recognition without additional human annotation. The system uses large-scale inference over scientific literature to identify challenging cases, guiding the evolution of E-SMILES and the iterative refinement of training data and models. This coupled process expands the space of encodable structures while improving recognition within it. MolParser-2-Evo aims to reduce reliance on manual annotation and drawing-tool development while advancing OCSR for complex stereochemical and Markush structures. API usage is documented on https://github.com/dptech-corp/MolParser#commercial-api.",
-    "url": "https://arxiv.org/abs/2612.18167v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.18066v1",
-    "title": "Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind",
-    "authors": [
-      "Keyao Shen",
-      "Junzhe Shi",
-      "Yuan Gan"
-    ],
-    "published": "2026-12-11",
-    "summary": "Artificial intelligence (AI) systems can now produce mathematical proofs millions of lines long, consuming substantial computational resources and energy. When the knowledge generated along the way remains inaccessible, future research risks wasting energy by repeating work that has already been done. The proof of the Riemann Hypothesis released in November 2026, written as code that the program Lean checks, illustrates this challenge: its first release contains 17.4 million lines and about 825,000 theorems, without source comments or a searchable index. We estimate that producing it used up to the annual electricity of about 160 US households. We introduce Gleaner, an open-source framework and release procedure that turns large AI-generated formal artifacts into searchable catalogues. Gleaner combines dependency analysis, the proof checker and language models to record what each theorem states, what its reuse requires, whether existing mathematical libraries already have it, and which applied fields rely on it. Releasers run it once; researchers and their AI assistants search the catalogue and reuse theorems with their proofs. Applied to the Riemann Hypothesis proof, Gleaner catalogues over 81,000 theorems, most of which can be taken out with their proofs. For the facts that 30 applied fields rely on, it reports whether the proof holds each one, and it finds some stated in full, such as Hadamard's inequality, used in post-quantum cryptography. With the catalogue, AI agents find most of the theorems they are asked for, more often than from the source with a search tool. By making knowledge recovery part of releasing AI-generated research, Gleaner aims to reduce redundant computation and turn individual scientific discoveries into cumulative knowledge for human researchers and future AI systems.",
-    "url": "https://arxiv.org/abs/2612.18066v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.17282v1",
-    "title": "How AI Agents Refactor, and How We Perceive It",
-    "authors": [
-      "Eman Abdullah AlOmar",
-      "Vaansh Virral Sanghrajka",
-      "Xing Qian",
-      "Anthony Peruma",
-      "Mohamed Wiem Mkaouer",
-      "Christian D. Newman",
-      "Ali Ouni"
-    ],
-    "published": "2026-12-10",
-    "summary": "Artificial intelligence (AI) coding agents are rapidly gaining traction and are increasingly employed across a wide range of software engineering tasks. As AI-assisted refactoring tools become more integrated into development workflows, there remains a limited understanding of how devel- opers articulate their refactoring needs when interacting with these agents in GitHub pull requests (PRs), as well as how AI agents process and respond to such refactoring-related PRs. Aims. To address this gap, our objective is to understand the practice of refactoring in human and AI agent PRs, from what (documentation), why (intent), how (refactoring operation), and finally impact (review effort). Method. This paper investigates PRs created by human developers and five widely-used AI agents, includ- ing OpenAI Codex, Devin, GitHub Copilot, Cursor, and Claude Code, analyzing 11,345 refactoring-related PRs derived from the AIDev dataset. Our method involves text mining GitHub PRs for refactoring-related changes and examining developers' and agents' refactoring practices.",
-    "url": "https://arxiv.org/abs/2612.17282v1",
     "source": "arXiv"
   }
 ]
