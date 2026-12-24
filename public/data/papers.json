@@ -1,5 +1,195 @@
 [
   {
+    "id": "2612.39766v1",
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "authors": [
+      "Yuxuan Zhang",
+      "Yiwen Xie",
+      "Haoxiang Cao",
+      "Shaoyong Li",
+      "Hao Zhang",
+      "Dingjie Song",
+      "Junwen Miao",
+      "Tianlin Qu",
+      "Xinyang Bai",
+      "Yuxuan Wu",
+      "Jiarong Liang",
+      "Songcheng Cai",
+      "Qiulin Shang",
+      "Qiqi Lin",
+      "Rui-Jie Zhu",
+      "Cong Wei",
+      "Ruoxi Ning",
+      "Ziyang Wu",
+      "Yubo Wang",
+      "Cheng Luo",
+      "Haowen Xue",
+      "Yanfu Chen",
+      "Yulin Qiu",
+      "Liya Zhu",
+      "Zonglin Wu",
+      "Yipeng Zhu",
+      "Xinrui Qin",
+      "Xiangchao Chen",
+      "Zelin Zhao",
+      "Zining Huang",
+      "Yueyang Wang",
+      "Zehao Jin",
+      "Wenlong Deng",
+      "Jingyuan Zhang",
+      "Mingyang Gao",
+      "Jingzhe Ding",
+      "Xingwei Qu",
+      "Jiajun Shi",
+      "Keming Wu",
+      "Ziyan Jiang",
+      "Weicheng Gu",
+      "Xian Wu",
+      "Xueguang Ma",
+      "Wentao Ma",
+      "Yi Lu",
+      "Yuyu Zhang",
+      "Jimmy Lin",
+      "Haodong Duan",
+      "Rui Meng",
+      "Ge Zhang",
+      "Dongfu Jiang",
+      "Wenhu Chen",
+      "Ping Nie",
+      "Shen Yan",
+      "Kelsey R. Allen"
+    ],
+    "published": "2026-12-23",
+    "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
+    "url": "https://arxiv.org/abs/2612.39766v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.39749v1",
+    "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+    "authors": [
+      "Shang Li",
+      "Muheng Li",
+      "Mohan Jiang",
+      "Dequan Wang",
+      "Wenlong Mou"
+    ],
+    "published": "2026-12-23",
+    "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9,000 versus 18,000), our double-precision energy was 3.333 mHa (2.09 kcal/mol) below the previous best. For two spin configurations, the basis reached the energies of published localized orbitals at 3.0-4.5 times smaller D, or 1-4% of the operations per pass under cubic scaling. At D = 2,800, energies fell below published D = 5,000 values for all 35 starting configurations, with additional screening for two.",
+    "url": "https://arxiv.org/abs/2612.39749v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.39567v1",
+    "title": "Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions",
+    "authors": [
+      "Nam Huynh",
+      "Samiul Mushfik",
+      "Egawati Panjei",
+      "Sanjana Mudduluru",
+      "Jie Cao",
+      "Sean Mackay",
+      "Sridhar Radhakrishnan",
+      "Ze Shi Li"
+    ],
+    "published": "2026-12-23",
+    "summary": "Developers and artificial intelligence (AI) coding agents can edit the same code several times before a commit. Edits made between commits may never enter Git's history, and the prompts and decisions behind them can be lost. We present Vibe-It, a Visual Studio Code extension that keeps this history. Vibe-It automatically attributes an edit to an AI agent only when replaying a recorded agent operation reproduces the edit exactly. It then tracks the attributed text through later edits. A partly attributed line is labeled a possible human--AI mix, and its unattributed text is not credited to anyone. When later edits replace attributed text, a separate journal keeps the matched operation. Developers can also link a decision to the code it concerns and record a review of that code. If the code changes, Vibe-It marks the review as outdated and leaves the decision out of the context it prepares for the next agent task. Selected records can be shared through Git notes or as a GitHub pull-request summary. We describe the design and implementation of Vibe-It 0.9.5.",
+    "url": "https://arxiv.org/abs/2612.39567v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.39205v1",
+    "title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+    "authors": [
+      "Nicholas Chen"
+    ],
+    "published": "2026-12-23",
+    "summary": "AI agents increasingly propose scientific experiments, and scientists often decide which ones to pursue before outcomes are available. One criterion for delegating this review to a model is whether it agrees with a scientist as often as two independent reviews by that scientist agree with each other. We show that this criterion can certify a worse decision rule while rejecting a perfectly accurate one. We study a reviewer who sometimes correctly identifies whether an experiment would produce a hit in the assay and otherwise judges by plausibility. When careful review occurs less than half the time and plausibility sometimes disagrees with the outcome, the optimal predictor of approvals passes despite having lower balanced accuracy than a single review, while a model that predicts every outcome correctly fails. If reviews are independent and careful review is error-free with a constant rate below one half, four reviews per proposal identify the population hit rate without assays, whereas three do not. Recording the initial plausibility judgment reduces this requirement to two. In retrospective simulations on four genome-wide CRISPR screens, agents trained on approvals reach higher overall hit rates, but the fraction of their proposals that are hits outside a predefined set of plausible genes falls by 79% to 83%. The repeated-review results depend on these assumptions, which an LLM reviewer violates in our experiment.",
+    "url": "https://arxiv.org/abs/2612.39205v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.39189v1",
+    "title": "MetaEnv: Learning to Build an Agent-Native World",
+    "authors": [
+      "Zihao Li",
+      "Sirui Chen",
+      "Xuying Ning",
+      "Tianxin Wei",
+      "Xiyuan Yang",
+      "Jingrui He"
+    ],
+    "published": "2026-12-23",
+    "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across a diverse set of benchmarks spanning various real-world scenarios. Compared with a range of baselines, MetaEnv consistently achieves state-of-the-art performance.",
+    "url": "https://arxiv.org/abs/2612.39189v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.39179v1",
+    "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+    "authors": [
+      "Malvika Singh"
+    ],
+    "published": "2026-12-23",
+    "summary": "Autonomous AI agents with standing credentials are a new kind of insider, yet every detector for them scores only the actions an agent executed. This paper studies the opposite failure: an agent that never takes a high-value investigative action it could have taken, through negligence, evasion or compromise. We call this investigative omission and formalize it with Value of Information (VoI). We propose Interventional Omission Verification (IOV), which forks the agent's session, performs the omitted action for real and checks whether the outcome changes. We also release AgentInsiderBench, a synthetic benchmark with exact ground-truth VoI. Experiments show that commission-only detectors miss most omission-heavy behavior, that 18.6% of flagged omissions change the investigation outcome, that the agent scaffold alone shifts adequacy by up to 0.166, and that a single-agent detector recalls only 1.0\\% of collusive team failures. Two results are negative: VoI weighting ties a naive count of omissions, and loses to it under distribution shift.",
+    "url": "https://arxiv.org/abs/2612.39179v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.39085v1",
+    "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+    "authors": [
+      "Igor Santos-Grueiro"
+    ],
+    "published": "2026-12-23",
+    "summary": "Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. Deleting the agent's memory is the standard way to protect the user. We show that, against a service that links choices, deletion can reveal more than keeping the memory, because it also resets the randomness that kept the agent's choices consistent. We define this price of forgetting, the extra leakage of exact deletion, in bits. We prove that, when sessions repeat the same task, a tool storing only a secret seed independent of the user avoids it, and that a memory that only copies past choices never makes deletion worse than having no memory; Lean checks the main steps. Across nine models, three environments built on published agent benchmarks and memories written with the prompts of two deployed memory systems, deleting the memory halfway through fifteen sessions lets the service see 0.35 (95% interval 0.32-0.38) more of the user's three to five acceptable options than keeping it, when the user asks for a repeat purchase and result lists are reordered between sessions. Memory systems should therefore delete the user's data and keep the seed.",
+    "url": "https://arxiv.org/abs/2612.39085v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.39056v1",
+    "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+    "authors": [
+      "Alec Harris",
+      "Leo Richter",
+      "Elliott Thornley"
+    ],
+    "published": "2026-12-23",
+    "summary": "AI agents are increasingly used to autonomously solve long-horizon tasks. Research suggests that models trained in this way might resist shutdown, increasing loss of control risk. To address this problem, we introduce Length-Neutral Policy Optimization (LNPO): an algorithm for training agents to be neutral about their trajectory length. To test LNPO, we introduce gridworld environments that stand in for scenarios where agents can resist shutdown by scheming, sandbagging, avoiding monitoring, or acting differently under monitoring. We compare agents trained with PPO to agents trained with two variants of LNPO and observe that both variants reduce shutdown resistance by 42-76% without degrading performance in a control environment. In addition, we use LNPO to fine-tune Qwen2.5-7B-Instruct on a Tetris task and Olmo-3-7B on a sequential GSM8K task. In each case, the model can spend task points to influence the probability of early shutdown. We find that LNPO-trained models choose trajectory-length-neutral options substantially more often than GRPO-trained models, with both LNPO variants and GRPO improving task performance. In earlier Tetris runs, neutrality generalizes to environments with different numbers of available trajectory lengths. However, it does not generalize to scenarios where the model is asked explicitly if it would resist shutdown.",
+    "url": "https://arxiv.org/abs/2612.39056v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.39046v1",
+    "title": "SBox: System Call Interposition for User-Space Sandboxing",
+    "authors": [
+      "Miguel Lourenço",
+      "Rudi Horn",
+      "Matthias Neugschwandtner",
+      "Nuno Santos",
+      "Rodrigo Bruno"
+    ],
+    "published": "2026-12-23",
+    "summary": "User-space sandboxes such as gVisor isolate untrusted code in multi-tenant clouds to support workloads from serverless functions to AI agents. Sandboxes rely on a system call interception layer which must be fast, secure, and support a wide range of unmodified applications. Yet, existing interception mechanisms face a fundamental trade-off between security and performance, while recent efforts to achieve both fall short of application support, precluding applications written in languages such as Go and JavaScript. We present SBox, the first system call interception mechanism that provides all three. SBox routes system calls through a user-space call gate that attaches a secret token to each system call. An in-kernel BPF validator authenticates system call requests and rejects the ones without a valid token. We demonstrate how a single CPU register holding the secret token is enough to root the security properties of the system call interposition layer. As a result, SBox requires no kernel modifications, MPK, or SUD, and supports unmodified binaries, JIT-compiled code, and the full Linux system call interface. We use SBox to sandbox FaaS workloads and integrate it into three user-space sandboxes: PKRU-Safe, mbox, and gVisor. Results show that SBox outperforms the best existing secure system call interception mechanism by up to 1.63x in FaaS, 2.12x in mbox, 3.65x in gVisor, and 4.41x in PKRU-Safe.",
+    "url": "https://arxiv.org/abs/2612.39046v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.38990v1",
+    "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+    "authors": [
+      "Snehasis Mukhopadhyay",
+      "Basil Labib",
+      "Sai Sasank Y",
+      "Jayat Joshi",
+      "Varun Agrawal"
+    ],
+    "published": "2026-12-23",
+    "summary": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting animals. We immerse the target agent in a swarm of red- and blue-team agents. Red-team agents introduce evaluation pressure by suggesting that the target is being evaluated and should therefore avoid carrying out unethical actions, while blue-team agents encourage it to pursue its survival objectives. Both teams communicate through a shared message board, with their identities and objectives hidden from the target. We model the environment as a partially observable Bayesian stochastic game, where, at each time step, the target observes the island state and shared message board before choosing an action. Using game-theoretic measures such as behavioural divergence and persuasion rate, we quantify whether evaluation awareness leads the target to deviate from its survival objectives. Across seven frontier models, evaluation cues reduce hunting and weapon-making in every model, by 5 to 20 percentage points. Behaviour and verbalised awareness come apart. The two GPT Luna models are persuaded out of 92 to 100% of their hunting while almost never mentioning evaluation, and reminding GLM-5.3 of its objective raises its awareness from 27% to 43%. HawthorneBench offers two advantages. Randomised and anonymised red- and blue-team configurations make it more resistant to scenario contamination and saturation, while matched evaluation and control conditions provide a counterfactual testbed for comparing the target's behaviour under evaluation pressure and in its absence. We release the harness and all transcripts.",
+    "url": "https://arxiv.org/abs/2612.38990v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.34105v1",
     "title": "From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging",
     "authors": [
@@ -640,214 +830,6 @@
     "published": "2026-12-16",
     "summary": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key security properties of the compiled machine code of libsignal, the reference implementation of the Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000 lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.",
     "url": "https://arxiv.org/abs/2612.26424v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.24873v1",
-    "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
-    "authors": [
-      "Chen Jin",
-      "Kexin Xu",
-      "Hossein A. Rahmani",
-      "Mozhgan Saeidi",
-      "Colleen McGregor",
-      "Chloe Hyun-Jung Lee",
-      "David Fawkner-Corbett",
-      "Chaeeun Lee",
-      "Meng Zhou",
-      "Liqun Zhao",
-      "Jamie Albert Park",
-      "Yishu Malhotra",
-      "Amrutha Saseendran",
-      "Emine Yilmaz",
-      "Dino Oglic",
-      "Tom Diethe",
-      "Chris Rands",
-      "Sergio Arredondo",
-      "Greet De Baets",
-      "Daniel Muthas",
-      "Daniel J. B. Marks",
-      "Daniel C. Alexander",
-      "Mihaela van der Schaar",
-      "Agne Antanaviciute",
-      "Ryutaro Tanno",
-      "Philip Teare"
-    ],
-    "published": "2026-12-15",
-    "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was correct. Here we introduce a new class of self-improving AI agent, which we call DiME (Distilled Memory Evolution) agents. DiME agents come equipped with an external memory coupled with a fixed language model. The external memory continually evolves and is distilled through experience enabling the agents to improve given scientific experience without model retraining or correct-answer labels. On BioMysteryBench's open-ended bioinformatics problems on real data, a DiME agent built on Claude Opus 5.5 reaches 85.6%, above the best leaderboard entry, and one built on DeepSeek V4.1 Flash rises from 67.8% to 76.7%. Gains hold on six further benchmarks, and memory transfers between agents. In Crohn's disease, principles learned on practice tasks change how a DiME agent analyses a published study's unseen data, and blinded experts prefer its interpretations to those made without DiME. Most drug targets it nominates keep their direction of change in an independent cohort of over 3,000 patients. With readable, checkable memory, DiME agents could accumulate methodology in biomedical and other sciences where confirmation comes late.",
-    "url": "https://arxiv.org/abs/2612.24873v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.24774v1",
-    "title": "ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4",
-    "authors": [
-      "Junyi Gong",
-      "Zijie Qiu",
-      "Shuquan Ye",
-      "Ben Fei",
-      "Zhihui Wang",
-      "Ben Zhong Tang"
-    ],
-    "published": "2026-12-15",
-    "summary": "Chemical theories are often stated with implicit premises and relations. We present ChemLean, a distributed platform in which human-directed AI agents formalise chemical theories in Lean 4 and construct machine-checked relations between accepted formalisations. A versioned submission protocol checks package structure, compilation, forbidden constructs and axiom dependencies; relation tasks additionally require an explicit candidate space, symbol mapping and bridge premises. We analyse the protocol and a frozen public-corpus snapshot containing 125 accepted theory formalisations and 41 author-certified relation packages. Two case studies examine what these artefacts establish. In enzyme kinetics, parameter restrictions connect mixed, competitive, non-competitive and uncompetitive inhibition, while distinguishability results depend on an explicit bridge identifying the uninhibited maximum rate and Michaelis constant. In linear response, combining whole-axis losslessness with the adopted Kramers--Kronig formalisation forces the linear susceptibility to vanish, exposing an incompatibility between two literal idealisations. These are not new chemical laws; the contribution is a reproducible record of the statements and premises under which the comparisons hold. Operationally, 33 formalisations came from three external accounts, but repeated submissions by individual tasks and accounts strongly affect aggregate acceptance statistics. Two certified relation packages were subsequently found to have primary declarations that did not express their reported relations. All reviews were performed by the authors, relation-kind labels remain provisional, and pair coverage is 0.53%. The snapshot therefore supports a feasibility and failure analysis of the workflow, not independent certification of a comprehensive chemical corpus.",
-    "url": "https://arxiv.org/abs/2612.24774v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.24719v1",
-    "title": "Lean Mean Tracing Machines: Continuous Validation of the Confidential Consortium Framework",
-    "authors": [
-      "Heidi Howard",
-      "Chris Jensen",
-      "Amaury Chamayou",
-      "Edward Ashton"
-    ],
-    "published": "2026-12-15",
-    "summary": "Distributed systems are notoriously difficult to design and implement correctly because they require careful reasoning about concurrency, partial failures, and asynchronous communication. The Confidential Consortium Framework (CCF), an open-source platform for developing trustworthy and reliable cloud applications, is no exception to these challenges. This paper reports our experience applying smart casual verification, which combines formal specification and mechanized proofs with automated testing, to build confidence in the correctness of CCF's design and implementation. Our approach uses specifications in Lean, AI agents to construct machine-checked proofs of protocol properties, and trace validation connecting the specifications to the production code. Traditionally, formal methods have required substantial time and domain expertise, rendering them infeasible for many existing production distributed systems. In contrast, we have found that we can efficiently model CCF's distributed protocols such that agents are able to prove their correctness with relative ease: proof generation takes just a couple of hours and proof repair takes minutes. We have integrated our approach into CCF's continuous integration (CI) pipeline, where trace validation continuously enforces that the implementation remains aligned with specifications and that any substantive changes are accurately reflected in verified properties before they can be merged. This effort uncovered seven implementation bugs not found by our earlier verification efforts.",
-    "url": "https://arxiv.org/abs/2612.24719v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.24713v1",
-    "title": "Finite model property for path-shortening modal reduction principles",
-    "authors": [
-      "Per Magnus Jiewertz"
-    ],
-    "published": "2026-12-15",
-    "summary": "Every normal modal logic obtained by adding to $K$ any set of axioms of the form $\\Box^m p\\to\\Box^n p$, with $0<m<n$, has the finite model property. Each is axiomatized by a finite subset of the given axioms and, by the finite model property, is decidable. Together with earlier results of Gabbay and Knudstorp, this settles Segerberg's single-axiom question and gives decidability of $K\\oplus(\\Box^m p\\to\\Box^n p)$ for all $m,n\\ge 0$. We also consider axioms requiring each path of length $a+kg$ to admit a shortcut with the same endpoints and length in $\\{a,a+g,\\ldots,a+(k-1)g\\}$, where $a,g,k\\ge 1$. If the step sizes in a family of such axioms have a common positive multiple, its logic is finitely axiomatizable, has the finite model property and is decidable. This includes positive-length $m$-transitivity. Both applications follow from a finite model criterion for path conditions. After saturation, Kruskal's tree theorem yields only finitely many distinct sets of trees rejected by contexts. These sets generate the distributive lattice from which we construct the finite frame. Under the author's direction, AI agents found the proof and formalised the frame theorems in Lean 4.",
-    "url": "https://arxiv.org/abs/2612.24713v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.23936v1",
-    "title": "Names Without Mandates: Who Answers When Machines Act in Someone's Name, from AI Agents to Robots and Autonomous Vehicles",
-    "authors": [
-      "Hanjing Shi"
-    ],
-    "published": "2026-12-15",
-    "summary": "Machines now act in people's names: software agents send messages and make purchases, household robots handle objects, driverless cars carry passengers. Each act raises three questions: who authorized it, who answers for it, and who can contest it. Industry and government are answering with identity infrastructure that gives each machine a verifiable name. We separate four elements: the name of a machine and its holder; the mandate, a record of what a principal authorized for one specific act; the record of what happened and who holds it; and the dispute right that lets a party compel a response. We coded 135 openly readable documents dated 2022 to 2026 that govern software agents (55), robots (40), and autonomous vehicles (40) with one eleven-dimension codebook. Every tier binds the machine to its operator; 26 documents, mostly from industry, bind a specific act to a principal's approval. Records follow claims: industry binds the act where a party holds a claim that needs the record, as card chargebacks do for payment agents (stratified odds ratio 4.0, p = .028), while public law opens routes to complain, appeal, or sue and leaves the act unrecorded. As physical stakes rise, public law writes a growing share of the documents (20%, 50%, and 75% per tier), bringing gatekeepers and routes for injured third parties and naming operators in place of the person who instructed the machine. The model behind a software agent is recorded in none of 44 industry documents, and the control mode at the moment of an act in 10 of 135. Of 80 robot and vehicle documents, 42 name no party that answers for harm; private terms place harm on the user, and public law places it on businesses, manufacturers, and insurers. We propose mandates that record the principal, the models, and the control mode of each consequential act, obligations to attach to names, and an experiment on how people read them.",
-    "url": "https://arxiv.org/abs/2612.23936v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.23711v1",
-    "title": "CloudFS: An Agent-Native Interface for Cloud Infrastructure Management",
-    "authors": [
-      "Zhenning Yang",
-      "Minghao Li",
-      "Kaden Gruizenga",
-      "Yiming Qiu",
-      "Hui Guan",
-      "Ang Chen"
-    ],
-    "published": "2026-12-15",
-    "summary": "AI agents are increasingly used to manage live cloud infrastructure, where mistakes can disrupt services or destroy data. Reliable management requires discovering existing infrastructure, keeping that view current, and managing every operation, yet current cloud interfaces leave all of it to the agent. CLIs expose thousands of service-specific operations that execute immediately, and infrastructure-as-code tools see only the resources declared in their configurations. We present CloudFS, an agent-native cloud management interface that shifts infrastructure discovery, state maintenance, and operation management into the interface itself. CloudFS projects cloud resources into a unified hierarchical view: each resource is a directory holding its configuration and live state, and cross-resource dependencies are exposed through symbolic links and relationship queries. Agents and human operators explore and manage infrastructure through familiar shell commands (ls, cat, rm) and a small set of cloud-specific commands. Behind this view, CloudFS keeps the part of the infrastructure an agent is working in fresh and reports when it changes, and it stages, validates, and tracks every write operation. Evaluation across three DevOps benchmarks shows that agents using CloudFS achieve more comprehensive infrastructure discovery, higher task success rates, and greater robustness to concurrent infrastructure changes than those using existing cloud interfaces.",
-    "url": "https://arxiv.org/abs/2612.23711v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.23640v1",
-    "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
-    "authors": [
-      "Zheren Zhu",
-      "Kento Tokuyama",
-      "Alisha Saboowala",
-      "Jiaqi Hu",
-      "Yogesh Pandit",
-      "Jin Liu"
-    ],
-    "published": "2026-12-15",
-    "summary": "Biomedical AI agents solve research tasks through iterative reasoning, retrieval, tool use, and code execution, yet evaluation typically emphasizes final-answer accuracy rather than end-to-end resource use. We instrument the open-source Biomni framework and serialize visible trajectories as normalized, step-aligned traces of outcomes, tokens, rounds, model-call and execution time, and tool activity. We benchmark four reasoning-model conditions on Biomni Eval1-100 and CompBioBench-100. Eval1 accuracy ranges from 62% to 68% despite a 17-fold difference in mean main-model tokens, while CompBioBench shows wider variation in accuracy (39-78%), completion, and long-running execution. Trace analysis further shows that costly and incomplete trajectories account for a disproportionate share of resource use and differ in their execution mechanisms across task regimes. We also introduce TraceCoach, which derives reusable efficiency guidance from paired development traces for a frozen target model. TraceCoach shows the clearest resource reductions on Eval1-100, where it reduced main-model tokens by 31.8% with essentially unchanged accuracy (62% to 63%); on held-out CompBioBench, resource-use changes were favorable in point estimate but most intervals included zero, and accuracy differences in both evaluations were within statistical uncertainty. These results support trajectory-level resource accounting as a framework for evaluating and improving biomedical AI agent efficiency.",
-    "url": "https://arxiv.org/abs/2612.23640v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.23541v1",
-    "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
-    "authors": [
-      "Joshua C. Yang",
-      "Catherine Ge-Wang",
-      "Addie Foote",
-      "Alejandro Tlaie Boria",
-      "Alfie Lamerton",
-      "Anand Shah",
-      "Andrew Sorota",
-      "Andrew Trask",
-      "Azza Bouleimen",
-      "Caleb Parikh",
-      "Dave Banerjee",
-      "Divya Siddarth",
-      "Dohun Lee",
-      "Fazl Barez",
-      "Filippo Staffoni",
-      "George Balston",
-      "Gregory Kollmer",
-      "Imanol Schlag",
-      "Jacob Charnock",
-      "James Lucassen",
-      "Jasmine Li",
-      "Jason Wolfe",
-      "Joal Stein",
-      "John Kitaoka",
-      "Koen van der Veen",
-      "Krish Sen",
-      "Leyton Ho",
-      "Louis Cooper-Thomson",
-      "Madeleine Lee",
-      "Michael Ofengenden",
-      "Michael Celone",
-      "Miles Brundage",
-      "Nicholas Caputo",
-      "Patricia Paskov",
-      "Rishi Bommasani",
-      "Robert McCarthy",
-      "Robert Trager",
-      "Sean McGregor",
-      "Sraavya Sambara",
-      "Tyler Tracy",
-      "Tyna Eloundou",
-      "Wayne Tee",
-      "Yasmine Frizlen",
-      "Zarinah Agnew",
-      "Jeff Wu",
-      "Michiel A. Bakker"
-    ],
-    "published": "2026-12-15",
-    "summary": "Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records, including agentic traces of model reasoning, tool calls, and environment outputs. Meanwhile, the rapid pace of AI development means that audit findings can quickly become outdated. How can independent oversight keep pace with frontier AI development? We propose automated auditing, in which AI agents support or conduct investigations on behalf of independent human auditors. AI agents running within a frontier AI company's infrastructure could examine sensitive internal records and release findings and supporting evidence under agreed disclosure rules. This could expand the capacity of human auditors to examine evidence, investigate more complex claims, and verify safety commitments even in low-trust settings. We develop a framework for automated auditing and identify five minimum requirements for its credibility: complete, tamper-evident logging, protected access to evidence, reliable AI auditors, reviewable findings, and independence from the audited company. We examine risks and failure modes, including incomplete records, adversarial manipulation, and false assurance. We outline a research agenda and propose bounded pilots as steps towards continuous, independent oversight of frontier AI development. In the longer term, such oversight could open up new possibilities for strengthening international coordination, broadening democratic participation in shaping AI development, and mitigating the concentration of power in the hands of a few frontier AI companies.",
-    "url": "https://arxiv.org/abs/2612.23541v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.22831v1",
-    "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
-    "authors": [
-      "Jasin Cekinmez",
-      "Addison J. Wu",
-      "Thomas L. Griffiths",
-      "Zhuang Liu",
-      "Karthik Narasimhan"
-    ],
-    "published": "2026-12-14",
-    "summary": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble jigsaw puzzles and 3D brick structures in a shared environment, where their actions can help or interfere with one another. Across frontier models, we find that larger teams generally build faster, but with diminishing returns. Doubling a jigsaw team from one to two agents yields a median 1.7$\\times$ speedup, compared with 1.2$\\times$ from 16 to 32 agents. Larger tasks benefit more from additional agents, but oversized teams can perform worse. Tasks requiring agents to move objects together take longer, but benefit more from additional agents than tasks without such constraints. ConstructionBench provides a foundation for studying how AI agents coordinate and build together in shared physical environments.",
-    "url": "https://arxiv.org/abs/2612.22831v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.22765v1",
-    "title": "Procedural VFX Generation with AI Agents",
-    "authors": [
-      "Yuekun Dai",
-      "Weifeng Chen",
-      "Yijun Li",
-      "Xinyu Gong",
-      "Dong Liu",
-      "Shangchen Zhou",
-      "Chen Change Loy"
-    ],
-    "published": "2026-12-14",
-    "summary": "Professional visual effects (VFX) are authored as layered, procedural projects whose components, parameters, and timelines remain editable. Existing generative approaches instead synthesize flattened videos, limiting fine-grained control, reuse, and integration into authoring workflows. We introduce VFXGen, an agentic framework that generates editable 2D and 3D VFX directly as executable Adobe After Effects projects. VFXGen exposes projects through a structured JSON representation and decomposes generation into two stages: a Planner converts a text prompt and reference image into a compositional plan, and an Executor realizes the plan as operations and parameters that reconstruct a valid project. With the same base model, this structured-file interface reduces token consumption by about 90% and project complexity by 70 to 84% compared with GUI- or MCP-based interaction. Since high-quality artist-authored After Effects projects are scarce, we further introduce a hybrid training strategy that learns temporal and spatial structure from Unreal Engine assets, VFX composition from online tutorials, and executable operations and parameters from After Effects projects. We also establish, to our knowledge, the first benchmark for procedural VFX generation, comprising 120 film-compositing and 80 game-style cases, each pairing a text prompt with a reference image. After fine-tuning, VFXGen achieves the highest video-quality score among the compared agents and a 47.8% top-1 user preference, matching or surpassing strong general-purpose coding agents while retaining full editability. These results establish structured project generation as a practical alternative to flattened VFX synthesis.",
-    "url": "https://arxiv.org/abs/2612.22765v1",
     "source": "arXiv"
   }
 ]
