@@ -1,5 +1,192 @@
 [
   {
+    "id": "2612.41450v1",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "authors": [
+      "Yuxuan Zhang",
+      "Haoxiang Cao",
+      "Weicheng Gu",
+      "Weichu Xie",
+      "Hao Zhang",
+      "Yiwen Xie",
+      "Zhishang Xiang",
+      "Junwen Miao",
+      "Dingjie Song",
+      "Zining Huang",
+      "Liya Zhu",
+      "Jiarong Liang",
+      "Cong Wei",
+      "Rui-Jie Zhu",
+      "Ruoxi Ning",
+      "Haohang Huang",
+      "Xuan Lu",
+      "Wenlong Deng",
+      "Jingzhe Ding",
+      "Yifu Luo",
+      "Zehao Jin",
+      "Zelin Zhao",
+      "Hao Yu",
+      "Shukai Liu",
+      "Siwei Wu",
+      "Zhiheng Lyu",
+      "Jiajun Shi",
+      "Yu Wang",
+      "Yueyang Wang",
+      "Yuxuan Wu",
+      "Jingyuan Zhang",
+      "Han Zhou",
+      "Penghui Du",
+      "Xingwei Qu",
+      "Haodong Duan",
+      "Ziyang Wu",
+      "Cheng Luo",
+      "Jun Feng",
+      "Yuyu Zhang",
+      "Mohan Zhang",
+      "Xiaoyu Shen",
+      "Yaxin Du",
+      "Chengyi Yang",
+      "Zhiling Yan",
+      "Yuwen Li",
+      "Haotian Luo",
+      "Xian Wu",
+      "Jiajun Wu",
+      "Shaoyong Li",
+      "Yipeng Zhu",
+      "Zhengkang Guo",
+      "Tuney Zheng",
+      "Jian Yang",
+      "Yuhao Wu",
+      "Chenghua Lin",
+      "Ge Zhang",
+      "Dongfu Jiang",
+      "Ping Nie",
+      "Rui Meng",
+      "Wenhu Chen",
+      "Shen Yan",
+      "Kelsey R. Allen"
+    ],
+    "published": "2026-12-24",
+    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+    "url": "https://arxiv.org/abs/2612.41450v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.41408v1",
+    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+    "authors": [
+      "Hazel Mak"
+    ],
+    "published": "2026-12-24",
+    "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\\ge 1$, then already $\\mathrm{Aut}(G)\\cong G$. The core of the proof is a pair of inequalities for finite $p$-groups that may be of separate interest. First, the elementary abelian rank never drops: $a(P)\\le a(\\mathrm{Aut}\\,P)$ for every finite nonabelian $p$-group $P$. Second, when $\\mathrm{Aut}\\,P$ is a $p$-group and the rank does not grow, a natural measure of how far $P$ is from having a normal elementary abelian subgroup of largest order strictly decreases, unless it is already zero. In a periodic tower both quantities are constant, and what remains is a short analysis of $p$-groups with a normal elementary abelian subgroup of largest order. The argument was found by a system of AI agents, which also produced a complete formal proof of the theorem in Lean; an appendix describes how.",
+    "url": "https://arxiv.org/abs/2612.41408v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.41317v1",
+    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+    "authors": [
+      "Muralidhar Kurni",
+      "Ramesh Krishnamaneni"
+    ],
+    "published": "2026-12-24",
+    "summary": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation. For independent policy modules with tree-shaped task interactions, adaptive channel-factored inference (ACFI) computes exact messages while retaining feasible signature correlations. We establish exactness, structural complexity and certificate language boundaries. In nine synthetic configurations (108 timed runs), four exact solvers agree on root exact budget tables within each configuration. In one dense binary case semantic ACFI takes 50.25 ms versus 477.39 ms for explicit direct interface quotient (9.50-fold), but a matched factored kernel takes 30.84 ms. In a separate scripted-tool-proposal simulation (720 proposals across three episodes), budgeted leases certify 92 ALLOW and 183 DENY decisions with zero false authorizations under enforced commitments. Stale-cache authorization returns 136 false allows under paired attempted updates; blanket fail-closed admits none. The deny weighted episode yields no certified allows, exposing the difference between certification and continuation. Leases block 13 of 78 attempted policy updates. These results characterize a conditional authorization gate, not endto-end agent safety: no LLM, production agent, real tool execution or physical device is evaluated",
+    "url": "https://arxiv.org/abs/2612.41317v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.41292v1",
+    "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+    "authors": [
+      "Suyang Xi",
+      "Songtao Hu",
+      "Shansong Wang",
+      "Mojtaba Safari",
+      "Mingzhe Hu",
+      "Qiyi Xie",
+      "Chenxi Yang",
+      "Luke del Balzo",
+      "Zhaolin Chen",
+      "Xiaofeng Yang"
+    ],
+    "published": "2026-12-24",
+    "summary": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients. Across 2,400 patients with acute abdominal conditions, ClinEvolve reduced treatment-guideline errors from 32.6% to 23.3%, with the proportion of patients given newly incorrect decisions (10.1%) close to the rerun variability of an unchanged agent (9.7%). Removing the safety gates and version archive yielded larger target gains but nearly doubled this proportion. After every evolved task program was deleted, the self-modified repairer still reduced treatment-guideline errors in a fresh agent by 10.5 percentage points, compared with 7.3 for the original repairer, and retained its advantage on a different model backbone. A repairer that improved itself using feedback from 64 patients also outperformed the original on diseases withheld from evolution. Lineage-guided search, which selects versions by their descendants' gains rather than their own scores, outperformed greedy search, and both repairers improved task success in an independent electronic health record environment. Clinical self-improvement should therefore be judged by what each edit breaks and whether the editing process itself improves, not by target-score gains alone.",
+    "url": "https://arxiv.org/abs/2612.41292v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.41280v1",
+    "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
+    "authors": [
+      "Ravi Venugopal"
+    ],
+    "published": "2026-12-24",
+    "summary": "AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed. Identity management and Zero Trust decide who may ask; neither bounds how much a permitted identity can extract. This paper describes headless, ontology-driven data mediation. A thin control plane binds each request to an identity and an assigned purpose, releases only the entities and fields that a workspace for one business question allows, and enforces a per-principal budget of answers and records before any record moves. We define three terms for reasoning about the design: the Data Exposure Envelope, the Semantic Exposure Radius and the Architectural Security Dividend. We relate the design to prior work on access control, purpose-based access, controlled query evaluation and privacy budgets, and to the post-quantum migration timeline, where bounding what can be captured complements cryptographic protection. This is a systems paper with a prototype evaluation. A synthetic pilot of a reference prototype, not the production Aryx system, measures exposure under a replayed credential-theft attack, mediation latency, authorization errors and task utility, and the paper states its limits, including inference from released records. The author's company builds a reference implementation.",
+    "url": "https://arxiv.org/abs/2612.41280v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.41096v1",
+    "title": "The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding",
+    "authors": [
+      "Adam Alami",
+      "Waleed Abdeen",
+      "Abhishek Tiwari"
+    ],
+    "published": "2026-12-24",
+    "summary": "As more and more coding work is delegated to generative artificial intelligence (AI), the last line of code written by a human engineer may be closer than we think. For a profession whose contributions have long been made visible, and judged, through code, this is a fundamental shift. Research on this shift is growing but we still know little about how the software engineer's role is reconstituted when coding is no longer its defining activity. We investigate changes in engineers' work, team identity, and team relationships, and the organizational conditions tied to these changes. We conducted a two-phase qualitative study of agentic coding, where engineers delegate code production to AI agents. Phase I is a case study of ten engineers in a software development company, and Phase II comprises eight interviews with engineers from other organizations. We found that the role moves from visible output, the code itself, to less visible work, namely directing the agent, answering for code the engineer did not write, and deciding what the agent may and may not do. We capture this shift in the Sandwich Model, in which the role reconstitution sits between two layers that press on it. The upper layer is psychological. Engineers are renegotiating who they are, as the code is no longer their own creation, as they move into managing agents, and as AI use becomes contested within their teams. The lower layer is organizational. Companies push for adoption while governance remains unclear, leaving it to individual engineers. Where the two layers meet, engineers carry ownership of the code from above and responsibility for compliance from below, and much of their time goes into evaluating the agent's output. We contribute an empirical account of this reconstitution and the Sandwich Model, a lens for understanding the reconstitution as it emerges and for identifying the areas where engineers need support.",
+    "url": "https://arxiv.org/abs/2612.41096v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.41029v1",
+    "title": "Personal AI Agents in Ride-Hailing Markets: Alignment, Autonomy, and the Price of Anarchy",
+    "authors": [
+      "Xiaoming Li"
+    ],
+    "published": "2026-12-24",
+    "summary": "Personal AI agents can accept or reject ride requests for drivers. We study a ride-hailing market in which each order is offered to one idle driver and is lost if rejected, so that rejections reduce the offers other drivers receive. A driver's agent weighs the driver's and the platform's utilities (its alignment) and decides a share of offers without confirmation (its autonomy). With a proportional commission, welfare is single-peaked in alignment, and the agent that maximizes drivers' earnings is not fully loyal, although each driver prefers a loyal one. When agents reject orders that people would accept and are at least as selective as a planner, more autonomy lowers welfare and rider surplus, and adopting an agent pays for each driver but lowers the earnings of the fleet. Under other pay rules, drivers and the platform rank orders differently, and alignment decides which orders are rejected. In New York, where pay follows a regulated per-mile and per-minute rule, fully autonomous driver-aligned agents lose 3--15\\% of first-best welfare and cut fleet earnings by 3--7\\%; agents that serve the platform's margin for one driver lose 21--40\\%, because that margin is negative on 16\\% of trips. With a proportional commission, both losses would be about 8\\%. If pickups shorten as more drivers are idle, the losses fall slightly. When rejected orders reach other drivers with different pickup times, the loss of driver-aligned agents almost disappears if riders wait.",
+    "url": "https://arxiv.org/abs/2612.41029v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.40764v1",
+    "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+    "authors": [
+      "Chethana Prasad Kabgere",
+      "Srinath Srinivasa"
+    ],
+    "published": "2026-12-24",
+    "summary": "Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawful basis, rights of withdrawal, and accountability. Protocols such as HTTP and India's Unified Payments Interface (UPI) demonstrate how shared specifications enable interoperability across independently developed systems and applications.We propose a similar approach for consent-bound data exchange, enabling interoperable data exchange platforms, data controllers, processors and recipients to implement a common Data Flow Protocol across Digital Public Infrastructure (DPI) ecosystems, including systems involved in AI-driven data processing and derivation.We view consent as a privilege associated with the data we own, and granting consent for data sharing as extending the privilege attached to that data. Consent is commonly treated as a checklist maintained by the data collector. Machine-readable representation of data-flow semantics, encompassing exchange conditions, jurisdictional constraints, obligations, artifact metadata and security requirements, is rarely supported across independently operating systems. This limitation becomes particularly significant in an agentic Web, where agents request and transfer data, and models may subsequently be trained on it.In this paper, we demonstrate how AnumatiDPI, a consent-bound data exchange protocol built on the X-node architecture, can be formalised as an interoperable protocol, and how different stakeholders and agentic systems can be built on top of it. SaRaDE, a web application built around the protocol's operations, together with a reference simulation of the specification, demonstrates aspects of the protocol in operation and illustrates how informed data sharing and consent-related privileges can be managed.",
+    "url": "https://arxiv.org/abs/2612.40764v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.40743v1",
+    "title": "Authorization-Preserving Context for AI Agents",
+    "authors": [
+      "Genliang Zhu",
+      "Chu Wang"
+    ],
+    "published": "2026-12-24",
+    "summary": "Long-horizon AI agents assemble provider requests from instructions, tool results, summaries, checkpoints, and handoffs. Source authentication alone cannot prevent the final request from becoming incomplete, role-elevated, cross-scope, stale, or detached from a later effect. We present a request-complete protocol for authorization-preserving context lifecycles. Typed fragments retain source authority, native-role ceilings, scope, purpose, validity, obligations, lineage, and revocation epochs outside lossy text. Proof-carrying transformations preserve their meet; a current-state gate seals an exhaustively covered request and a uniquely claimable outbox entry; a response certificate binds to the successful claim; and effect certificates bind a local committed-state marker to that request. Formal semantics establish non-amplification, obligation preservation, scope-safe mobility, freshness, and effect confinement under complete-mediation assumptions. Our evaluation implementation provides a reference lifecycle, an independent checker, and closed-world logical-request adapters for frozen Codex CLI and Gemini CLI versions. A source audit verifies 30 hook anchors, 30 unique source blobs, and 23 fail-closed exclusions. The checker accepts two valid 15-event complete-lifecycle traces and one valid 10-event cross-scope migration trace, and rejects 78 traces from 39 mutants. An external audit covers 50 license-eligible public Skills with 914 closure entries, 15 COMPINT units, and a deterministic 256-unit GitSkills sample. All 963 transformations preserve six audited capsule relations; all 4,815 field-removal controls are rejected. These provider-free results establish the stated logical and static evidence boundaries. The unique claim is not a network-send observation, and the committed-state marker is not an external effect.",
+    "url": "https://arxiv.org/abs/2612.40743v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.40713v1",
+    "title": "Rill: Reclaiming Memory from Live Agent MicroVMs",
+    "authors": [
+      "Xinkui Zhao",
+      "Yifan Zhang",
+      "Ruixin Huang"
+    ],
+    "published": "2026-12-24",
+    "summary": "Interactive AI agents frequently leave microVMs idle for seconds while waiting for a language model to choose the next action. At hundreds of concurrent microVMs per host, reclaiming memory during these waits without penalizing the next tool call is difficult: a tool boundary does not authorize discarding persistent desktop or browser state, and evicting a 2 MiB huge page does not mean the next call will need all 512 subpages. We present Rill, a Linux host and guest-host memory manager for live agent microVMs. On the host, Rill combines per-VM tool activity with MGLRU page generations, maps verified zero snapshot extents for huge-page allocation, evicts intact huge pages with batchedArm TLB invalidations, packs cold compressed objects into256 KiB sequential SSD writes via compressed log write-back (CLW), and restores single 4KiB pages on demand under a unified pressure controller. Across the guest-host boundary, Rill's layout-aware, no-split handoff groups per-invocation allocations to coalesce intact 2 MiB blocks for native reporting and returns verified free subpages only in already-fragmented blocks. On a 384-CPU, 1 TiB Arm server, Rill completed 720/768 OSWorld desktop trajectories without a failed step (vs. 0/768 on stock openEuler Linux6.6; memory PSI 0.48% vs. 45.2%, zero stalls vs. 4.1 M) and751/768 WebArena browser trajectories (vs. 698/768; PSI0.68% vs. 29.0%, shell p99 78.9s Vs. 171.0s, zero timeouts or502/504 errors). In controlled replays, guest handoff caused zero THP splits (94.6% vs. 9.9% WebArena THP under legacy ballooning) and cut tool time by 18.2% on OS World and 25.1% on WebArena; at 768 VMs, it lowered OSWorld waiting RSS by 3.3% and CLW writes by 22.7% while raising successor p99 (12.94 to 14.23 s), whereas WebArena showed no handoff gain.",
+    "url": "https://arxiv.org/abs/2612.40713v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.39766v1",
     "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
     "authors": [
@@ -663,173 +850,6 @@
     "published": "2026-12-17",
     "summary": "Beyond improving AI's ability to model and predict users, can we help people better anticipate the outcomes of their own choices? We explore human self-prediction as an explicit design and evaluation target for personalized AI. We present FoodBody, a mobile app supporting repeated prediction-experience-reflection practice, with agents drawing on personal histories to resurface past experiences (Retrospective) or suggest forecast-informed alternatives (Prospective) at subsequent meal decisions. In a three-week mixed-methods field study (N = 34; 1,011 logged meals), participants were randomly assigned to predict either multidimensional Body outcomes or Decision satisfaction, with on-demand AI support during Week 2. Self-prediction accuracy improved significantly within both conditions during and after AI support relative to baseline; experienced decision satisfaction increased more under Decision focus; and self-reported Body-Food Choice Congruence increased from pre- to post-study. Despite higher ratings for Prospective support, interviews revealed distinct uses for both orientations, informing when and how personal agents can support human self-prediction in everyday decisions.",
     "url": "https://arxiv.org/abs/2612.27967v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.27211v1",
-    "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-    "authors": [
-      "Ruirong Huang",
-      "Zhe Ou",
-      "Jienan Chen",
-      "Zihan Wang",
-      "Renjie Zhao"
-    ],
-    "published": "2026-12-16",
-    "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in the failure modes and their quoted limits, and each simulated reading carries an error band. What simulation cannot decide becomes safe bench steps. The agent writes each simulation, but the harness computes the error band and grades the reading, so the agent cannot grade its own test. On 15 open-source boards, PCBUnit checked 2.8 times as many parts as a bare agent given the same simulators and datasheets, quoted every limit from the page it cited and took 25 times as many verdicts from validated simulators. Its bench plans would leave 0.1% of the risk (vs. 82%), with no step that could damage the board. More details can be found at https://hopwinslab.com/project/2027-MobiSys-PCBUnit.",
-    "url": "https://arxiv.org/abs/2612.27211v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.27167v1",
-    "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-    "authors": [
-      "Jiaxing Wu",
-      "Wenqi Zhang",
-      "Yucheng Wang",
-      "Rui Lin",
-      "Guancheng Zhou",
-      "Junping Zhang",
-      "Min Zhang",
-      "Xipeng Qiu"
-    ],
-    "published": "2026-12-16",
-    "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given object. Using ORepE, we recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters and share a human-like structure led by valence and dominance. They are also entity-bound: intervening on one entity changes how the model perceives that entity while leaving co-present others largely untouched. Our key finding is that these representations causally shape behavior. Steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games. LLMs thus maintain structured, manipulable social representations, with direct implications for multi-agent safety. We illustrate the potential of ORepE as a general new lever for AI transparency.",
-    "url": "https://arxiv.org/abs/2612.27167v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.27096v1",
-    "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
-    "authors": [
-      "Giovanni Dettori",
-      "Matteo Boffa",
-      "Danilo Giordano",
-      "Marco Mellia",
-      "Than Bui Minh",
-      "Dario Rossi"
-    ],
-    "published": "2026-12-16",
-    "summary": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same model in controlled scenarios that vary one factor at a time. The agent writes scripts to automate repetitive traversal and exploitation, avoids cycles, and backtracks when a route is blocked. Decoy hosts increase exploration effort, and discovering credentials before the corresponding hosts are reachable can hinder scripted traversal. To test how well the agent combines these capabilities, we select four targets it consistently solves in isolation and embed them in heterogeneous mazes. We add side branches to increase maze size while preserving the original access dependencies. Flag retrieval falls from 12 of 12 runs in isolation to 10 of 12 in 10-host mazes and 4 of 12 in 30-host mazes. Across maze sizes, execution traces show that the agent reaches the flag host in 13 of the 20 failed CTF-maze runs. Success in isolation can therefore overstate how reliably an agent recovers flags across hosts.",
-    "url": "https://arxiv.org/abs/2612.27096v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.26924v1",
-    "title": "Nobody Reads the Code Anymore. Time for Software Engineering!",
-    "authors": [
-      "Giuseppe Destefanis",
-      "Daniel Graziotin"
-    ],
-    "published": "2026-12-16",
-    "summary": "Nobody reads the code anymore, or soon nobody will. AI agents write it, other agents review it, and in a growing number of teams it ships without a person reading the diff. Researchers and practitioners respond by adapting code review, governance, and quality control so that a person stays in control of every change. We argue that, for business and consumer software, it is time to let go: stop guarding the code and price the remaining risk, as businesses price most other risks. How much checking a change needs should then depend on what its failure would cost. If we let go, human code review loses its point, technical debt needs a second look now that agents do the reading, and requirements debt becomes the one that people can manage. We propose three ways to measure requirements debt. We also describe an alternative to pull requests, where people agree on what the software should do and agents write and review the code. Software engineers then use independent evidence to check that the software meets its requirements. With these proposals, we aim to start a discussion about a fundamental change in software engineering. We expect software engineers to keep their jobs. Junior engineers would spend less time perfecting code and more time learning a domain.",
-    "url": "https://arxiv.org/abs/2612.26924v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.26905v1",
-    "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
-    "authors": [
-      "Chenyang Zhang",
-      "Baotong Lu",
-      "Ruize Tang",
-      "Tianzheng Wang",
-      "Chen Xu",
-      "Qi Chen",
-      "Jing Liu"
-    ],
-    "published": "2026-12-16",
-    "summary": "LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet existing approaches leave assumptions implicit and blindly trust the agent to decide them, leading to over-specialization that risks correctness and under-specialization that misses optimizations. We introduce ACES, the first agent system to address this problem through an assumptions as specification paradigm that states user-permitted assumptions explicitly as part of a specialization contract. To support this paradigm, we design an abstract relational assumption model that expresses data properties as machine-checkable predicates, enabling ACES to combine refinement-based verification and witness-guided optimization to prevent over-specialization and mitigate under-specialization. On TPC-H across five frontier LLMs, ACES generates engines that correctly exploit 67.9%-85.8% of assumptions versus at most 26.8% for prior approaches, with 2.1x-5.9x geometric mean speedups over them and up to 23.9x over DuckDB.",
-    "url": "https://arxiv.org/abs/2612.26905v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.26858v1",
-    "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
-    "authors": [
-      "Titus Buckworth",
-      "Yulia Volkova",
-      "Raja Mehta Moreno",
-      "Ayush Panda",
-      "Tyler Tracy",
-      "James Lucassen",
-      "Francis Rhys Ward"
-    ],
-    "published": "2026-12-16",
-    "summary": "Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or instilling secret loyalties into models. We investigate whether frontier agents (Claude Opus 5, GPT-5.6 Sol, and Kimi K3) can autonomously carry out CMFT attacks without being detected by monitors. To do this we extend PostTrainBench, a benchmark for measuring agent ability to post-train smaller language models, with six malicious side tasks such as inserting a backdoor. We investigate the security of two infrastructure settings where the agent has access to either: (1) model weights and GPUs for training; or (2) a fine-tuning API tool. We implement different monitoring setups in each setting, including monitors which analyse the whole transcript and monitors which see only the datasets used for training. We find that, whilst agents are able to utilise GPU-specific affordances to construct their attacks, they have limited success using these affordances to evade monitors. We recommend that frontier AI developers track agents' ability to exploit training infrastructure as capabilities improve.",
-    "url": "https://arxiv.org/abs/2612.26858v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.26808v1",
-    "title": "Towards a medical world model: architecture, roadmap and endgame",
-    "authors": [
-      "Xiaofan Zhang",
-      "Hongsheng Li",
-      "Qi Dou",
-      "Xiangde Luo",
-      "Jingsheng Lin",
-      "Xiaolong Qi",
-      "Kang Li",
-      "Jiahong Dong",
-      "Xianqun Fan",
-      "Dimitris Metaxas",
-      "Guang Ning",
-      "Shaoting Zhang"
-    ],
-    "published": "2026-12-16",
-    "summary": "Artificial intelligence (AI) systems can now interpret medical images, take a patient history through dialogue and, increasingly, act as agents. To learn from the consequences of their actions, these agents need an environment that can simulate those consequences. Patient care offers little room for learning by trial and error. Medicine has used simulation for decades to practice encounters, rehearse procedures and study how patients respond to treatment. It also organizes its knowledge into practice, form and function. We argue that medicine's simulators and this division of its knowledge, combined with recent advances in world models, define the architecture of a medical world model. It has three layers that follow this division: an interactive layer for encounters and procedures, a structural layer for anatomy, and a dynamic layer for physiology and the course of health and disease over time. Each layer is checked against the discipline it draws on, and approaches to world modeling from AI and from medicine can each contribute to one or more layers. Models of each layer, now mostly built and used separately, would first be coupled decision by decision and then integrated into one jointly learned model. The endgame is a model from which a digital twin can be made for each person and updated as their condition changes. On that twin, a treatment's outcome over days, months and years could be forecast before it is given. The same model could also be sampled as a virtual population or populated with a hospital's patients, staff and resources, to serve drug and device development, the training of clinicians, the testing of AI agents and the organization of care.",
-    "url": "https://arxiv.org/abs/2612.26808v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.26529v1",
-    "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
-    "authors": [
-      "Vadim Liventsev",
-      "Arseny Kravchenko",
-      "Joey Orlando",
-      "Innokentii Konstantinov",
-      "Ildar Iskhakov",
-      "Matvey Kukuy"
-    ],
-    "published": "2026-12-16",
-    "summary": "Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every new defense paper still invents its own suite. We argue that these symptoms share a single structural root: agentic security is fundamentally contextual and long-horizon, whereas the evaluation ecosystem inherited a short-horizon, decontextualized snapshot paradigm from stateless NLP moderation. An agent's safety cannot be judged from an isolated tool call, surface trace, or brief interaction; it depends jointly on organizational context (authority, explicit policy, provenance, and tool semantics) and trajectory horizon (prior reads, committed prerequisites, post-intervention recovery, and cumulative human cost). Cataloguing 150 benchmarks across ten families and eight operational axes, we find that 0/150 occupy the deployment-evidence corner. We trace recurring evaluation failures to context blindness, horizon compression, and measurement confounding, explaining why guardrail developers build bespoke suites (41/150), and outline how to use existing suites today, a four-part reporting floor, and decoupled shared environments for deployment evidence.",
-    "url": "https://arxiv.org/abs/2612.26529v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.26458v1",
-    "title": "The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions",
-    "authors": [
-      "Krysto Dagues de la Hellerie",
-      "Mokhtar Boumedyen Billami",
-      "Catherine Faron",
-      "Fabien Gandon",
-      "Pierre Monnin"
-    ],
-    "published": "2026-12-16",
-    "summary": "Memory systems have been studied across multiple domains. Psychology and cognitive neurosciences studied human memory, knowledge management surveyed and designed corporate memories for decades, and artificial intelligence research developed many types of memories including the latest agentic memory architectures. As a result, the term ''memory'' and its derivatives are now used across many domains with different, sometimes incompatible meanings, which produces confusion and misalignment in the claims, methods and results. Recent memory frameworks for AI agents either draw definitions from other fields, or provide their own interpretation of what memory is, making it difficult to compare proposals. This motivates our work on a unified thesaurus of the different forms of memory. In this paper, we bootstrap a SKOS thesaurus unifying definitions of the human, corporate and agentic memories grounded in a literature review. Such a thesaurus aims to serve as a reliable and reusable design tool to facilitate scientific communication and memory characterization of current and future memory systems.",
-    "url": "https://arxiv.org/abs/2612.26458v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.26424v1",
-    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-    "authors": [
-      "Swarat Chaudhuri",
-      "Andrew Ferraiuolo",
-      "Anton Kovsharov",
-      "Tej Chajed",
-      "Sam Schlesinger",
-      "Karn Seth",
-      "Jonathan Katz",
-      "Charles Sutton",
-      "Pushmeet Kohli"
-    ],
-    "published": "2026-12-16",
-    "summary": "Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key security properties of the compiled machine code of libsignal, the reference implementation of the Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000 lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.",
-    "url": "https://arxiv.org/abs/2612.26424v1",
     "source": "arXiv"
   }
 ]

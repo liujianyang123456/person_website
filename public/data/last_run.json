@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-24 06:30:01",
+  "run_time": "2026-12-25 06:38:42",
   "trigger": "schedule",
   "steps": {
     "collect_papers": {
@@ -12,7 +12,7 @@
     },
     "build": {
       "ok": true,
-      "detail": "CHECK PAPERS_SCHEMA [通过] 50 篇论文通过校验 … BUILD STATUS: 构建时间 2026-12-24 06:30:01，页面 16，文章 3，Wiki 5 … BUILD ALL: 完成"
+      "detail": "CHECK PAPERS_SCHEMA [通过] 50 篇论文通过校验 … BUILD STATUS: 构建时间 2026-12-25 06:38:42，页面 16，文章 3，Wiki 5 … BUILD ALL: 完成"
     }
   },
   "changed_files": [
