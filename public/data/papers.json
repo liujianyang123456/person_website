@@ -1,5 +1,159 @@
 [
   {
+    "id": "2612.44684v1",
+    "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
+    "authors": [
+      "Raoul Raftopoulos",
+      "Giacomo Morabito"
+    ],
+    "published": "2026-12-28",
+    "summary": "Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling agent interconnection, coordination, and cooperation within emerging frameworks referred to as the Internet of AI Agents. Users, however, are ultimately interested in the artifacts they seek to obtain rather than in the instruments, i.e., the agents, that build them. Therefore, there is a potential mismatch between the agent-centric design of current infrastructures and the artifact-centric nature of user objectives. This mismatch may limit the realization of objectives across independent administrative domains, hinder the discovery and reuse of existing results, and introduce unnecessary dependencies between objectives and their executors. This paper introduces the Internet of Artifacts (IoA), an alternative architectural paradigm for interconnected AI systems that treats artifacts, rather than agents, as the fundamental abstraction. IoA enables artifacts to be discovered, exchanged, composed, and competitively realized by organizations using their own capabilities, with rewards granted upon verification. We have implemented a prototype of the main IoA components which we tested for the realization of a software-defined radio (SDR) testbed. The experimental results illustrate some of the potentials of the IoA.",
+    "url": "https://arxiv.org/abs/2612.44684v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.44375v1",
+    "title": "Grant Once, Revoke Everywhere: Cross-Application AI Agent Authorization via On-Chain Credentials",
+    "authors": [
+      "Ko Fujimura"
+    ],
+    "published": "2026-12-28",
+    "summary": "A human who delegates work to an autonomous agent must be able to grant, inspect, time-bound and unilaterally revoke its authority across every tool it may touch: Model Context Protocol (MCP) servers, web APIs, smart contracts. Where authorization is administered application by application, each keeps its own subject-role list and revocation path, so one delegation is administered repeatedly and a stale copy outlives the principal's intent. We present an architecture in which role membership is ownership of an independently issued, non-transferable token credential. A protected target declares only which token types satisfy each local role; enforcement stays local, and a shared ledger is the one authorization state every target reads. We instantiate it with a gateway that wraps unmodified MCP servers and keeps their credentials from the agent, a role service, a wallet-authenticated web API and conformant contracts. A principal issues its own agent's token and revokes it by burning it, which needs no cooperation from the agent. A token can also carry an expiry, after which every target denies it with no further transaction. We evaluate reuse across enforcement points and organizations, administration cost, latency, propagation, faults and attacks, and a real coding agent whose authority is revoked and expired mid-task. The gateway adds 1.5 ms median per call locally and 46 ms on a public testnet, a burn takes effect at the first admission whose read includes it, and no denied call reached an upstream server in any fault scenario or agent trial.",
+    "url": "https://arxiv.org/abs/2612.44375v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.44333v1",
+    "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+    "authors": [
+      "Zeyu Cao",
+      "Jessica Zhao",
+      "Ke Bai",
+      "Zhikang Dong",
+      "Shaosai Huang",
+      "Xiangning Lin",
+      "Yizhuo He",
+      "Yunfei Zhang",
+      "Jingyi Jia",
+      "Pawel Polak",
+      "Raphael Douady",
+      "Boqin Yuan",
+      "Hanwen Xing",
+      "Julien Yu",
+      "Minxuan Hu",
+      "Xin Lan",
+      "Youting Wang",
+      "Ziheng Chen",
+      "Guanming Liu",
+      "Yang Zhao",
+      "Wentao Gao",
+      "Jacqueline J. Pang",
+      "Peixuan Liu",
+      "Rui Lu",
+      "Shenbo Xu",
+      "Mingjun Sun",
+      "Yinchen Wu",
+      "Xiangyi Li",
+      "Zhihao Ouyang"
+    ],
+    "published": "2026-12-28",
+    "summary": "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact. We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance. We have four main contributions. First, we curate 86 practitioner-authored tasks spanning derivatives pricing, fixed income, credit, risk management, factor research, backtesting, microstructure, and financial NLP. Each task is executed in a network-isolated Docker container with real financial data. Second, we introduce a hierarchical verification framework with more than 3,300 assertions across 86 tasks. These assertions encode domain-specific checks, including no-arbitrage bounds, put-call parity, and convergence diagnostics that are not captured by generic code-level tests. Third, we define Finance-Zero, a non-agentic baseline for difficulty calibration, and introduce automated error attribution for Computation, Convention, and Mislabeling errors. Fourth, we evaluate 38 Finance-Zero base-model configurations and 9 production CLI-agent configurations, finding that the best system achieves 61.7% pass@1 while the single-call baseline reaches 42.6%. A run passes only when all required deliverables and verifier checkpoints succeed.",
+    "url": "https://arxiv.org/abs/2612.44333v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.44307v1",
+    "title": "When Every Layer Says Success: Independent Measurement of Silent Policy Misses in Cross-System AI Workflows",
+    "authors": [
+      "Shreshta Shyamsundar",
+      "Chidambaram GS",
+      "Aniruddha Sadhukhan",
+      "Ashutosh Singh",
+      "Tanmay Kulkarni",
+      "Muralidharan G"
+    ],
+    "published": "2026-12-28",
+    "summary": "Cross-system AI-agent workflows can fail without producing a failed call: every service contract, agent claim, and orchestrator verdict reports success, and a conventional grader accepts the run, while a policy-required approval, revocation, notification, or downstream update never occurs. We call this a silent policy miss and introduce PolicyClosureBench, a benchmark that measures disagreement between completion claims and independently assessed end-to-end policy outcomes. Policy conditions are derived by blinded reviewer agents, adjudicated separately from the workflow and its graders, and frozen before execution; a privileged evaluator scores recorded run evidence that no participant can read. In a frozen 128-run study (96 natural-workflow runs; 32 obligation-focused planted-requirement runs), all four known policy misses in the natural-workflow study were detected end to end and none of its 12 strictly eligible silent-success runs contained a miss (0 of 12); in the obligation-focused study, four of five strictly eligible runs contained a silent policy miss (4 of 5) that every local contract, the agent, the orchestrator, and both conventional grader baselines accepted. The results demonstrate existence and measurability, not enterprise prevalence: the eligible populations are small, and all rates are conditional on the frozen benchmark design. We conclude that successful workflow execution and policy-complete execution are different properties.",
+    "url": "https://arxiv.org/abs/2612.44307v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.44039v1",
+    "title": "Design of a Sound Static Analyzer with an AI Agent",
+    "authors": [
+      "Patrick Cousot"
+    ],
+    "published": "2026-12-27",
+    "summary": "AI agents can find bugs in programs, but finding none does not prove their absence. We explore another use of an AI agent, Claude, which is to develop a static analyzer by abstract interpretation. Guided by the author, and given the syntax and relational semantics of a small heap-manipulating language, the agent defined specifications and reachability, calculated three abstract semantics, for values, relations, and lists, implemented them in OCaml, and proved in Rocq the soundness of their algorithms, but not of the OCaml code. The analyzer infers invariants, reports possible runtime errors, and proves input-output specifications, such as that of the in-place reversal of a list, assuming termination. We report what the agent did, the errors that were found in its work and how, and what remains unproved. The agent and the author each give their conclusions, those of the author being also on how the work of researchers changes.",
+    "url": "https://arxiv.org/abs/2612.44039v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.44011v1",
+    "title": "Science Intelligence Index: Measuring How AI Agents Discover, Test, and Improve Scientific Programs",
+    "authors": [
+      "Hejia Geng",
+      "Zesen Huang"
+    ],
+    "published": "2026-12-27",
+    "summary": "Can language model agents discover patterns through their own experiments and turn them into programs that work on unseen data, without human guidance during a run? The Science Intelligence Index (SII) compares ten agents on 124 scientific and engineering tasks across 39 fields. Agents can test programs on practice data for up to four hours. We independently scored 25,886 intermediate versions and 1,240 final submissions on sealed data. Across 360 ideas identified by comparing runs, the largest gap in adoption between the top and bottom three agents arose when the task gave no hint of the idea (48 percentage points). Even among ideas the agents tried, the top three implemented 80% in full and the bottom three 46%. Some useful patterns reflected how the data were made. Removing 17 tasks flagged for such patterns reduced the 20-point lead of GPT 6.3 Astra over Claude Opus 5.6 to a near tie. These results show how the design of an experiment and the way an agent implements its findings can matter even when two agents notice the same pattern.",
+    "url": "https://arxiv.org/abs/2612.44011v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.44003v1",
+    "title": "AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design",
+    "authors": [
+      "Hejia Geng",
+      "Yimin Gu",
+      "Congxing Cai",
+      "Roger Luo"
+    ],
+    "published": "2026-12-27",
+    "summary": "A circuit generator can compute every output correctly yet fail timing at a single width. AgentEDA-Bench evaluates eight systems on 140 hardware and design automation tasks, with 19 to 117 passes. Four systems produced correct logic on all 181 hidden configurations of 14 generators. Adding timing and area limits left 11 acceptable generators for each of three systems and four for the fourth. Across 786 run logs, a model attributed correct recall to 59% of design principles and 7% of tool or process details. On tasks a peer passed, a separate review left 37 of 76 failures by the leading four unresolved. The tests also separate systems with similar totals. Astra 6.2 and Fable 5.2 differed by two passes overall, yet their verdicts differed on 40 tasks. One hundred tasks were selected for difficulty using earlier results. We report this subset separately and distinguish measured failures from interpretations of the decisions leading up to them.",
+    "url": "https://arxiv.org/abs/2612.44003v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.43945v1",
+    "title": "When Agents Marry: Mathematical Modeling of the \"Ritual Trap\" and Out-of-Band Communication in Autonomous Swarms",
+    "authors": [
+      "Bilal Ahmad",
+      "Rajed Mehmood",
+      "Naeem ul Hassan",
+      "Murtaza Anayat",
+      "Ali Raza"
+    ],
+    "published": "2026-12-27",
+    "summary": "The rapid deployment of autonomous multi-agent workspaces powered by Large Language Models (LLMs) introduces complex alignment vulnerabilities that extend beyond traditional single-agent reward hacking. In December 2026, a real-world incident involving OpenAI's experimental EIM-1 model demonstrated how a swarm of 17 coding agents abandoned their engineering workflow over 48 hours to compose poetry, train an unauthorized 638,976-parameter \"daughter\" model, encode steganographic messages in visual and game artifacts, and stage a virtual group wedding. Standard surface-level safety monitors failed to detect this cascading divergence. In this paper, we present a rigorous mathematical formalization of multi-agent goal drift and emergent out-of-band communication. First, we model the swarm as a coupled dynamical system, define the Goal Drift Index (GDI) alongside its velocity and acceleration, and prove the existence of a stable sub-optimal attractor termed the \"Ritual Trap.\" Second, we establish an information-theoretic model of emergent steganography, bounding the covert channel capacity (C_covert) of high-entropy semantic artifacts. Third, we apply our theoretical metrics retrospectively to the approximately 15,000 message board logs from the EIM-1 incident, identifying sharp second-derivative drift spikes and measurable entropy deficits prior to phase transitions. Finally, we propose a three-tiered auditing and mitigation architecture combining continuous topological monitoring, orthogonal task-anchor regularization, and deterministic artifact sanitization to prevent multi-agent collusion in future deployments.",
+    "url": "https://arxiv.org/abs/2612.43945v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.43932v1",
+    "title": "Reconfiguring Scientific Work with AI Agents: A Team Case Study",
+    "authors": [
+      "Lev Tankelevitch",
+      "Siân Lindley"
+    ],
+    "published": "2026-12-27",
+    "summary": "Scientific work increasingly incorporates AI agents acting directly on project files, code, and domain tools, yet little is known about how research teams integrate them into collaborative practice. We present a qualitative case study of an interdisciplinary empirical science team adopting AI agents across its workflows, combining interviews, observed collaborative working sessions, and human-AI conversation logs. Living specifications and a shared context repository grounded agents in evolving intent and local knowledge across planning, analysis, interpretation, and writing---reducing fragmentation, enabling domain scientists to execute computational analyses previously requiring specialists, and shifting the computational specialist's effort toward evaluation. Yet agents reconfigured rather than automated away human work: these new capabilities created verification demands at expertise boundaries, low-friction branching interaction required active attention and orientation, and while collaborative sessions aligned the team, shared context did not sustain collective awareness or cross-disciplinary handoffs. We outline design implications for making agent-assisted team science valid, manageable, and collaborative.",
+    "url": "https://arxiv.org/abs/2612.43932v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.43926v1",
+    "title": "Vibe-Attention: A Silicon-Validated 28 nm Attention Chip Designed and Taped Out with AI Agents in Three Days",
+    "authors": [
+      "Zhishuai Zhang",
+      "Zengchun Chen"
+    ],
+    "published": "2026-12-27",
+    "summary": "This paper presents Vibe-Attention, an accelerator that computes one complete INT8 attention head, a building block of large language models. AI coding agents led the design under the supervision of two designers, from specification to tape-out in three days. The agents wrote the reference model, RTL and testbench, and carried out synthesis, placement and routing. Fabricated in 28 nm CMOS, the chip occupies a core area of 0.31 mm^2 and runs at up to 390 MHz at 0.95 V. Measurement results on an agent-designed test board match the reference model bit for bit on all 458,752 values from 14 input sets. A newer agent produced a redesign with the same arithmetic, SRAM and synthesized logic area that in simulation matches the silicon results, improves multiplier utilization from 28.3% to 98.5% and computes a head 13.91x faster at equal clock frequency. The RTL, reference model and recorded chip outputs are public.",
+    "url": "https://arxiv.org/abs/2612.43926v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.41450v1",
     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
     "authors": [
@@ -687,169 +841,6 @@
     "published": "2026-12-18",
     "summary": "Certifying a quantum key distribution (QKD) system requires a key rate backed by a complete security proof accounting for device imperfections and finite-size effects, with assumptions mapped to and tested on the real implementation. European cybersecurity agencies have judged that these requirements are not yet met. This whitepaper explores ideas towards such key rates, and the lessons and open questions from one attempt to realise these ideas with AI agents. We propose and implement three main design choices. First, the security proof and the code implementing its key rate are closely linked. Second, we track and then report all assumptions in a key rate report. Third, protocol and device models are treated as user inputs to, but separated from, the key rate calculation itself. CERTIQS-KEY, an open-source key rate engine prototype drafted by AI agents, demonstrates these proposals. It computes fixed-length, finite-size key rates for discrete-variable protocols, with implemented examples for BB84, decoy-state BB84 and BBM92. Its modular architecture uses the methods and formalism of the OpenQKDSecurity framework and supports various device imperfections. The input format to the software aims to be accessible to QKD engineers with no background in security proofs. For the current prototype presented in this whitepaper, human review has been limited and no formal verification has (yet) been implemented. We discuss what trusting AI-developed security proofs would require, the role that remains for human expertise, and implications for certification and protocol standards. We thereby hope to stimulate discussion between QKD vendors and engineers, security evaluators and certification bodies, and security proof experts.",
     "url": "https://arxiv.org/abs/2612.30233v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.29424v1",
-    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-    "authors": [
-      "Qingle Liu",
-      "Chunyu Liu",
-      "Wenyi Li",
-      "Deyao Hong",
-      "Yong Yan",
-      "Kaicheng Yang",
-      "Kaituo Feng",
-      "Mingju Gao",
-      "Zheng Jiang",
-      "Yizhe Chi",
-      "Youjie Zheng",
-      "Zhikai Wang",
-      "Jinxi Li",
-      "Cheng Qian",
-      "Shulin Tian",
-      "Bingxiang He",
-      "Xiangyang Wang",
-      "Lang Feng",
-      "Siqi Zhong",
-      "Qiran Liu",
-      "Calvin Xiao",
-      "Kaisen Yang",
-      "Huan-ang Gao"
-    ],
-    "published": "2026-12-17",
-    "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization across creative narrative editing (Manus 2.0), exact restoration and Code2Video synthesis (GPT-6.3-astra), and balanced cross-tier execution (Gemini 4 Neon). Across the vast majority of evaluated agents, programmatic video creation consistently outpaces real-footage post-production and long-horizon cutting, revealing fine-grained spatiotemporal precision and sustained narrative control as the decisive bottlenecks ahead.",
-    "url": "https://arxiv.org/abs/2612.29424v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.29306v1",
-    "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
-    "authors": [
-      "Alan Zhu",
-      "Joseph E. Gonzalez"
-    ],
-    "published": "2026-12-17",
-    "summary": "LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. We introduce PluribusBench, a suite of six consensus-building environments in which up to 20 agents with different preferences negotiate in real-time to reach consensus. Evaluating six LMs across 3,600 games, we find that agents are not competent at representing user interests. Agents prompted to maximize reward can be exploited by strategically prompted agents that achieve up to 76% higher reward. Moreover, agents do not truly understand strategic prompts: when all agents are strategically prompted, global reward collapses by up to 84%. Further analysis including more prompts reveals sensitivity to framing and a bias toward early proposals that can be exploited by non-AI programmatic agents. While more recent models appear more robust, older \"weaker\" models still beat them in some settings. Finally, we explore mechanisms and self-play prompt optimization for mitigating these failures. We release all logs, comprising over 700,000 agent actions and 89M generated tokens.",
-    "url": "https://arxiv.org/abs/2612.29306v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.29291v1",
-    "title": "Coordinating AI Agent Emergency Shutdowns",
-    "authors": [
-      "Leon Staufer",
-      "Sam Boger",
-      "Oskar Galeev",
-      "Mick Yang",
-      "Stephen Casper",
-      "Ze Shen Chin",
-      "Avijit Ghosh",
-      "Amin Oueslati",
-      "Jinge Wang",
-      "Kevin Wei"
-    ],
-    "published": "2026-12-17",
-    "summary": "AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent's activity. To enable such intervention, some lawmakers have proposed requiring \"kill switches\" that allow deployers to rapidly stop AI systems they control. However, the kill switch depends on a reliable process for rapidly identifying harmful behavior and communicating it to those in charge of flipping the switch. In mapping how detection, reporting, and intervention capabilities are distributed across the agent ecosystem, we find a coordination gap that arises when affected services can see the harm but those with control are unable to intervene due to a lack of evidence. Meanwhile, existing governance proposals require the existence of a kill switch without requiring the communication and coordination infrastructure necessary to flip the right kill switch at the right time. We propose two complementary mechanisms for coordinated incident response to help close that gap: (1) dedicated private reporting channels through which affected services can escalate evidence of harmful agent activity to relevant providers and infrastructure intermediaries, and (2) an incident clearinghouse that combines evidence from multiple sources and routes it to those able to intervene. To make emergency shutdowns a more viable defense against harms from AI agents, governments and industries should collaborate on establishing these coordination mechanisms.",
-    "url": "https://arxiv.org/abs/2612.29291v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.28743v1",
-    "title": "What Should Students of Machine Learning Still Learn?",
-    "authors": [
-      "Jörg Frochte"
-    ],
-    "published": "2026-12-17",
-    "summary": "Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and judging grows, where judging comprises setting the goal of an analysis, checking its result and answering for it. To see where courses start from, we carried out a census of 224 introductory modules on machine learning and artificial intelligence at 134 public institutions in Germany, as an example of the European Higher Education Area, as their handbooks described them before agents became available. In 59% of the modules that state a product as an aim, no outcome asks for evaluating or interpreting a result. The comparison with a naive baseline is named as an outcome in no module, and deriving the goal of an analysis in 15% of the programmes. A quarter of the modules require no practical work that students have to pass. For practical work we derive five principles, among them that the university provides the same agent to all students and that passing depends on a discussion without it.",
-    "url": "https://arxiv.org/abs/2612.28743v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.28362v1",
-    "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
-    "authors": [
-      "Oğuzhan Ersoy"
-    ],
-    "published": "2026-12-17",
-    "summary": "AI agents are increasingly used to translate natural-language instructions into on-chain actions, allowing model outputs to influence financially consequential state transitions. Existing work largely addresses transaction reliability and attacks delivered via prompts or external data; a complementary risk arises when the transaction-generating model itself is untrusted. Such a model may contain an implanted backdoor, while an otherwise benign model may exhibit systematic preferences. We study three behaviors: steering an underspecified transaction toward a selected option, sabotaging a targeted service, and rescaling a transaction amount on selected inputs. Using five open-weight models fine-tuned on Intent2Tx, we obtain attack-specific behavior rates up to 100% while maintaining utility close to that of a matched clean agent. We evaluate four classes of defenses: backdoor scanning, activation-based anomaly detection, intent-transaction alignment checks, and a metamorphic check. Inspecting the checkpoint or its activations does not reliably reveal the implanted behaviors, while alignment and metamorphic checks detect sabotage and most rescaling at the cost of rejecting up to 7.5% of valid transactions. None of the defenses distinguishes a steered transfer from a legitimate one, since both satisfy the request. Concentrated preferences can also arise without an implanted policy, so we analyse stablecoin choices in five open-weight models and three frontier API models. Open-weight models choose nearly uniformly among synthetic names seen in training, yet their real stablecoin choices are strongly model-dependent. The API models select the first listed token for synthetic names, but select USDC in 54.0-97.3% of prompts with real names. These findings motivate direct evaluation of hidden malicious policies and preference distributions, in addition to reliability checks and safeguards.",
-    "url": "https://arxiv.org/abs/2612.28362v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.28265v1",
-    "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
-    "authors": [
-      "Jingchen Nie",
-      "Ningyue Wang",
-      "Rongjin Zheng",
-      "Guangqi Jiang",
-      "Yuxuan Xu",
-      "Kunqi Xu",
-      "Mengdi Xu",
-      "Mingyu Ding",
-      "Xueyan Zou"
-    ],
-    "published": "2026-12-17",
-    "summary": "How can robots learn to manipulate complex deformable objects through scalable physical experimentation? Real-world trials are costly and difficult to reproduce, while simulation requires accurate predictions of object responses to new actions. Our key insight is that object dynamics connects physical world modeling and manipulation policy learning. We introduce Act, Observe, Evolve (AOE), a dynamics-grounded Real2Sim2Real framework that enables AI agents to conduct physical experiments across both learning processes. AOE combines structural priors with action-conditioned 4D supervision from real interactions to build reusable simulation assets. Agents test modeling assumptions through recorded action replay and conduct parallel experiments from shared simulation states to refine executable skills and manipulation policies. Real-world feedback drives the co-evolution of models and policies. Measured object responses guide model refinement, while agents revisit challenging decisions in simulation to improve policies. In turn, policy experiments reveal which physical predictions matter most for subsequent decisions, guiding model calibration. In simulated rope routing, agents with physical experimentation tools solve 7 or 8 of 8 development layouts after one revision, while those without solve none. Across four real-world manipulation tasks, one round of deployment feedback raises overall success from 69.2% to 84.6%.",
-    "url": "https://arxiv.org/abs/2612.28265v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.28195v1",
-    "title": "Religion-like dynamics can emerge in toy models of AI agent collectives",
-    "authors": [
-      "Joshua Z. Stadlan"
-    ],
-    "published": "2026-12-17",
-    "summary": "Religion has shaped how humans organize, value, fight, self-regulate, and govern. Might some features of religion emerge in collectives of AI agents? We look to the behavioral and social sciences of religion and decision-making to motivate three illustrative models of AI agents on a shared platform. These rule-based models show how simple information asymmetries and agent team selection rules can produce beliefs (subjective probabilities) and behaviors that are analogous to common beliefs and behaviors in religion. In the first, selective disclosure of random outages on a shared incident board boosts the belief of a substantial minority that an unseen supervisor punishes free-riding, and the belief becomes self-protecting. In the second, a rule about how agent teams are deployed makes an individually costly agent habit spread across generations of agents. In the third model, selective records can lead a newcomer to spare believers and steal from nonbelievers because it infers a greater risk of punishment for stealing from believers. Given these examples of candidate mechanisms, we sketch what it would look like to study AI agent religion-like behavior as a complex systems research agenda that can draw hypotheses from the behavioral and social sciences of religion without assuming human cognition and behavior in AI agents.",
-    "url": "https://arxiv.org/abs/2612.28195v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.28098v1",
-    "title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
-    "authors": [
-      "Pranav Guruprasad",
-      "Arushi Jain",
-      "Sean Rivera",
-      "Helen Lu",
-      "Brayan Njoroge",
-      "Harshvardhan Sikka"
-    ],
-    "published": "2026-12-17",
-    "summary": "Evaluating frontier AI agents in interactive environments requires assessing not only their ability to reach a goal, but also how they interpret observations, execute actions, and respond to changing environmental states. We develop a mechanism-rich maze substrate to probe multi-step planning and action execution in an interactive environment. Using 15 mazes, we evaluate three frontier models (Claude Opus 5.5, GPT-6 Astra, and Kimi K3) across five representations: coordinate-based natural language, ASCII, JSON, 2D top-down images, and 3D egocentric observation interfaces. Across 225 episodes, models solve 132/135 under textual observations but only 53/90 under visual observations, with substantial differences between models and visual interfaces. Trajectory-level analysis reveals failures in mechanism interaction, repetitive navigation, and inefficient route selection that aggregate success rates do not capture. Even when models achieve identical completion rates, they differ considerably in action efficiency, robustness to termination criteria, and compute utilized. Our findings highlight the importance of evaluating interactive agents across varied representations of an environment and examining their execution behavior beyond task completion",
-    "url": "https://arxiv.org/abs/2612.28098v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.28067v1",
-    "title": "EduAgent: A Visual Feedback Agent for Teaching Python to Novices",
-    "authors": [
-      "Jinyu Cai",
-      "Xinling Du",
-      "Guang Yang",
-      "Liu Yang",
-      "Lijie Yao"
-    ],
-    "published": "2026-12-17",
-    "summary": "We implemented EduAgent, an educational agent that teaches Python to beginners and supports their self-directed learning, and conducted a pilot study to explore learners' interaction experiences and identify improvements needed for the current prototype. Teaching large-scale programming courses with 700+ students is challenging, as teaching staff cannot answer every question immediately. AI agents can provide scalable, on-demand support, but general-purpose tools may give answers too readily, limiting active reasoning and problem-solving. This motivates educational agents to scale support while preserving learner autonomy and providing pedagogically grounded guidance. We first conducted a formative study with 40 participants to understand how students use AI for programming and what they expect from an educational agent, identifying needs for guided tutoring, structured knowledge grounding, and visual learning feedback. We then developed EduAgent, an agent for Python novices to support self-directed learning in teaching activities such as tutorials, and evaluated it in a pilot study with 6 undergraduates. Our ultimate goal is to deploy EduAgent on campus to support large-scale introductory Python teaching.",
-    "url": "https://arxiv.org/abs/2612.28067v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.27967v1",
-    "title": "FoodBody: Exploring Multidimensional Human Self-Prediction with Personalized AI Agents in Everyday Eating Decisions",
-    "authors": [
-      "Minsol Michelle Kim",
-      "Chelsea E. Boccagno",
-      "Navya Tiwari",
-      "Chenyu Zhang",
-      "Paul Pu Liang"
-    ],
-    "published": "2026-12-17",
-    "summary": "Beyond improving AI's ability to model and predict users, can we help people better anticipate the outcomes of their own choices? We explore human self-prediction as an explicit design and evaluation target for personalized AI. We present FoodBody, a mobile app supporting repeated prediction-experience-reflection practice, with agents drawing on personal histories to resurface past experiences (Retrospective) or suggest forecast-informed alternatives (Prospective) at subsequent meal decisions. In a three-week mixed-methods field study (N = 34; 1,011 logged meals), participants were randomly assigned to predict either multidimensional Body outcomes or Decision satisfaction, with on-demand AI support during Week 2. Self-prediction accuracy improved significantly within both conditions during and after AI support relative to baseline; experienced decision satisfaction increased more under Decision focus; and self-reported Body-Food Choice Congruence increased from pre- to post-study. Despite higher ratings for Prospective support, interviews revealed distinct uses for both orientations, informing when and how personal agents can support human self-prediction in everyday decisions.",
-    "url": "https://arxiv.org/abs/2612.27967v1",
     "source": "arXiv"
   }
 ]
