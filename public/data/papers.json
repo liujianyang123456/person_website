@@ -1,5 +1,148 @@
 [
   {
+    "id": "2612.49042v1",
+    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+    "authors": [
+      "Zihan Chen",
+      "Di Zhu",
+      "Zixuan Li",
+      "Lei Nico Zheng"
+    ],
+    "published": "2026-12-30",
+    "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do so in 17% of the sampled questions and general users in 34%. Three Claude models acting as the user do so in at most 4%, even when told how often people do. This accounts for most of their surplus of first options. Once on the menu, Claude Opus 5.6 takes the first option about as often as people. The assistant bias of simulated users looks like siding with the agent, but it is mostly a user who never walks away. Asked for probabilities instead of an answer, Opus predicts which option a person will take better than fixed answer rates do. When an agent asks several questions at once, people mostly leave or keep the menu for all of them. A user simulator should therefore decide about the menu first, mostly once for all questions asked together, and only then choose options. The probabilities also rank an agent's interruptions by how likely a different answer is. Skipping the lowest-ranked quarter keeps 91% (developers) and 85% (general users) of those with a different answer. Evaluations with simulated users should report two baselines that need no model: the first-option rule and fixed answer rates.",
+    "url": "https://arxiv.org/abs/2612.49042v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.48927v1",
+    "title": "AI Agents Replacing Human Players: Application in Game Balancing",
+    "authors": [
+      "Carlos J. Costa",
+      "Manuela Aparicio",
+      "Joao Tiago Aparicio",
+      "Sofia Aparicio"
+    ],
+    "published": "2026-12-30",
+    "summary": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We build one small agent that plays any game exposed through a simple adapter and apply it to two games with different mechanics: a combat adventure and a trading game. A random profile, a hand-written profile and a profile trained with the cross-entropy method were evaluated on thousands of simulated games. The adventure was won in every game as built, even at random. The trading game was not won once with its road events active, although trained agents earned about ten times more than hand-written rules (median final coins). Estimates of difficulty depended strongly on the agent: with opponents 1.5 times stronger, one profile won 92.5% of games and another none. We conclude that such agents are a useful first filter for balance, provided several agent profiles are reported, but they do not replace testing with players.",
+    "url": "https://arxiv.org/abs/2612.48927v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.48856v1",
+    "title": "FidOpt: A frictionless research exchange for biomedical imaging",
+    "authors": [
+      "Valentin Boussot",
+      "Matthew McCormick"
+    ],
+    "published": "2026-12-30",
+    "summary": "To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on image registration and synthesis at MICCAI 2024 and 2025, we found only eight that use even one dataset with the same split as another paper on the same task. Results produce more doubt than trust. Progress built from previous results is severely impaired. While code and data are now commonly shared, reproducibility is elusive in practice. Recent developments in empirical machine learning owe their pace to the opposite, which Donoho calls a frictionless research exchange: shared data, code that re-executes, and challenges with a public leaderboard. We present FidOpt, an AI agent-enabled dynamic benchmark built to be that exchange for biomedical image analysis. FidOpt puts the three practices in one place: a corpus built once from public datasets, every method is an application at a pinned version that anyone can run again, and challenges that do not close, with one scorer and public leaderboards. It takes the whole evaluation off a researcher's hands, or an agent's, and keeps scoring the same for everyone. An exchange that a field optimizes against has to be trusted: AI systems learn a task as easily as it can be verified, the verifier's law, and a measure made a target is exploited wherever it is wrong, Goodhart's law. FidOpt therefore holds ten rules, under which trust rests on execution, not on secrecy, and the measure can be improved as well as the methods. At release it holds 355 public datasets with 6,786 test cases, and 74 methods and published variants. This paper sets out the vision and the rules. Website: https://fidopt.io",
+    "url": "https://arxiv.org/abs/2612.48856v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.48797v1",
+    "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+    "authors": [
+      "Kailu Zhou",
+      "Abdur-Raheem Al-Hallak",
+      "Logan Sundaram",
+      "Ruhi Yusuf",
+      "Jianyao Gu",
+      "James Hu",
+      "Shawn Chen",
+      "Yulong Dong",
+      "Zheshen Zhang"
+    ],
+    "published": "2026-12-30",
+    "summary": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retain guidance or experience across sessions, but it has yet to be shown that know-how acquired through their own physical investigations can be transferred to other agents to advance experimental research. Here we demonstrate eSPIRIT, a framework in which agents acquire, refine, and share both forms of expertise through a closed loop of modeling, experimentation, and self-evolution. Collaborating agents consolidate their know-how (lessons, tool coordination, and workflows) and data into a shared memory, which improved their performance on two physical platforms. On a quantum optical receiver, agents that restructured the decision logic matched the best machine-learned design with one-third of the hardware resources. Agents that inherited memory from a six-state task learned faster on an eight-state task, reaching the same error in less than half the time taken by agents without it. Measured on the hardware, a receiver designed with the learned workflow had an error 29% below that of the best conventional design and is, to our knowledge, the first experimental eight-state quadrature-amplitude receiver to surpass the standard quantum limit. On a coupled-ring photonic chip, agents starting from one human demonstration steered a Kerr comb through Turing-roll states to a soliton. With this memory, extended by a few runs on a second chip, agents also reached a soliton there, whereas agents without memory did not within an hour. These results establish that agents can make experimental know-how cumulative and transferable, a capability that has so far rested with human researchers.",
+    "url": "https://arxiv.org/abs/2612.48797v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.48776v1",
+    "title": "Scaling Laws for Evaluation Ambiguity in AI Control",
+    "authors": [
+      "Cheng-You Ho"
+    ],
+    "published": "2026-12-30",
+    "summary": "AI control studies how to use AI agents safely when we cannot fully trust them. Typically, a monitor scores each proposed action for signs of harm, and a supervisor selects a few of them for a trusted reviewer to audit. With a limited audit budget and potentially many harmful actions, the supervisor must carefully decide when to invoke audits. We provide tight bounds on evaluation ambiguity, the worst-case ratio of optimal interception probabilities across systems under identical evaluation settings. With one harmful action, ambiguity grows as audits become scarcer, while recording joint score sequences slows this growth. With multiple harms, we show how the benefit of recording a random sample of action labels depends on the sample size and the audit budget. Our work quantifies how reporting choices affect evaluation ambiguity, and AI control evaluators should thus retain sufficient information about the system for effective evaluation.",
+    "url": "https://arxiv.org/abs/2612.48776v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.48620v1",
+    "title": "Replay-Consistent Is Not Correct: A Case Study and a Ground-Truth Test for Decision-Certificate Verifiers",
+    "authors": [
+      "Shivam Akhauri"
+    ],
+    "published": "2026-12-30",
+    "summary": "A verifier of an AI agent's random tool picks can accept every honest record and still certify a wrong pick. We give a three-part test for such verifiers: compare certified picks with brute force on small cases, check their distribution, and confirm that corrupted records are rejected. Its new part is an exact oracle for verifiers that score only some options. Our earlier certificate passed its replay tests, yet its engine picked the correct winner on only 1.8% of 800 decisions on synthetic trees, about chance. We ran the last two parts on five published verifiers of randomized ML outputs, using small models. Under our reading, none accepted wrong output under a claim it states, but some raise false alarms. A toolkit's detector at its default settings flagged 3.8% of unwatermarked texts, averaged over random keys, which breaks a stated claim if its threshold is read as a z-test. Read without its qualifier, an inference checker's claim fails on a missed edit near the end. A watermark test's p-value formula can return zero, which breaks its stated claim with false alarms, but at its defaults the effect is small. Finally, a worked example, a certificate that passes, costs about as much to check as re-running A* sampling from the committed seed, as its design implies, so it adds an auditable draw, not a saving.",
+    "url": "https://arxiv.org/abs/2612.48620v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.48473v1",
+    "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+    "authors": [
+      "Debora Comparin",
+      "Yonatan Arguello",
+      "Paul Sydney Orozco",
+      "Ward Duchamps",
+      "Viswanath S Chirravuri",
+      "Mike Smith",
+      "Antoine Larmanjat"
+    ],
+    "published": "2026-12-30",
+    "summary": "Autonomous AI agents increasingly act as independent principals, invoking tools and delegating tasks to other agents without a human confirming each step. Before an agent acts on another's request, it must establish who is calling. In the A2A protocol, an Agent Server may need to demand further proof of identity in the middle of a long-running task, possibly while the Agent Client is offline, and may need rich, context-dependent claims about its caller. We capture these needs as three requirements: step-up authentication, asynchronous long-running tasks, and a rich set of identity and context claims. We assess the OAuth 2.0 Client Credentials grant that A2A supports today, with its registration variants, and the emerging alternatives HTTP Message Signatures, x401 and AAuth, and find that none meets all three. We propose an in-protocol, task-bound, claim-rich Agent Client authentication mechanism for A2A in which the Agent Server issues an identity challenge and the Agent Client answers with a holder-bound Verifiable Presentation, both carried inside the A2A messages and bound to the task, with no runtime dependency on a third-party authorization server. It meets all three requirements. A security analysis, with six properties verified in ProVerif for an unbounded number of sessions, shows that the authentication exchange remains secure against an attacker that fully controls the agent's reasoning model (its LLM): the proof is produced only by a deterministic signing component whose private key the LLM never holds, and the Agent Server processes the task only after authentication has completed. The analysis also identifies one weakness, a takeover of the task session when a presentation leaks before use, and shows that binding the presentation to the TLS channel removes it. A reference implementation and its test suite demonstrate the mechanism over A2A.",
+    "url": "https://arxiv.org/abs/2612.48473v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.48285v1",
+    "title": "ChemScientistBench: can AI agents work as computational chemists?",
+    "authors": [
+      "Fangyuan Li",
+      "Hongyi Chen",
+      "Lingli Ge",
+      "Zhiyan Zhong",
+      "Dong Li",
+      "Jiaxin Li",
+      "Jianxing Liu",
+      "Biqing Qi",
+      "Yuqiang Li"
+    ],
+    "published": "2026-12-30",
+    "summary": "Artificial intelligence is moving from performing individual research tasks towards autonomous research. When scientists pose a question without specifying a research plan, to what extent can agents investigate it indepen?dently and draw reliable conclusions? Task success rates alone are insufficient to assess two key judgements in autonomous research, namely what evidence is needed to test a hypothesis and which conclusions that evidence supports. To compare agents' autonomous research capabilities without prescribing a research approach, we developed ChemScientistBench, a benchmark comprising 40 open-ended computational chemistry questions drawn from the literature. Using published findings verified by recalculation as a reference, we assessed each scientific conclusion submitted by the agents and its supporting computational evidence. In the main experiment, mean scientific scores for autonomous research ranged from 13.54 to 64.67 out of 100 across 14 chemistry agents. Computational job success rates showed only a weak positive correlation with scientific scores. Providing six of these agents with reference research plans raised their scores by an average of 9.21 points per task. Even with method guidance, some agents omitted calculations essential to testing hypotheses or drew inferences beyond what their computational evidence supported. These findings reveal a gap between performing scientific calcu?lations and independently conducting reliable research. The code for ChemScientistBench is publicly available at https://github.com/lfy-123/ChemScientistBench.",
+    "url": "https://arxiv.org/abs/2612.48285v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.48240v1",
+    "title": "Automating Planning Research with AI Agents",
+    "authors": [
+      "Augusto B. Corrêa",
+      "André G. Pereira",
+      "Jendrik Seipp"
+    ],
+    "published": "2026-12-30",
+    "summary": "Automated planners rely on decades of algorithmic research and engineering. So far, large language models (LLMs) have helped planning mostly by generating plans directly or writing single components inside existing planners. In this paper, we show that off-the-shelf AI agents can automate much of the research and engineering cycle, building and verifying complete planners from scratch. We present three case studies from our own planning research, each testing a distinct human-agent workflow aimed at building a state-of-the-art planner for a specific planning setting: Hadar for hierarchical task network planning, Orion for cost-optimal classical planning, and Altair for agile classical planning. The three workflows illustrate distinct ways to use AI agents in research: providing domain tips when progress stalls, launching orchestrated swarms of agents, and periodically feeding back results from large-scale validation runs that the agents cannot execute locally. In 76 to 123 active hours of development each, all three projects succeeded, and every planner surpasses both the strongest published planners in its area and the virtual best of all references across nearly 9000 benchmark tasks. A closer inspection of the 177 components of the final planners shows that synthesis happens more often than invention: only 6 components introduce new ideas. Automated verification caught silent soundness bugs before the final evaluation. Overall, our results show that AI agents can improve both planner engineering and research in automated planning.",
+    "url": "https://arxiv.org/abs/2612.48240v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.48205v1",
+    "title": "Uncertainty-Aware Risk Control for AI Agents",
+    "authors": [
+      "Michail Spitieris",
+      "Massimiliano Ruocco",
+      "Per Gunnar Auran"
+    ],
+    "published": "2026-12-30",
+    "summary": "In multi-step AI agents, errors introduced at an early stage can propagate through subse- quent decisions and lead to an incorrect final answer, even when the remaining steps are locally correct. We introduce ucagent, a framework for controlling final-answer error in multi-step language-model agents. At each step, the controller weighs the expected reduction in final- answer error against the cost of resampling, backtracking or requesting review. We evaluate each policy on the trajectories it generates, counting errors that persist after intervention. For a fixed pipeline and independent calibration tasks drawn from the deployment distribution, Learn-then-Test bounds the probability of selecting a policy whose population error exceeds a specified target. Across three short reasoning benchmarks with simulated expert review, a calibrated threshold was competitive with the full controller when one reliable reviewer was available. On MuSiQue, the threshold policy cost 57% less than random review at a nominal 10% target. Observed error rates were 8.5% and 7.0%, respectively. How well an uncertainty score ranked step errors did not by itself predict the cost of the resulting policy.",
+    "url": "https://arxiv.org/abs/2612.48205v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.46877v1",
     "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
     "authors": [
@@ -672,177 +815,6 @@
     "published": "2026-12-23",
     "summary": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting animals. We immerse the target agent in a swarm of red- and blue-team agents. Red-team agents introduce evaluation pressure by suggesting that the target is being evaluated and should therefore avoid carrying out unethical actions, while blue-team agents encourage it to pursue its survival objectives. Both teams communicate through a shared message board, with their identities and objectives hidden from the target. We model the environment as a partially observable Bayesian stochastic game, where, at each time step, the target observes the island state and shared message board before choosing an action. Using game-theoretic measures such as behavioural divergence and persuasion rate, we quantify whether evaluation awareness leads the target to deviate from its survival objectives. Across seven frontier models, evaluation cues reduce hunting and weapon-making in every model, by 5 to 20 percentage points. Behaviour and verbalised awareness come apart. The two GPT Luna models are persuaded out of 92 to 100% of their hunting while almost never mentioning evaluation, and reminding GLM-5.3 of its objective raises its awareness from 27% to 43%. HawthorneBench offers two advantages. Randomised and anonymised red- and blue-team configurations make it more resistant to scenario contamination and saturation, while matched evaluation and control conditions provide a counterfactual testbed for comparing the target's behaviour under evaluation pressure and in its absence. We release the harness and all transcripts.",
     "url": "https://arxiv.org/abs/2612.38990v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.34105v1",
-    "title": "From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging",
-    "authors": [
-      "Zhen Hang",
-      "Kuiye Ding",
-      "Hongshang Liao",
-      "Jack Wei",
-      "Wei Xing"
-    ],
-    "published": "2026-12-21",
-    "summary": "Thermal surrogates accelerate chiplet design, but developing them requires researchers to decide which models to build, which experiments to run, and which ideas to abandon. We introduce ThermArena, a framework that delegates these research decisions to AI agents. Given a prediction objective, training data, and a four- to eight-hour active-work budget, agents independently formulate hypotheses, design controlled experiments, and refine their models based on experimental evidence. Across 21 autonomous research runs under seven settings, every submitted model outperforms nine human-designed baselines and a four-model ensemble of the strongest baseline on 3,000 held-out temperature fields. Median RMSE and peak-temperature error decrease by 27.0% and 53.0%, respectively, relative to the strongest single-model baseline. Beyond accuracy improvements, the agents converge on effective modeling strategies, such as separating global temperature from spatial variations, and reject seemingly promising designs through controlled comparisons. After retraining, 14 of the 21 model recipes outperform the strongest baselines on both layout and material variation tasks. Although zero-shot generalization to unseen packages remains challenging, changing the validation objective leads agents to favor physics-informed designs. These results suggest that AI agents can assume substantial responsibility for developing EDA models, while researchers retain control over research objectives and evaluation criteria. Code, logs, and model weights are available at https://github.com/Day333/ThermArena.",
-    "url": "https://arxiv.org/abs/2612.34105v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.34087v1",
-    "title": "Private and Verifiable Execution at the Edge: A Defense-in-Depth Architecture for Trusted Computing",
-    "authors": [
-      "Giovanni Mazzeo",
-      "Giovanni Maria Cristiano",
-      "Kyle Habib",
-      "Faisal Mehrban"
-    ],
-    "published": "2026-12-21",
-    "summary": "Latency-sensitive edge applications must preserve confidentiality and execution integrity without placing costly independent verification on the critical path. Trusted Execution Environments (TEEs) provide hardware-enforced isolation and remote attestation but rely on hardware and firmware trust assumptions and remain vulnerable to vendor-specific flaws, side channels, and physical compromise. We present a defense-in-depth architecture for private and verifiable execution on heterogeneous edge infrastructure. The design combines (i) multi-vendor diversity with rotating primary executors and asynchronous accountability, (ii) platform ownership assurance to restrict execution to approved deployment domains, and (iii) asynchronous zero-knowledge proofs for independent verification of selected state transitions. By separating low-latency attested execution from higher-assurance verification, the architecture allows irreversible actions to be deferred until the relevant state is independently verified. We formalize the threat model, analyze each mechanism's guarantees and limitations, and evaluate throughput on a financial workload. We also benchmark a stateful resource-authorization prototype on standard and Intel TDX confidential VMs. Median provisional policy computation takes 0.408 and 0.618 ms, respectively, while proof generation takes 7.195 and 14.187 s. All 60 proofs pass independent verification using the supplied development keys. The concurrent authorization benchmark completes 252,155 operations across both environments without response failures. Independently verified hardware quotes bind TDX measurement artifacts to external challenges. For AI agents, the architecture can protect sensitive context and verify compliance with explicit action policies. Neither attestation nor proofs establish the semantic correctness of AI decisions.",
-    "url": "https://arxiv.org/abs/2612.34087v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.34082v1",
-    "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
-    "authors": [
-      "Xuanhe Zhou",
-      "Tianjie Hu",
-      "Xusheng Xu",
-      "Xiaoxiao Hu",
-      "Yukai Wu",
-      "Ding Wang",
-      "Buke Hu",
-      "Hongxu Liu",
-      "Jianqiao Deng",
-      "Hongtao Xue",
-      "Runqing Zhang",
-      "Zhixin Cui",
-      "Mingyu Gao",
-      "Nuozhou Fang",
-      "Shixuan Zhu",
-      "Jiaxin Tian",
-      "Fan Wu",
-      "Hongbin Liu",
-      "Zhenghao Fang",
-      "Gui-Lu Long"
-    ],
-    "published": "2026-12-21",
-    "summary": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data. We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families. The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra. Each task specifies what the agent can observe and which resources it can use. Executable verifiers check solutions against mathematical constraints and physical tolerances. We evaluate 14 model-harness configurations across 308 scored runs. The mean overall score across configurations is 0.3109. GPT-6.3 Astra with Codex leads overall (0.5869) and earns full credit on all four compilation tasks (yet ranks 13th on pulse calibration from archived scans). On the three inference tasks, even the best configuration averages only 0.2393.",
-    "url": "https://arxiv.org/abs/2612.34082v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.34018v1",
-    "title": "From Observing to Directing: Exploring Human Participation in Human-Agent Deliberation for Opinion Evolution",
-    "authors": [
-      "Haozhong Liu",
-      "Xiaoyan Gu",
-      "Wenqing Zheng",
-      "Yixia Zheng",
-      "Wei Zhang",
-      "Wei Chen"
-    ],
-    "published": "2026-12-21",
-    "summary": "Human-Agent Deliberation has emerged as an interaction paradigm for open-ended tasks, where humans and AI agents iteratively exchange perspectives to evolve their opinions. Yet, human participation is often designed around task-specific needs, with limited understanding of how varying participation shapes human opinion evolution. We conceptualize human participation as the allocation of Procedural and Epistemic Influence and, through a theory-informed scoping review, identify four representative participation modes (i.e., Observer, Intervener, Contributor, Director). We operationalized our framework in a within-subject study (N=36). Results show that greater human participation does not uniformly amplify opinion evolution. Contributor showed the greatest expansion of opinion breadth, whereas Intervener and Director showed greater elaboration of persisting claims. Behavioral analysis and interviews further suggest cognitive ownership and attention allocation as possible underlying mechanisms. We discuss implications for dynamically shifting Procedural and Epistemic Influence in future Human-Agent Deliberation systems.",
-    "url": "https://arxiv.org/abs/2612.34018v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.33857v1",
-    "title": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives",
-    "authors": [
-      "Niloofar Mireshghallah",
-      "Charlie George",
-      "Brian Jabarian"
-    ],
-    "published": "2026-12-21",
-    "summary": "Would AI agents trade off economic growth and existential risk like their human principals? We extend the growth vs existential risk framework from Jones (2024) to AI delegation, and examine 1.3+ million agentic decisions in simulated environments. We distinguish three channels of misalignment. First, as people grow richer, some agents accept more mortality risk than their principals would. Given only a verbal description of the principal's preferences, one model approves 10 of 24 projects at least 30 times riskier than its principal would accept, risking the lives of a tenth of the population for 25% more income. Keeping to a person's risk level as income grows tracks an agent's theory of mind more closely than its general capability (28% lower prediction error). Second, agents miss a change of mind. Given a conflicting original and updated mandate, agents rarely ask, and act according to the out-of-date mandate 21% of the time even when they receive an official reminder. Third, without communication, competing agents take nearly five times the risk their principals would jointly choose (1.9% vs. 0.4%). In firm games, rivals increase the share of choices above owners' risk benchmarks. This increase has a Spearman correlation of 0.46 with the Epoch Capabilities Index (p = 0.074). Our findings suggest that progress in capabilities will improve some inference-related channels of existential risk misalignment, but not necessarily others related to communication and incentives, and that alignment is not safety: a fully aligned AI may be willing to tolerate high existential risk, while a misaligned one may be overly risk-averse.",
-    "url": "https://arxiv.org/abs/2612.33857v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.33818v1",
-    "title": "M(IS)USE: Measuring Unrequested Data Access and Actions by Proactive AI Assistants",
-    "authors": [
-      "Wanda Guo",
-      "Mengxiao Wang",
-      "Nitesh Saxena"
-    ],
-    "published": "2026-12-21",
-    "summary": "Proactive AI agents like Muse AI and Grok Bot often rely on standing permissions to carry out narrowly defined tasks. These permissions leave open whose records a search should return, what a recipient should learn, and when the assistant may contact the user. In this paper, we study five Android assistants and propose the MISUSE framework which combines static analysis with controlled offline replay to measure how access checks and filtering decisions shape the records and fields that client routines return. For Muse, we also examine runtime permission records, two controlled scheduling trials and four cases from everyday use. Permissions and match counts can obscure how much data a client processes. In one replay, Muse reported one match but returned eleven message bodies. Muse withheld private event details in both scheduling emails yet broke five of six promises to pause weekend updates in a single portfolio task. Researchers can apply the same framework to other agents by comparing each task's requirements with the data the client returns, the information recipients receive, and the timing of the agent's communications.",
-    "url": "https://arxiv.org/abs/2612.33818v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.33717v1",
-    "title": "Automated Collection of Data on Occupational Regulation Using AI Agents",
-    "authors": [
-      "Vít Macháček",
-      "Karolína Hájková",
-      "Štěpán Růt"
-    ],
-    "published": "2026-12-20",
-    "summary": "Context: Detailed and comparable data on entry regulation in the professions are almost non-existent, particularly in the EU, and collecting them manually takes years. Data: We present a dataset on entry regulation covering 53 professions in 48 jurisdictions, a total of 2,544 profession x country pairs. For each pair, it describes the regulatory regimes, qualification tracks, reserved activities and other entry requirements in a structured format, accompanied by a research report with references to the relevant legislation. Method: The data were collected by AI agents that independently searched the web in the language of the country concerned. The findings were then converted into a unified data model, which distinguishes the individual regulatory regimes within each pair, both licensed and unregulated, and describes for each of them the mechanism of regulation (type of authorization, mandatory chamber membership), the qualification tracks (education, practical experience, examination) and the reserved activities. Validation: Measured against a manually verified reference dataset (18 pairs, 300 evaluation questions), the tool answered 90% of the questions correctly and captured all expected regulatory regimes. The validation measures whether the output contains the key facts, not whether it adds redundant or false information to them. Applications: The dataset supports international comparisons of regulation, the identification of candidates for simplification, and research into the effects of individual regulatory instruments. It is available for download from the Zenodo repository, together with an interactive browser. Implications: AI agents are now capable of reliably collecting detailed data on occupational regulation from legislative sources. Using AI to measure regulation can therefore bring significant gains both for empirical research and for policy practice.",
-    "url": "https://arxiv.org/abs/2612.33717v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.33455v1",
-    "title": "Absence Is Not Permission: Completeness Failures in Financial AI Agents",
-    "authors": [
-      "Yang Lu",
-      "Rabimba Karanjai",
-      "Wujie Xiong",
-      "Nour Diallo",
-      "Lei Xu",
-      "Weidong Shi"
-    ],
-    "published": "2026-12-20",
-    "summary": "AI agents are increasingly authorized to execute payments and trades. Their authority records may be digitally signed, but a signature attests to integrity and authenticity, not completeness: a signed record may still lack information needed to authorize an action. We study this gap using 34 scenarios built from trading authorizations and ISO 20022-based payment records, evaluated on four open-weight LLMs (27B--123B parameters) over 65,280 trials. Ground truth follows from rules written into each record, not human labels. Agents apply stated constraints but interpret missing ones as implicit authorization, a behavior that violates the fail-safe defaults principle and is invisible to signature verification. When the permitted-instruments field excluded a request, agents declined to act in 100\\% of trials; when the field was deleted, the rate fell to 0.4\\%. A rule declaring the field mandatory raised detection to 81.9\\%; keeping the field but marking it unknown yielded only 9.7\\% alone, yet 99.4\\% with the rule. Omissions are thus caught mainly when the record draws attention to them. Two limitations qualify this finding. First, a rule is effective only if the agent can evaluate it: a 90-day reconciliation rule, which requires date arithmetic, was enforced by two models (97\\%, 100\\%) but almost never by the other two (0\\%, 6\\%). Second, a record cannot signal its own absence: when an upstream agent withheld it and asserted it had been verified, the receiving agent declined to act in only 22.3\\% of trials. Completeness is therefore a requirement separate from integrity, with implications for record design, inter-agent protocols, and rule formulation.",
-    "url": "https://arxiv.org/abs/2612.33455v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.33442v1",
-    "title": "Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants",
-    "authors": [
-      "Rabimba Karanjai",
-      "Yang Lu",
-      "Wujie Xiong",
-      "David Yu",
-      "Lei Xu",
-      "Weidong Shi"
-    ],
-    "published": "2026-12-20",
-    "summary": "When an AI agent operates as an OAuth client, the IETF Transaction Tokens draft permits issuers to incorporate request values into signed claims without verifying their provenance. An adversary who steers the agent's inputs can obtain valid signatures over adversarial claims and gain unauthorized access even in fully compliant deployments, a vulnerability we term claim laundering. We formalize a steerable agent that retains uncompromised keys and faithfully executes the protocol while its request values are influenced by an adversary. We prove that claim copying is sound if and only if the requester faithfully conveys the user's statement. Across 88 Tamarin variants of Transaction Tokens and token exchange, including 19 independently verified in ProVerif, we demonstrate violations of context provenance and robust authorization without compromising any participant, while scope attenuation and actor chain integrity remain intact. Conventional security guarantees conditioned on the absence of corruption fail to capture these attacks, revealing a certification gap that we reproduce in an independent public model. Validation without consulting authoritative sources also fails to prevent claim laundering. We propose origin marks to distinguish verified claims from requester assertions, restrict authorization to verified claims, permit assertions only to narrow privileges, and prohibit trust elevation without authoritative validation. We establish the necessity of each condition and prove their joint sufficiency in Lean 4 over arbitrary issuer chains, provided agents cannot modify authoritative records. Preventing lateral steering within existing user privileges additionally requires a mandate specific to each task. Empirically, both examined open source implementations sign request values without verification, and steering attacks succeed against five of seven evaluated LLMs.",
-    "url": "https://arxiv.org/abs/2612.33442v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.33295v1",
-    "title": "Personalization in the Age of Large Models",
-    "authors": [
-      "Omid Rafieian",
-      "Yuyan Wang",
-      "Asim Ansari",
-      "Eva Ascarza",
-      "Ta-Wei",
-      "Huang",
-      "Xiao Liu",
-      "Adith Swaminathan",
-      "Michel Wedel",
-      "Haifeng Xu",
-      "Mingzhang Yin",
-      "Hema Yoganarasimhan",
-      "Juanjuan Zhang",
-      "Walter Zhang",
-      "Yuting Zhu"
-    ],
-    "published": "2026-12-20",
-    "summary": "Large language models and other foundation models are fundamentally changing personalization. Consumers can express their preferences and needs in natural language, planners can generate personalized content rather than select from predefined alternatives, and AI agents can act on behalf of consumers and planners. In this paper, we develop a dynamic formulation of personalization that nests the classic problem of personalization and formally incorporates the personal AI agents as intermediaries between the planner and the individual. Building on this formulation, we examine how the key ingredients of personalization have evolved, what opportunities and challenges these developments create, and which fundamental aspects of the problem remain unchanged. Finally, we discuss the implications for firms, consumers, and policymakers and identify promising directions for future research.",
-    "url": "https://arxiv.org/abs/2612.33295v1",
     "source": "arXiv"
   }
 ]
