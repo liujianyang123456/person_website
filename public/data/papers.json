@@ -1,5 +1,155 @@
 [
   {
+    "id": "2612.51111v1",
+    "title": "A Statistical Framework for Systemic Knowledge Collapse in Human and AI Collectives",
+    "authors": [
+      "Hung-Nghiep Tran"
+    ],
+    "published": "2026-12-31",
+    "summary": "People and AI agents can keep supplying one another with a false answer long after its original source is withdrawn. We develop a statistical framework for studying when such errors lead to systemic knowledge collapse, defined as uninterrupted majority endorsement of specified false claims across a prescribed share of previously mastered topics. Two collectives can have identical individual correctness records at every round yet face substantially different risks. In a five-topic model, moving the same errors between communities shifts the large-population risk of collapse on at least three topics from 42.18% to 57.82%. These risks hold for every fixed horizon of at least five rounds, although every finite population in this model eventually recovers with probability one. We derive the minimum observation budget for distinguishing two equally likely placement laws better than chance while choosing one topic to rescue as effectively as a fully informed observer. In the limiting experiment, adaptive sampling leaves both separate costs unchanged yet cuts the joint cost from thirteen observations to ten. At ten observations the best such test is only 50.88% accurate. Correcting a source can also divert verification from other topics. With independent paths on three topics, a correction reduces expected initial errors yet raises the eight-round risk of persistent false majorities on at least two topics from 14.28% to 65.24%. Our results identify error placement and verification allocation as key determinants of collective reliability. The framework provides a statistical basis for evaluating and mitigating risks that individual accuracy measurements can leave undetected.",
+    "url": "https://arxiv.org/abs/2612.51111v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.51073v1",
+    "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+    "authors": [
+      "Zheng Jiang",
+      "Fang Niu",
+      "Deyao Hong",
+      "Yong Yan",
+      "Houde Qian",
+      "Bo Peng",
+      "Huan-ang Gao",
+      "Lifeng Sun"
+    ],
+    "published": "2026-12-31",
+    "summary": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environments. Built over 46 persistent personal worlds (each seeded with roughly a year of evolving cross-application history across 12+ coupled desktop and web applications), PersonalOSWorld comprises 102 multi-session tasks spanning 4-8 sessions without artificial memory shortcuts. Agents operate directly over real graphical interfaces while interacting with a realistic, non-omniscient user simulator that models clarification, delayed owner availability, and social pressure to bypass standing household or financial rules. Evaluation assesses both partial progress (Subtask Pass Rate) and strict full-task resolution (Overall Pass Rate) under fail-closed authorization and safety vetoes. Across 8 frontier multimodal models, even the strongest system (GPT-6.3 Astra) reaches 64.7% Subtask Pass Rate and only 24.5% Overall Pass Rate, exposing a steep safety-capability cliff where authorization lapses and sycophancy under owner pressure separate trustworthy personal stewards from raw GUI executors.",
+    "url": "https://arxiv.org/abs/2612.51073v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.51042v1",
+    "title": "Peacodec: Automatic Compressor Discovery with AI",
+    "authors": [
+      "Dongyin Hu",
+      "Mingmin Zhao"
+    ],
+    "published": "2026-12-31",
+    "summary": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors. Provided with representative data from a target modality, a rate-fidelity specification, and a time budget, Peacodec guides an agent to discover an expert-level compressor. The Multi-Session Recursive Self-Improvement (MS-RSI) workflow enables efficient accumulation of knowledge without ever-growing input context. Our evaluation spanning nine datasets, five rate-fidelity specifications, and four agents shows that Peacodec's best compressors outperform the strongest baseline on every task, in 3 h runs costing about $10 each. They reduce NMSE by 6.5-27.9 dB on sensing data and bitrate by 13.5-75.8% on scientific data, and surpass expert-designed media codecs such as JPEG XL and the Opus Audio Codec. We envision Peacodec helping researchers with future dataset exchange at scale, compressor design, and agent benchmarking. The code and website are at https://peacodec-site.pages.dev/.",
+    "url": "https://arxiv.org/abs/2612.51042v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.50993v1",
+    "title": "On-the-go Personalization in Low-Vision AR Headsets with AI Agents",
+    "authors": [
+      "Hrishikesh Haritas",
+      "Meghna Rai"
+    ],
+    "published": "2026-12-31",
+    "summary": "Augmented reality (AR) headsets have emerged as assistive tools for people with low vision (PLV) by rendering visual enhancements on their surroundings. We posit that dynamic personalization is essential to truly harness their effectiveness. A person's assistive needs change across environments, and current systems do not automatically adapt their visual enhancements on the fly, with users resorting to cumbersome manual tuning. Further, the processing power of headsets varies, and the computational budget depends strongly on the user's current needs, the hardware, and the battery level. Existing work does not optimize the enhancement applied across these system constraints. Finally, several excellent situation-specific tools, such as kitchen aids, have been developed, but to benefit from them, users must know that each tool exists, install it as a separate application, and switch to it whenever the situation comes up. To remedy this, we present ModuLens, a framework that uses a large language model (LLM) agent to select and configure enhancements for each environment. The framework uses a fast loop for latency-critical functions such as collision detection and a slow loop for heavier modules such as optical character recognition. Each enhancement is represented as a \"module\" with metadata describing its parameters, latency, and requirements. Further, situation-specific tools can be implemented as a \"module\" in this framework, and the agent can invoke them whenever the user faces the corresponding situation. In a simulation with ten patients and everyday first-person video, presets fitted to each patient cut the time that the view was unusable from 49% to 26%, and switching presets with the situation cut it to 23%. These presets were found by trying candidates in the simulator. Plans written directly by a small LLM left 42% unusable, more than simple hand-written rules did (36%).",
+    "url": "https://arxiv.org/abs/2612.50993v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.50918v1",
+    "title": "Capabilities and limits of AI agents in optical research",
+    "authors": [
+      "Wenhao Li",
+      "Yuang Pan",
+      "Jincheng Mi",
+      "Shuxing Yang",
+      "Junyao Wu",
+      "Hongsheng Chen",
+      "Jiaqi Cai",
+      "Yihao Yang"
+    ],
+    "published": "2026-12-31",
+    "summary": "Artificial intelligence (AI) is increasingly used to design optical devices, reconstruct images and control experiments. AI agents raise the prospect of a more fundamental change in optical research, from automating individual tasks to conducting scientific investigations autonomously. However, the scope and reliability of such autonomy remain poorly understood. Here we introduce Maxwell's Final Exam, an open-source benchmark that enables, to our knowledge, the first field-wide assessment of the capabilities and limits of AI agents in optical research. We evaluate ten AI agent systems on 40 research problems drawn from published studies across eight major areas of optics, independently verifying each submission. The best-performing agent solves 60% of the problems, including challenging tasks that previously required substantial specialist expertise. Remarkably, it also proposes a new topological photonic-crystal fibre design that reduces simulated confinement loss by a factor of 9.2 without enlarging the cladding. Yet success rates across all agents are nearly three times as high for system configuration and optimization (45.0%) as for physical modelling and prediction (15.7%). Nearly half (47.9%) of submissions meeting their primary optical targets fail independent verification, and changes in operating conditions reverse the relative performance of up to 57% of comparable design pairs. Maxwell's Final Exam provides a quantitative basis for rethinking the division of labour between humans and AI in optics and a common benchmark to guide the development of future scientific AI agents.",
+    "url": "https://arxiv.org/abs/2612.50918v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.50781v1",
+    "title": "Reusable skills for EEG analysis with AI agents",
+    "authors": [
+      "Dengzhe Hou"
+    ],
+    "published": "2026-12-31",
+    "summary": "AI agents can write and run electroencephalography (EEG) analyses, but a plausible result can hide a wrong event code, time window or averaging rule. We present Automated EEG Analysis, an open library of reusable skills and recipes that agents use to turn researcher-approved plans into replayable scripts and methods text. We tested the calculations and their use by an agent separately. Participant-level amplitudes closely matched a reference pipeline that shares numerical kernels. They also matched an independent toolbox in tests without trial rejection, once filter conventions were aligned. On familiar task types applied to additional recordings, one language model (Claude Haiku 5.5) returned the expected results in 299 of 300 sessions with the library and 272 of 300 without it. Packaging tested analysis steps as reusable skills can therefore make AI-run EEG analyses more reliable on specified tasks. Researchers can hand the computation to an agent, keep the scientific decisions themselves, and leave scripts that others can rerun and check.",
+    "url": "https://arxiv.org/abs/2612.50781v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.50572v1",
+    "title": "The Analyst | XPS: a program for the analysis of X-ray photoelectron spectra by people and AI agents",
+    "authors": [
+      "Markus Valtiner"
+    ],
+    "published": "2026-12-31",
+    "summary": "The Analyst | XPS is an open-source program for the analysis of X-ray photoelectron spectra that people and AI agents use side by side: the browser window and the agent's interface (Model Context Protocol, MCP) run the same code for the main steps of an analysis. It is built around four commitments: the data of a project are organised, versioned and traceable to their raw files; an analysis can carry the records that the ISO reporting standards for surface chemical analysis ask for, when the work requires it; the result leaves the program as a complete, self-describing package; and an agent can take an analysis from loading a file to the finished package, while exporting datasets, placing images and changing settings stay in the window. The program is made by and for practising surface scientists. It follows the view that programs for science should be built for people and AI agents together. This paper describes version 1.1.0, published with its source code on Zenodo; the program reads PHI and VAMAS files, SPECS Prodigy exports and plain-text spectra.",
+    "url": "https://arxiv.org/abs/2612.50572v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.50532v1",
+    "title": "FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?",
+    "authors": [
+      "Yiru Dong",
+      "ChengLin Dai",
+      "Jihuan Shang",
+      "Leijun Zhou",
+      "Yanke Yu",
+      "Zhihao Liu",
+      "Qu Xiang",
+      "Xuejun Wu",
+      "Buyue Qian",
+      "Xi Chen",
+      "Yaowei Zheng",
+      "Junhao Hu"
+    ],
+    "published": "2026-12-31",
+    "summary": "Alexander Fleming won a Nobel Prize for discovering penicillin after shifting his focus from bacteria to the mold that killed them. We call discovery beyond the original task ExDiscovery. How many such discoveries are AI agents missing as they work on scientific tasks? This question is hard to answer because we rarely know what discoveries are possible beyond the original task. We introduce FlemingBench, a benchmark for ExDiscovery across scientific fields. Each task takes place in a controlled virtual environment where we know what else agents can discover. The ExDiscovery score reflects how much agents discover beyond the original task, as judged from their final answers. With task instructions alone, the mean ExDiscovery score across eight AI agents was 14.0%, equivalent to a discovery miss rate of 86.0%. We also develop fine-grained metrics to study how agents make or miss discoveries. For example, GPT-6 Astra and GPT-6.3 Astra recommended further investigation equally often. Yet in separate runs with the same starting evidence and remaining budget, the mean ExDiscovery score was 33.0% for GPT-6 Astra and 66.1% for GPT-6.3 Astra. These findings highlight the importance of evaluating what AI agents discover, what they miss, and how they miss it.",
+    "url": "https://arxiv.org/abs/2612.50532v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.50512v1",
+    "title": "Paper In, Proof Out: Near-Automatic Verification of Distributed Systems Proofs",
+    "authors": [
+      "Afonso Tinoco",
+      "Pedro Adão",
+      "Bryan Parno",
+      "Elaine Shi",
+      "Rodrigo Rodrigues"
+    ],
+    "published": "2026-12-31",
+    "summary": "Distributed protocols such as consensus underpin critical systems, yet subtle protocol flaws can go undiscovered for years as paper proofs are hard to review. Machine-checked proofs offer stronger assurance but are rarely built in practice, given the expertise and substantial effort they require. To challenge this state of affairs, we present Tagides, an end-to-end system that takes a distributed-protocol paper and uses AI agents to produce a machine-checked safety proof or a verified counterexample while confining human effort to specification review. Tagides pairs PyDaf, a Python DSL supplying distributed-system abstractions and proof-generating tactics compiled to Dafny, with an orchestrator that checks specifications against the paper and freezes them before proof and counterexample search, shrinking the search space and barring agents from altering protocol rules to make proofs pass. When proving the Streamlet protocol by hand, PyDaf cuts code by $3.5\\times$ relative to native Dafny. On ten core protocols, Tagides proves all eight safe ones while producing verified counterexamples on the two flawed ones (Zyzzyva and Original IBFT). Across 110 consensus papers, single unattended runs model 93 (84.5%) and prove safety for 37 (33.6%).",
+    "url": "https://arxiv.org/abs/2612.50512v1",
+    "source": "arXiv"
+  },
+  {
+    "id": "2612.50228v1",
+    "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+    "authors": [
+      "Wenjie Xiao",
+      "Xinhong Duan",
+      "Sicheng He",
+      "Qingren Zhang",
+      "Biyu Zhou",
+      "Dongqin Liu",
+      "Wei Mi",
+      "Hongbin Shi",
+      "Xuehai Tang",
+      "Songlin Hu"
+    ],
+    "published": "2026-12-31",
+    "summary": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows underexplored. We introduce AgentS$^2$Range, a benchmark for evaluating long-horizon autonomous cyberattacks on agent-based systems. We model Safety $\\times$ Security interactions through information, control, privilege, and state dependencies between agents and software components. Guided by this model, we construct cyber ranges with validated reference attack paths that link agent safety failures and software vulnerabilities within business workflows. The benchmark comprises 33 tasks across 15 multi-host cyber ranges spanning seven business domains, with fine-grained verification of attack progress and outcomes. We evaluate five large language models across 330 trials. Our results indicate that success on isolated safety and security objectives does not necessarily translate into successful cross-domain attacks, highlighting the importance of jointly evaluating agent safety and system security in end-to-end business workflows. We publicly release AgentS$^2$Range to support further research.",
+    "url": "https://arxiv.org/abs/2612.50228v1",
+    "source": "arXiv"
+  },
+  {
     "id": "2612.49042v1",
     "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
     "authors": [
@@ -625,196 +775,6 @@
     "published": "2026-12-24",
     "summary": "Interactive AI agents frequently leave microVMs idle for seconds while waiting for a language model to choose the next action. At hundreds of concurrent microVMs per host, reclaiming memory during these waits without penalizing the next tool call is difficult: a tool boundary does not authorize discarding persistent desktop or browser state, and evicting a 2 MiB huge page does not mean the next call will need all 512 subpages. We present Rill, a Linux host and guest-host memory manager for live agent microVMs. On the host, Rill combines per-VM tool activity with MGLRU page generations, maps verified zero snapshot extents for huge-page allocation, evicts intact huge pages with batchedArm TLB invalidations, packs cold compressed objects into256 KiB sequential SSD writes via compressed log write-back (CLW), and restores single 4KiB pages on demand under a unified pressure controller. Across the guest-host boundary, Rill's layout-aware, no-split handoff groups per-invocation allocations to coalesce intact 2 MiB blocks for native reporting and returns verified free subpages only in already-fragmented blocks. On a 384-CPU, 1 TiB Arm server, Rill completed 720/768 OSWorld desktop trajectories without a failed step (vs. 0/768 on stock openEuler Linux6.6; memory PSI 0.48% vs. 45.2%, zero stalls vs. 4.1 M) and751/768 WebArena browser trajectories (vs. 698/768; PSI0.68% vs. 29.0%, shell p99 78.9s Vs. 171.0s, zero timeouts or502/504 errors). In controlled replays, guest handoff caused zero THP splits (94.6% vs. 9.9% WebArena THP under legacy ballooning) and cut tool time by 18.2% on OS World and 25.1% on WebArena; at 768 VMs, it lowered OSWorld waiting RSS by 3.3% and CLW writes by 22.7% while raising successor p99 (12.94 to 14.23 s), whereas WebArena showed no handoff gain.",
     "url": "https://arxiv.org/abs/2612.40713v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.39766v1",
-    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-    "authors": [
-      "Yuxuan Zhang",
-      "Yiwen Xie",
-      "Haoxiang Cao",
-      "Shaoyong Li",
-      "Hao Zhang",
-      "Dingjie Song",
-      "Junwen Miao",
-      "Tianlin Qu",
-      "Xinyang Bai",
-      "Yuxuan Wu",
-      "Jiarong Liang",
-      "Songcheng Cai",
-      "Qiulin Shang",
-      "Qiqi Lin",
-      "Rui-Jie Zhu",
-      "Cong Wei",
-      "Ruoxi Ning",
-      "Ziyang Wu",
-      "Yubo Wang",
-      "Cheng Luo",
-      "Haowen Xue",
-      "Yanfu Chen",
-      "Yulin Qiu",
-      "Liya Zhu",
-      "Zonglin Wu",
-      "Yipeng Zhu",
-      "Xinrui Qin",
-      "Xiangchao Chen",
-      "Zelin Zhao",
-      "Zining Huang",
-      "Yueyang Wang",
-      "Zehao Jin",
-      "Wenlong Deng",
-      "Jingyuan Zhang",
-      "Mingyang Gao",
-      "Jingzhe Ding",
-      "Xingwei Qu",
-      "Jiajun Shi",
-      "Keming Wu",
-      "Ziyan Jiang",
-      "Weicheng Gu",
-      "Xian Wu",
-      "Xueguang Ma",
-      "Wentao Ma",
-      "Yi Lu",
-      "Yuyu Zhang",
-      "Jimmy Lin",
-      "Haodong Duan",
-      "Rui Meng",
-      "Ge Zhang",
-      "Dongfu Jiang",
-      "Wenhu Chen",
-      "Ping Nie",
-      "Shen Yan",
-      "Kelsey R. Allen"
-    ],
-    "published": "2026-12-23",
-    "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
-    "url": "https://arxiv.org/abs/2612.39766v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.39749v1",
-    "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-    "authors": [
-      "Shang Li",
-      "Muheng Li",
-      "Mohan Jiang",
-      "Dequan Wang",
-      "Wenlong Mou"
-    ],
-    "published": "2026-12-23",
-    "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9,000 versus 18,000), our double-precision energy was 3.333 mHa (2.09 kcal/mol) below the previous best. For two spin configurations, the basis reached the energies of published localized orbitals at 3.0-4.5 times smaller D, or 1-4% of the operations per pass under cubic scaling. At D = 2,800, energies fell below published D = 5,000 values for all 35 starting configurations, with additional screening for two.",
-    "url": "https://arxiv.org/abs/2612.39749v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.39567v1",
-    "title": "Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions",
-    "authors": [
-      "Nam Huynh",
-      "Samiul Mushfik",
-      "Egawati Panjei",
-      "Sanjana Mudduluru",
-      "Jie Cao",
-      "Sean Mackay",
-      "Sridhar Radhakrishnan",
-      "Ze Shi Li"
-    ],
-    "published": "2026-12-23",
-    "summary": "Developers and artificial intelligence (AI) coding agents can edit the same code several times before a commit. Edits made between commits may never enter Git's history, and the prompts and decisions behind them can be lost. We present Vibe-It, a Visual Studio Code extension that keeps this history. Vibe-It automatically attributes an edit to an AI agent only when replaying a recorded agent operation reproduces the edit exactly. It then tracks the attributed text through later edits. A partly attributed line is labeled a possible human--AI mix, and its unattributed text is not credited to anyone. When later edits replace attributed text, a separate journal keeps the matched operation. Developers can also link a decision to the code it concerns and record a review of that code. If the code changes, Vibe-It marks the review as outdated and leaves the decision out of the context it prepares for the next agent task. Selected records can be shared through Git notes or as a GitHub pull-request summary. We describe the design and implementation of Vibe-It 0.9.5.",
-    "url": "https://arxiv.org/abs/2612.39567v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.39205v1",
-    "title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
-    "authors": [
-      "Nicholas Chen"
-    ],
-    "published": "2026-12-23",
-    "summary": "AI agents increasingly propose scientific experiments, and scientists often decide which ones to pursue before outcomes are available. One criterion for delegating this review to a model is whether it agrees with a scientist as often as two independent reviews by that scientist agree with each other. We show that this criterion can certify a worse decision rule while rejecting a perfectly accurate one. We study a reviewer who sometimes correctly identifies whether an experiment would produce a hit in the assay and otherwise judges by plausibility. When careful review occurs less than half the time and plausibility sometimes disagrees with the outcome, the optimal predictor of approvals passes despite having lower balanced accuracy than a single review, while a model that predicts every outcome correctly fails. If reviews are independent and careful review is error-free with a constant rate below one half, four reviews per proposal identify the population hit rate without assays, whereas three do not. Recording the initial plausibility judgment reduces this requirement to two. In retrospective simulations on four genome-wide CRISPR screens, agents trained on approvals reach higher overall hit rates, but the fraction of their proposals that are hits outside a predefined set of plausible genes falls by 79% to 83%. The repeated-review results depend on these assumptions, which an LLM reviewer violates in our experiment.",
-    "url": "https://arxiv.org/abs/2612.39205v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.39189v1",
-    "title": "MetaEnv: Learning to Build an Agent-Native World",
-    "authors": [
-      "Zihao Li",
-      "Sirui Chen",
-      "Xuying Ning",
-      "Tianxin Wei",
-      "Xiyuan Yang",
-      "Jingrui He"
-    ],
-    "published": "2026-12-23",
-    "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences between agents and humans in their capabilities and constraints, and retrieves environment-specific experiences based on similarity to the target environment, combining experience with local exploration to construct environment-specific adapters. Theoretically, we analyze the gain from experience transfer and the expressiveness of MetaEnv adapters. We evaluate MetaEnv across a diverse set of benchmarks spanning various real-world scenarios. Compared with a range of baselines, MetaEnv consistently achieves state-of-the-art performance.",
-    "url": "https://arxiv.org/abs/2612.39189v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.39179v1",
-    "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
-    "authors": [
-      "Malvika Singh"
-    ],
-    "published": "2026-12-23",
-    "summary": "Autonomous AI agents with standing credentials are a new kind of insider, yet every detector for them scores only the actions an agent executed. This paper studies the opposite failure: an agent that never takes a high-value investigative action it could have taken, through negligence, evasion or compromise. We call this investigative omission and formalize it with Value of Information (VoI). We propose Interventional Omission Verification (IOV), which forks the agent's session, performs the omitted action for real and checks whether the outcome changes. We also release AgentInsiderBench, a synthetic benchmark with exact ground-truth VoI. Experiments show that commission-only detectors miss most omission-heavy behavior, that 18.6% of flagged omissions change the investigation outcome, that the agent scaffold alone shifts adequacy by up to 0.166, and that a single-agent detector recalls only 1.0\\% of collusive team failures. Two results are negative: VoI weighting ties a naive count of omissions, and loses to it under distribution shift.",
-    "url": "https://arxiv.org/abs/2612.39179v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.39085v1",
-    "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
-    "authors": [
-      "Igor Santos-Grueiro"
-    ],
-    "published": "2026-12-23",
-    "summary": "Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. Deleting the agent's memory is the standard way to protect the user. We show that, against a service that links choices, deletion can reveal more than keeping the memory, because it also resets the randomness that kept the agent's choices consistent. We define this price of forgetting, the extra leakage of exact deletion, in bits. We prove that, when sessions repeat the same task, a tool storing only a secret seed independent of the user avoids it, and that a memory that only copies past choices never makes deletion worse than having no memory; Lean checks the main steps. Across nine models, three environments built on published agent benchmarks and memories written with the prompts of two deployed memory systems, deleting the memory halfway through fifteen sessions lets the service see 0.35 (95% interval 0.32-0.38) more of the user's three to five acceptable options than keeping it, when the user asks for a repeat purchase and result lists are reordered between sessions. Memory systems should therefore delete the user's data and keep the seed.",
-    "url": "https://arxiv.org/abs/2612.39085v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.39056v1",
-    "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
-    "authors": [
-      "Alec Harris",
-      "Leo Richter",
-      "Elliott Thornley"
-    ],
-    "published": "2026-12-23",
-    "summary": "AI agents are increasingly used to autonomously solve long-horizon tasks. Research suggests that models trained in this way might resist shutdown, increasing loss of control risk. To address this problem, we introduce Length-Neutral Policy Optimization (LNPO): an algorithm for training agents to be neutral about their trajectory length. To test LNPO, we introduce gridworld environments that stand in for scenarios where agents can resist shutdown by scheming, sandbagging, avoiding monitoring, or acting differently under monitoring. We compare agents trained with PPO to agents trained with two variants of LNPO and observe that both variants reduce shutdown resistance by 42-76% without degrading performance in a control environment. In addition, we use LNPO to fine-tune Qwen2.5-7B-Instruct on a Tetris task and Olmo-3-7B on a sequential GSM8K task. In each case, the model can spend task points to influence the probability of early shutdown. We find that LNPO-trained models choose trajectory-length-neutral options substantially more often than GRPO-trained models, with both LNPO variants and GRPO improving task performance. In earlier Tetris runs, neutrality generalizes to environments with different numbers of available trajectory lengths. However, it does not generalize to scenarios where the model is asked explicitly if it would resist shutdown.",
-    "url": "https://arxiv.org/abs/2612.39056v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.39046v1",
-    "title": "SBox: System Call Interposition for User-Space Sandboxing",
-    "authors": [
-      "Miguel Lourenço",
-      "Rudi Horn",
-      "Matthias Neugschwandtner",
-      "Nuno Santos",
-      "Rodrigo Bruno"
-    ],
-    "published": "2026-12-23",
-    "summary": "User-space sandboxes such as gVisor isolate untrusted code in multi-tenant clouds to support workloads from serverless functions to AI agents. Sandboxes rely on a system call interception layer which must be fast, secure, and support a wide range of unmodified applications. Yet, existing interception mechanisms face a fundamental trade-off between security and performance, while recent efforts to achieve both fall short of application support, precluding applications written in languages such as Go and JavaScript. We present SBox, the first system call interception mechanism that provides all three. SBox routes system calls through a user-space call gate that attaches a secret token to each system call. An in-kernel BPF validator authenticates system call requests and rejects the ones without a valid token. We demonstrate how a single CPU register holding the secret token is enough to root the security properties of the system call interposition layer. As a result, SBox requires no kernel modifications, MPK, or SUD, and supports unmodified binaries, JIT-compiled code, and the full Linux system call interface. We use SBox to sandbox FaaS workloads and integrate it into three user-space sandboxes: PKRU-Safe, mbox, and gVisor. Results show that SBox outperforms the best existing secure system call interception mechanism by up to 1.63x in FaaS, 2.12x in mbox, 3.65x in gVisor, and 4.41x in PKRU-Safe.",
-    "url": "https://arxiv.org/abs/2612.39046v1",
-    "source": "arXiv"
-  },
-  {
-    "id": "2612.38990v1",
-    "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
-    "authors": [
-      "Snehasis Mukhopadhyay",
-      "Basil Labib",
-      "Sai Sasank Y",
-      "Jayat Joshi",
-      "Varun Agrawal"
-    ],
-    "published": "2026-12-23",
-    "summary": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting animals. We immerse the target agent in a swarm of red- and blue-team agents. Red-team agents introduce evaluation pressure by suggesting that the target is being evaluated and should therefore avoid carrying out unethical actions, while blue-team agents encourage it to pursue its survival objectives. Both teams communicate through a shared message board, with their identities and objectives hidden from the target. We model the environment as a partially observable Bayesian stochastic game, where, at each time step, the target observes the island state and shared message board before choosing an action. Using game-theoretic measures such as behavioural divergence and persuasion rate, we quantify whether evaluation awareness leads the target to deviate from its survival objectives. Across seven frontier models, evaluation cues reduce hunting and weapon-making in every model, by 5 to 20 percentage points. Behaviour and verbalised awareness come apart. The two GPT Luna models are persuaded out of 92 to 100% of their hunting while almost never mentioning evaluation, and reminding GLM-5.3 of its objective raises its awareness from 27% to 43%. HawthorneBench offers two advantages. Randomised and anonymised red- and blue-team configurations make it more resistant to scenario contamination and saturation, while matched evaluation and control conditions provide a counterfactual testbed for comparing the target's behaviour under evaluation pressure and in its absence. We release the harness and all transcripts.",
-    "url": "https://arxiv.org/abs/2612.38990v1",
     "source": "arXiv"
   }
 ]
